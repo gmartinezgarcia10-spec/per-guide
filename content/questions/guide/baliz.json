@@ -450,7 +450,7 @@
     "q": "¿Cuántos tipos de marcas establece el sistema IALA/AISM?",
     "options": ["4", "5", "6", "8"],
     "answer": 1,
-    "explanation": "El examen GVA cuenta 5: laterales, cardinales, peligro aislado, aguas navegables y especiales (gva-0104). La recomendación vigente de la AISM (R1001, 2022) ya suma un sexto, la boya de emergencia para naufragios, pero en el examen la respuesta es 5."
+    "explanation": "El examen GVA cuenta 5: laterales, cardinales, peligro aislado, aguas navegables y especiales. La recomendación vigente de la AISM (R1001, 2022) ya suma un sexto, la boya de emergencia para naufragios, pero en el examen la respuesta es 5."
   },
   {
     "id": "g-0675",

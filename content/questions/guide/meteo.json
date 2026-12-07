@@ -11,7 +11,7 @@
     "id": "g-0089",
     "topic": "meteo",
     "q": "El barómetro que se basa en la deformación de una cápsula metálica cerrada es el…",
-    "options": ["De mercurio", "Aneroide", "Alcohólico", "Higrómetro"],
+    "options": ["De mercurio", "Aneroide", "Barómetro de Torricelli (de cubeta)", "Anemómetro de cazoletas"],
     "answer": 1,
     "explanation": "El aneroide (del griego «sin líquido») mide la presión por cuánto se aplasta o se dilata una cápsula metálica con vacío parcial. El de mercurio, en cambio, mide la altura de una columna de líquido."
   },
@@ -49,13 +49,13 @@
     "topic": "meteo",
     "q": "La virazón es la brisa que sopla…",
     "options": [
-      "De tierra a mar por la noche",
+      "De día, de tierra al mar",
       "Del mar a tierra durante el día",
-      "Del norte en invierno",
-      "En las borrascas"
+      "De noche, del mar a tierra",
+      "De tierra a mar por la noche"
     ],
     "answer": 1,
-    "explanation": "El terral sopla de tierra a mar por la noche."
+    "explanation": "De día la tierra se calienta antes que el mar; el aire sube sobre tierra y lo sustituye el del mar: la virazón sopla del mar a tierra. De noche es al revés (terral)."
   },
   {
     "id": "g-0094",
@@ -81,10 +81,15 @@
   {
     "id": "g-0096",
     "topic": "meteo",
-    "q": "Fuerza 7 de Beaufort corresponde a un viento de…",
-    "options": ["11–16 nudos", "17–21 nudos", "28–33 nudos", "41–47 nudos"],
-    "answer": 2,
-    "explanation": "Frescachón."
+    "q": "Un parte dice «fuerza 7». ¿Qué mide ese número?",
+    "options": [
+      "La fuerza del viento (Beaufort)",
+      "La altura de la ola (Douglas)",
+      "La mar de fondo",
+      "La visibilidad"
+    ],
+    "answer": 0,
+    "explanation": "Las fuerzas son de la escala Beaufort, la del viento (fuerza 7, frescachón). No hace falta memorizar la tabla, solo qué mide."
   },
   {
     "id": "g-0230",
@@ -93,11 +98,11 @@
     "options": [
       "En sentido horario y hacia fuera",
       "En sentido antihorario y hacia dentro",
-      "Hacia el centro",
-      "No gira"
+      "En sentido horario y hacia dentro",
+      "En sentido antihorario y hacia fuera"
     ],
     "answer": 0,
-    "explanation": "Divergente y horario."
+    "explanation": "En el anticiclón el aire desciende y sale hacia fuera; en el hemisferio norte gira en sentido horario. La borrasca, al contrario."
   },
   {
     "id": "g-0231",
@@ -110,7 +115,7 @@
       "Calma total"
     ],
     "answer": 1,
-    "explanation": "Después sube la presión y aclara."
+    "explanation": "El aire frío levanta de golpe al cálido: cumulonimbos, chubascos y rolada brusca. La lluvia fina y continua es del frente cálido."
   },
   {
     "id": "g-0232",
@@ -118,15 +123,20 @@
     "q": "La niebla más frecuente en la mar, por aire cálido y húmedo sobre agua fría, es la de…",
     "options": ["Radiación", "Advección", "Evaporación", "Montaña"],
     "answer": 1,
-    "explanation": "Advección."
+    "explanation": "Advección: el aire cálido y húmedo se enfría al pasar sobre agua fría y se condensa. La de radiación se forma en tierra en noches despejadas."
   },
   {
     "id": "g-0233",
     "topic": "meteo",
     "q": "El terral es la brisa que sopla…",
-    "options": ["Del mar a tierra de día", "De tierra al mar de noche", "Del norte", "Con borrascas"],
+    "options": [
+      "Del mar a tierra de día",
+      "De tierra al mar de noche",
+      "De día, de tierra al mar",
+      "De noche, del mar a tierra"
+    ],
     "answer": 1,
-    "explanation": "De noche la tierra está más fría."
+    "explanation": "De noche la tierra se enfría antes que el mar; el aire sube sobre el mar, más templado, y el de tierra va a ocupar su sitio: el terral sopla de tierra al mar."
   },
   {
     "id": "g-0234",
@@ -139,10 +149,10 @@
   {
     "id": "g-0235",
     "topic": "meteo",
-    "q": "Según la escala Douglas, «marejada» corresponde a olas de…",
-    "options": ["0,1–0,5 m", "0,5–1,25 m", "1,25–2,5 m", "2,5–4 m"],
-    "answer": 1,
-    "explanation": "Grado 3."
+    "q": "¿Qué escala usa términos como «marejadilla» o «marejada»?",
+    "options": ["Douglas", "Beaufort", "Mercalli", "Richter"],
+    "answer": 0,
+    "explanation": "La Douglas describe el estado de la mar; la Beaufort, la fuerza del viento. Mercalli y Richter son de terremotos."
   },
   {
     "id": "g-0236",
@@ -163,23 +173,23 @@
   {
     "id": "g-0238",
     "topic": "meteo",
-    "q": "Una caída rápida del barómetro (3 hPa o más en 3 h) anuncia…",
+    "q": "Una caída del barómetro de más de 3 hPa en 3 horas anuncia…",
     "options": ["Buen tiempo estable", "Empeoramiento y viento fuerte", "Niebla", "Calma"],
     "answer": 1,
-    "explanation": "Lo importante es la tendencia."
+    "explanation": "Lo importante es la tendencia: una caída así anuncia viento fuerte; si pasa de 6 hPa en 3 horas, temporal probable."
   },
   {
     "id": "g-0239",
     "topic": "meteo",
-    "q": "El tamaño de las olas depende de la fuerza del viento, su duración y…",
+    "q": "Con el mismo viento, la ola será mayor si…",
     "options": [
-      "La temperatura del agua",
-      "El fetch (distancia de mar sobre la que sopla)",
-      "La marea",
-      "La latitud"
+      "El agua está más fría",
+      "Ha soplado más horas y sobre más distancia de mar",
+      "Hay marea viva",
+      "Estamos más al norte"
     ],
     "answer": 1,
-    "explanation": "Fuerza, duración y fetch."
+    "explanation": "La ola depende de la fuerza del viento, de cuánto tiempo sopla (persistencia) y de sobre cuánta mar (fetch)."
   },
   {
     "id": "g-0240",
@@ -205,7 +215,7 @@
       "Va hacia el norte",
       "Viene del norte",
       "Sopla en el hemisferio norte",
-      "Sopla paralelo a la costa norte"
+      "Sopla hacia el sur desde el ecuador"
     ],
     "answer": 1,
     "explanation": "El viento se nombra por de dónde viene."
@@ -213,10 +223,15 @@
   {
     "id": "g-0398",
     "topic": "meteo",
-    "q": "La presión normal de 1013 hPa equivale a…",
-    "options": ["700 mmHg", "760 mmHg", "1000 mmHg", "1013 mmHg"],
-    "answer": 1,
-    "explanation": "Mercurio."
+    "q": "1013,2 mb y 760 mmHg son…",
+    "options": [
+      "La presión normal al nivel del mar, en dos unidades",
+      "Dos presiones distintas: alta y baja",
+      "La presión de una borrasca",
+      "Presión normal en mmHg y en pulgadas"
+    ],
+    "answer": 0,
+    "explanation": "760 mm de mercurio = 1013,2 mb (hPa). Trampa: escribir «1013 mmHg» o «760 hPa»."
   },
   {
     "id": "g-0399",
@@ -230,7 +245,12 @@
     "id": "g-0400",
     "topic": "meteo",
     "q": "En una borrasca, el aire…",
-    "options": ["Desciende", "Converge y asciende, formando nubes", "Está quieto", "Se enfría siempre"],
+    "options": [
+      "Desciende y diverge",
+      "Converge y asciende, formando nubes",
+      "Converge y desciende",
+      "Diverge y asciende"
+    ],
     "answer": 1,
     "explanation": "De ahí la lluvia y el viento."
   },
@@ -254,9 +274,9 @@
     "id": "g-0403",
     "topic": "meteo",
     "q": "Fuerza 8 en la escala Beaufort corresponde a…",
-    "options": ["Frescachón", "Temporal (34–40 nudos)", "Calma", "Bonancible"],
+    "options": ["Frescachón", "Temporal", "Temporal fuerte", "Fresco"],
     "answer": 1,
-    "explanation": "Aviso de temporal."
+    "explanation": "Fuerza 8 es «temporal»: es la palabra que usan partes y avisos. No hace falta memorizar la tabla de nudos."
   },
   {
     "id": "g-0404",
@@ -341,7 +361,7 @@
     "q": "El receptor automático de avisos meteorológicos y de navegación en 518 kHz es el…",
     "options": ["GPS", "NAVTEX", "AIS", "Radar"],
     "answer": 1,
-    "explanation": "490 kHz en español."
+    "explanation": "NAVTEX imprime automáticamente avisos y boletines: 518 kHz en inglés, 490 kHz en español."
   },
   {
     "id": "g-0914",
@@ -354,10 +374,10 @@
   {
     "id": "g-0915",
     "topic": "meteo",
-    "q": "Según el manual, una navegación puede considerarse razonablemente segura, estudiando antes el tiempo, si no supera unas…",
-    "options": ["6 horas", "48–72 horas", "7 días", "15 días"],
+    "q": "¿Hasta dónde son bastante fiables las previsiones meteorológicas a corto plazo?",
+    "options": ["Unas horas", "Uno o dos días", "Una semana", "Quince días"],
     "answer": 1,
-    "explanation": "Es el horizonte de las previsiones fiables a corto plazo."
+    "explanation": "A uno o dos días son bastante fiables; más allá, tómalas como tendencia y vuelve a consultarlas antes de salir."
   },
   {
     "id": "g-0916",
@@ -370,10 +390,10 @@
   {
     "id": "g-0917",
     "topic": "meteo",
-    "q": "En la web de AEMET, los mapas isobáricos de previsión se actualizan cada…",
-    "options": ["Hora", "3 horas", "6 horas", "24 horas"],
-    "answer": 2,
-    "explanation": "Con previsión a 72 horas."
+    "q": "En un mapa del tiempo, cuando las isobaras están muy juntas…",
+    "options": ["Hay mucho viento", "Hay calma", "Hay niebla", "Sube la temperatura"],
+    "answer": 0,
+    "explanation": "Isobaras juntas = gradiente de presión fuerte = viento fuerte. Muy separadas, poco viento."
   },
   {
     "id": "g-0918",
@@ -434,15 +454,20 @@
     "q": "Un pascal equivale a…",
     "options": ["1 baria", "10 barias", "100 barias", "1 milibar"],
     "answer": 1,
-    "explanation": "Según el manual."
+    "explanation": "1 Pa = 1 N/m² = 10⁵ dinas / 10⁴ cm² = 10 dinas/cm² = 10 barias."
   },
   {
     "id": "g-0925",
     "topic": "meteo",
     "q": "El valor normal de la presión al nivel del mar es…",
-    "options": ["1000 hPa", "760 mm = 1013,25 hPa = 1 atmósfera", "1020 mb", "750 mm"],
-    "answer": 1,
-    "explanation": "A 0 °C y 45° de latitud."
+    "options": [
+      "760 mm = 1013,2 hPa = 1 atm",
+      "780 mm = 1040 hPa = 1 atm",
+      "740 mm = 992 hPa = 1 atm",
+      "760 mm = 1000 hPa = 2 atm"
+    ],
+    "answer": 0,
+    "explanation": "Presión normal: 760 mm de mercurio = 1013,2 hPa (mb) = 1 atmósfera."
   },
   {
     "id": "g-0926",
@@ -505,15 +530,15 @@
     "q": "Una subida brusca y rápida del barómetro indica…",
     "options": ["Mejoría sin viento", "Mejoría pero con vientos fuertes", "Empeoramiento", "Calma chicha"],
     "answer": 1,
-    "explanation": "Por el gradiente existente."
+    "explanation": "Con una subida brusca suele entrar viento fuerte por el gradiente. Pero ojo: si el examen dice solo «subida significativa», la respuesta es «mejoría del tiempo»."
   },
   {
     "id": "g-0932",
     "topic": "meteo",
-    "q": "Según el manual, una oscilación es suave y lenta cuando en una hora no supera…",
-    "options": ["0,5 mb", "1,3 mb", "2 mb", "5 mb"],
+    "q": "¿A partir de cuántos hPa de caída en 3 horas se considera una señal clara de viento fuerte?",
+    "options": ["0,5 hPa", "3 hPa", "30 hPa", "100 hPa"],
     "answer": 1,
-    "explanation": "Es grande cuando llega a 2 mb en una hora."
+    "explanation": "Más de 3 hPa en 3 horas: señal clara de viento fuerte; más de 6, temporal probable."
   },
   {
     "id": "g-0933",
@@ -526,7 +551,7 @@
       "El viento aparente"
     ],
     "answer": 1,
-    "explanation": "Pregunta real (julio 2026)."
+    "explanation": "Diferencia de presión entre dos puntos al mismo nivel por unidad de distancia; cuanto mayor (isobaras más juntas), más viento."
   },
   {
     "id": "g-0934",
@@ -602,7 +627,7 @@
       "Solo cambia de noche"
     ],
     "answer": 1,
-    "explanation": "Pregunta real (2024)."
+    "explanation": "En una borrasca la presión baja hacia el centro; en el anticiclón sube hacia el centro."
   },
   {
     "id": "g-0941",
@@ -616,22 +641,27 @@
     "id": "g-0942",
     "topic": "meteo",
     "q": "Las bajas presiones se forman cuando el aire…",
-    "options": ["Se enfría y desciende", "Se calienta, se aligera y asciende", "Se seca", "Se para"],
+    "options": [
+      "Se enfría y desciende",
+      "Se calienta, se aligera y asciende",
+      "Se enfría y asciende",
+      "Se calienta y desciende"
+    ],
     "answer": 1,
     "explanation": "Los anticiclones, cuando se hace más pesado y desciende."
   },
   {
     "id": "g-0943",
     "topic": "meteo",
-    "q": "En una borrasca del hemisferio norte, el viento gira…",
+    "q": "En una borrasca del hemisferio sur, el viento gira…",
     "options": [
-      "En el sentido de las agujas del reloj",
-      "En sentido contrario a las agujas del reloj, hacia el centro",
-      "Alejándose del centro",
+      "En sentido horario y hacia dentro",
+      "En sentido antihorario y hacia dentro",
+      "En sentido horario y hacia fuera",
       "Sin dirección fija"
     ],
-    "answer": 1,
-    "explanation": "A unos 10–30° de las isobaras."
+    "answer": 0,
+    "explanation": "En el hemisferio sur todo se invierte: la borrasca gira en sentido horario (hacia dentro) y el anticiclón, antihorario."
   },
   {
     "id": "g-0944",
@@ -656,11 +686,11 @@
     "options": [
       "Se mueven muy rápido",
       "Son casi estacionarios y toman el nombre de su zona",
-      "Solo existen en invierno",
-      "Son bajas presiones"
+      "Se desplazan de oeste a este como las borrascas",
+      "Solo existen en invierno"
     ],
     "answer": 1,
-    "explanation": "Se mueven muy lentamente."
+    "explanation": "Los anticiclones se mueven muy despacio y suelen ser de gran extensión; las borrascas sí van de oeste a este."
   },
   {
     "id": "g-0947",
@@ -702,10 +732,10 @@
   {
     "id": "g-0951",
     "topic": "meteo",
-    "q": "El instrumento que mide la intensidad del viento es el…",
-    "options": ["Barómetro", "Anemómetro", "Higrómetro", "Catavientos"],
+    "q": "Para conocer la dirección del viento en puerto se usa…",
+    "options": ["El anemómetro", "Una veleta o un catavientos (manga)", "El barómetro", "El higrómetro"],
     "answer": 1,
-    "explanation": "La veleta da la dirección."
+    "explanation": "Veleta y catavientos dan la dirección; el anemómetro, la intensidad."
   },
   {
     "id": "g-0952",
@@ -719,9 +749,14 @@
     "id": "g-0953",
     "topic": "meteo",
     "q": "El viento real se mide…",
-    "options": ["Navegando a toda máquina", "Con el barco parado", "Con viento de popa", "De noche"],
+    "options": [
+      "Navegando de ceñida",
+      "Con el barco parado",
+      "Con el barco a rumbo y velocidad constantes",
+      "Con viento de popa"
+    ],
     "answer": 1,
-    "explanation": "Navegando se mide el aparente."
+    "explanation": "Con el barco parado no hay viento de la marcha: lo que marca el anemómetro es el real. Navegando se mide el aparente."
   },
   {
     "id": "g-0954",
@@ -755,7 +790,7 @@
     "q": "Con viento real por el través, el viento aparente…",
     "options": ["Entra más a popa", "Entra más a proa que el real", "Coincide con el real", "Desaparece"],
     "answer": 1,
-    "explanation": "Pregunta real (julio 2023)."
+    "explanation": "Al sumar el viento de la marcha, que viene de proa, el aparente se adelanta respecto al real."
   },
   {
     "id": "g-0957",
@@ -771,12 +806,12 @@
     "q": "La utilidad de la escala Beaufort a bordo es…",
     "options": [
       "Medir la presión",
-      "Relacionar los nudos del anemómetro con las fuerzas de los partes",
-      "Medir las olas",
+      "Identificar la fuerza del viento (por el aspecto de la mar o por los nudos)",
+      "Medir la altura de las olas",
       "Calcular la marea"
     ],
     "answer": 1,
-    "explanation": "Y decidir la superficie vélica."
+    "explanation": "Beaufort mide la fuerza del viento (0 a 12); el estado de la mar es la escala Douglas."
   },
   {
     "id": "g-0959",
@@ -807,10 +842,15 @@
   {
     "id": "g-0961",
     "topic": "meteo",
-    "q": "El terral se nota hasta unas…",
-    "options": ["2 millas", "20 millas mar adentro", "100 millas", "50 km tierra adentro"],
-    "answer": 1,
-    "explanation": "La virazón llega hasta unos 50 km tierra adentro."
+    "q": "Las brisas costeras (terral y virazón) aparecen sobre todo cuando…",
+    "options": [
+      "No hay viento general (sin gradiente de presión)",
+      "Pasa un frente frío",
+      "Sopla un temporal del norte",
+      "Hay una borrasca encima"
+    ],
+    "answer": 0,
+    "explanation": "Son vientos locales por la diferencia de temperatura entre tierra y mar; con viento general fuerte, este manda y las borra."
   },
   {
     "id": "g-0962",
@@ -836,7 +876,7 @@
       "Profundidad y salinidad"
     ],
     "answer": 1,
-    "explanation": "Pregunta real (2021)."
+    "explanation": "Más viento, durante más tiempo (persistencia) y sobre más distancia (fetch): olas más altas."
   },
   {
     "id": "g-0964",

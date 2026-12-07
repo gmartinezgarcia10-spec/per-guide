@@ -722,7 +722,7 @@
     "q": "Cuando un viento disminuye su intensidad ya sea total o parcial, decimos que:",
     "options": ["Calma", "Rola", "Refresca", "Rachea"],
     "answer": 0,
-    "explanation": "La clave usa «calma» para el viento que cae. (Lo correcto sería «amaina» si baja y «calma» si cesa del todo.)",
+    "explanation": "Calmar: disminuir la fuerza del viento, total o parcialmente. Es el término del temario oficial (RD 875/2014). «Amainar» significa lo mismo, pero el examen usa «calma».",
     "gva": {
       "index": 572,
       "sittings": ["2023-09"]
