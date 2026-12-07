@@ -970,7 +970,7 @@
     "q": "¿Qué forma no pueden tener las boyas de las marcas laterales?",
     "options": ["Cónica", "De castillete", "Esférica", "Cilíndrica"],
     "answer": 2,
-    "explanation": "Las laterales no son esféricas: la esfera es propia de las aguas navegables.",
+    "explanation": "Las laterales solo pueden ser cilíndricas o cónicas (o castillete/espeque). La esfera es la forma típica de las aguas navegables (las especiales también pueden usarla).",
     "gva": {
       "index": 596,
       "sittings": ["2024-04"]

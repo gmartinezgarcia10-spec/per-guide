@@ -50,7 +50,7 @@ test("migrated progress shows up in the plan and progress views", async ({ page,
   await open("plan");
   await expect(page.locator("#continueBox")).toContainText("Toca repasar hoy: 1");
   await open("progreso");
-  await expect(page.locator(VIEW)).toContainText("Preguntas que no he visto (2059)");
+  await expect(page.locator(VIEW)).toContainText("Preguntas que no he visto (2064)");
   await expect(page.locator(VIEW)).toContainText("Repasar mis fallos (1)");
   await expect(page.locator("#activity tr")).toHaveCount(3); // header + 2 answers
   // "Vuelve" column comes from src/learn/srs.ts nextReviewLabel.

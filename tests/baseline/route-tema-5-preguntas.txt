@@ -31,13 +31,17 @@ Las marcas: forma, color, tope y luz
 El sistema cardinal
 Luces: ritmos, fase y periodo
 ¿Qué marca es?
-Preguntas de examen (179)
+Preguntas de examen (184)
 5.1
 IALA región A y sentido del balizamiento
 
 España está en la región A de IALA (Europa, África, casi toda Asia y Oceanía). En la región B (América, Japón, Corea, Filipinas) se invierten los colores laterales: allí la roja va a estribor al entrar.
 
+El balizamiento de playas (boyas amarillas a 200 m de la costa, canales de acceso con una lateral roja y otra verde en la entrada) se estudia en el Tema 4.
+
 El sentido convencional del balizamiento es el de quien entra en puerto viniendo de la mar (o remonta un río). Cuando puede haber duda, la carta lo indica con una flecha magenta.
+
+Las farolas de los diques de la bocana siguen el mismo código: entrando, la roja queda a babor y la verde a estribor.
 
 INTERACTIVO · ENTRANDO Y SALIENDO
 PUERTO
@@ -51,19 +55,19 @@ Truco. «Roja a babor entrando»: piensa en el vino tinto que te bebes al volver
 5.2
 Sistema IALA/AISM: qué balizan y cómo se distinguen
 
-La AISM (Asociación Internacional de Señalización Marítima; en inglés IALA) define seis tipos de marcas, combinables entre sí: laterales, cardinales, peligro aislado, aguas navegables, especiales y peligro nuevo.
+La AISM (Asociación Internacional de Señalización Marítima; en inglés IALA) reúne en un mismo sistema varias familias de marcas que se pueden combinar. El sistema clásico tiene cinco tipos: laterales, cardinales, peligro aislado, aguas navegables y especiales. La recomendación vigente de la AISM (R1001, 2022) cuenta además un sexto, la boya de emergencia para naufragios (azul y amarilla). En el examen GVA la respuesta sigue siendo 5.
 
-Qué balizan: límites laterales de los canales, peligros naturales y obstáculos (naufragios), recalada y rumbo a seguir, otras zonas de interés y peligros nuevos. No se incluyen faros, luces de sector, enfilaciones, buques faro ni grandes boyas de navegación.
+Piensa en para qué te sirven: te dicen por dónde va el canal, dónde hay un peligro (un bajo, una roca, un pecio, incluso uno recién descubierto), por dónde recalar y qué zonas tienen un uso especial. Lo que queda fuera de este sistema son las grandes ayudas a la navegación: faros, luces de sector, enfilaciones, buques faro y las grandes boyas de recalada oceánica.
 
-DE DÍA
-Forma: castillete, espeque, cónica, cilíndrica o esférica.
-Color: rojo, verde, negro, amarillo, blanco, y combinaciones negro-rojo, amarillo-negro, blanco-rojo y amarillo-azul.
-Tope: cilindro, cono, esfera, aspa o cruz; rojo, verde, negro o amarillo.
-DE NOCHE
-Color de la luz: blanco, amarillo, rojo o verde (y azul en el peligro nuevo).
-Ritmo: destellos, ocultaciones, centelleos o isofase.
+DE DÍA TE FIJAS EN TRES COSAS
+El color y cómo va pintado: liso (rojo, verde, amarillo), en bandas horizontales (cardinales, peligro aislado, bifurcaciones) o en franjas verticales (aguas navegables, peligro nuevo).
+La marca de tope, que es lo que mejor se ve de lejos: cilindro, cono, una o dos esferas, conos dobles, aspa o cruz.
+La forma del cuerpo: cilíndrica, cónica, esférica, o castillete y espeque, que valen para casi todas.
+DE NOCHE, SOLO EN LA LUZ
+Su color: roja o verde (laterales), amarilla (especiales), blanca (cardinales, peligro aislado, aguas navegables), azul y amarilla (peligro nuevo).
+Su ritmo: destellos, ocultaciones, centelleos, isofase o Morse.
 
-También pueden señalizarse con símbolos electrónicos, como complemento de una marca física o de forma exclusiva (marcas virtuales).
+Una marca puede existir también solo como señal electrónica en el AIS (marca virtual), sola o reforzando una boya real.
 
 Marcas laterales en detalle
 Balizan canales en ríos, rías, aguas someras y bocanas. El sentido convencional es el de quien viene de alta mar hacia un puerto, estuario o río; o el que fije la autoridad, y en principio siguiendo las costas en el sentido de las agujas del reloj.
@@ -73,24 +77,26 @@ Las luces pueden ser sincronizadas (destellan a la vez) o secuenciales (una tras
 Bifurcación: el color dominante y el tope dicen por dónde se deja; la franja central de otro color avisa de que hay bifurcación; de noche, la luz 2+1. Canal principal a estribor → marca roja con franja verde, cilíndrica, tope cilindro rojo, luz roja Fl(2+1), se deja por babor. Canal principal a babor → verde con franja roja, cónica, tope cono verde, luz verde Fl(2+1), se deja por estribor.
 Cardinales: uso y periodos
 Los cuadrantes se limitan por las demoras verdaderas NW-NE, NE-SE, SE-SW y SW-NW tomadas desde el punto a balizar. La marca se llama como el cuadrante donde está y se pasa por ese lado: la Norte se pasa por el norte y deja el peligro al sur.
-Sirven para indicar dónde están las aguas más profundas, el lado por el que salvar un peligro, o una configuración especial del canal (recodo, confluencia, bifurcación, extremo de un bajo). Son iguales en las regiones A y B. No conviene abusar de ellas: sus luces blancas pueden confundirse.
-Castillete o espeque, con bandas horizontales amarillas y negras. El tope de dos conos es su característica diurna más importante, lo más grande posible y bien separados.
+Sirven para indicar dónde están las aguas más profundas, el lado por el que salvar un peligro, o una configuración especial del canal (recodo, confluencia, bifurcación, extremo de un bajo). Son iguales en las regiones A y B.
+Trampa de examen: «una zona o configuración a la que se refieren las publicaciones náuticas» es la definición de las marcas especiales, no de las cardinales. Las cardinales indican dónde están las aguas profundas y navegables.
+Castillete o espeque, con bandas horizontales amarillas y negras. De día lo que las delata son los dos conos negros superpuestos del tope: busca hacia dónde apuntan antes que los colores.
 Luz blanca Q o VQ. N: continua. E: 3 centelleos, periodo 5 o 10 s. S: 6 centelleos + 1 destello largo, periodo 10 o 15 s. W: 9 centelleos, periodo 10 o 15 s.
 Peligro aislado, aguas navegables, especiales y peligro nuevo
-Peligro aislado: sobre un peligro con aguas navegables alrededor; a menudo un espeque clavado en el propio bajo. Negra con franjas horizontales rojas, forma libre (mejor castillete o espeque, que no se confunda con las laterales), tope de dos esferas negras, luz blanca en grupos de 2 destellos. Se pasa a distancia prudente, preferiblemente por sotavento con mal tiempo.
+Peligro aislado: sobre un peligro con aguas navegables alrededor; a menudo un espeque clavado en el propio bajo. Negra con franjas horizontales rojas, forma libre (mejor castillete o espeque, que no se confunda con las laterales), tope de dos esferas negras, luz blanca en grupos de 2 destellos. Se puede pasar por cualquier lado, a distancia prudente (con mal tiempo, por buena marinería, mejor por sotavento).
 Aguas navegables: no señalan peligro; marcan eje o centro de canal, recalada, entrada de un puerto o estuario, o el mejor paso bajo un puente. Esférica, castillete o espeque, franjas verticales rojas y blancas, tope una esfera roja. Luz blanca isofase, ocultaciones, un destello largo cada 10 s o Morse «A».
-Especiales: zonas que se entienden mirando la carta. Ejemplos: boyas oceanográficas (SADO), separación de tráfico donde el balizamiento normal confunda, vertederos, ejercicios militares, cables o conductos submarinos, zonas reservadas al recreo, límites de fondeaderos, parques de energía renovable en el mar y acuicultura. Amarillas, forma libre, tope aspa amarilla y luz amarilla de cualquier ritmo que no se confunda.
-Peligro nuevo: peligro recién descubierto que aún no figura en las publicaciones (bancos, escollos, naufragios). Se puede balizar con laterales, cardinales, peligro aislado o con la boya de emergencia: castillete o espeque, franjas verticales azules y amarillas en igual número, tope cruz amarilla vertical, y luz azul 1 s y amarilla 1 s con 0,5 s de oscuridad entre ambas. Si el riesgo es alto se duplica alguna marca (idéntica a su pareja). Si se usa una lateral luminosa, su luz será Q o VQ. Puede llevar racón «D» («manténgase separado de mí») o AIS (incluso solo marcas virtuales). Se retira cuando el peligro ya se ha difundido o ha desaparecido.
-Simulacro: entrando en un estuario
-Por estribor, cuatro marcas especiales amarillas rodean una piscifactoría: no pasar entre ellas.
-Por la amura de estribor, una marca de peligro nuevo azul y amarilla sobre un barco hundido: darle resguardo.
-En el eje del canal, una marca de aguas navegables señala la entrada al estuario.
-Ya en el canal: rojas por babor y verdes por estribor.
-Un peligro aislado: darle resguardo (aquí se deja por babor).
-Una bifurcación con el canal principal a babor (verde con franja roja): se deja por estribor.
-Una bifurcación con el canal principal a estribor (roja con franja verde): se deja por babor.
-Un barco que sale hacia el mar ve todo al revés: rojas por estribor y verdes por babor.
-Al salir, una cardinal Sur por la amura de babor le dice que las aguas profundas están entre el SW y el SE de la marca.
+Especiales: zonas que se entienden mirando la carta. Ejemplos: boyas oceanográficas (SADO), separación de tráfico donde el balizamiento normal confunda, vertederos, ejercicios militares, cables o conductos submarinos, zonas reservadas al recreo, límites de fondeaderos, parques de energía renovable en el mar, acuicultura y zonas protegidas (reservas marinas). Amarillas, forma libre, tope aspa amarilla y luz amarilla de cualquier ritmo que no se confunda.
+Peligro nuevo: peligro recién descubierto que aún no figura en las publicaciones (bancos, escollos, naufragios). Se puede balizar con laterales, cardinales, peligro aislado o con la boya de emergencia: castillete o espeque, franjas verticales azules y amarillas en igual número, tope cruz amarilla vertical, y luz azul 1 s y amarilla 1 s con 0,5 s de oscuridad entre ambas. Si el riesgo es alto se duplica alguna marca (idéntica a su pareja). Si se usa una lateral luminosa, su luz será Q o VQ. Puede llevar un racón que emite la letra Morse D (— · ·) o AIS (incluso solo marcas virtuales). Se retira cuando el peligro ya se ha difundido o ha desaparecido.
+Simulacro: de noche hacia la desembocadura de un río
+
+Vienes de mar abierto hacia un puerto deportivo que está río arriba. Repasa qué haces con cada marca que aparece:
+
+Lejos aún, una luz blanca DL cada 10 s: es la aguas navegables de recalada. Puedes pasarla por cualquier lado; te dice que vas bien hacia la entrada.
+A estribor, varias luces amarillas: especiales alrededor de unas jaulas de acuicultura. La carta te dirá qué son; no te metas entre ellas.
+Por la proa, una luz azul y amarilla alternativas: un peligro nuevo, quizá un pecio de la última tormenta que aún no sale en la carta. Dale mucho resguardo.
+Ya en el río, luces rojas a babor y verdes a estribor: estás entrando, así que las dejas así. Las rojas llevan número par y las verdes impar, contando desde la mar.
+En mitad del cauce, una luz blanca GpD(2): un peligro aislado sobre una roca con agua alrededor. Pásala por el lado que quieras, con margen.
+Una luz verde GpD(2+1): bifurcación con el canal principal a babor. Si sigues el canal principal, la dejas por estribor como cualquier verde.
+De vuelta, saliendo hacia la mar, todo se invierte: las rojas te quedan a estribor y las verdes a babor. Si por la amura ves una luz blanca Ct(6)+DL, es una cardinal Sur: el agua buena está al sur de ella.
 5.3
 Las marcas: forma, color, tope y luz
 
@@ -161,6 +167,7 @@ estribor
 LUZ DE LA MARCA SELECCIONADA
 Elige una marca
 Solo tres tipos de marca llevan luz blanca: cardinales, peligro aislado y aguas navegables. Las laterales, roja o verde. La especial, amarilla. El peligro nuevo, azul y amarilla alternativas.
+Trampa: «no existe dicha marca». El examen describe a veces combinaciones imposibles, como un espeque rojo y verde con un aspa amarilla encima, o una marca verde con un cono que apunta hacia abajo. Si el color, la forma y el tope no casan con ninguna marca, esa es la respuesta.
 5.4
 El sistema cardinal
 PELIGRO
@@ -174,44 +181,52 @@ Una marca cardinal se coloca en un cuadrante respecto al peligro y te dice por q
 Conos: apuntan hacia donde está el negro. Arriba y arriba: negro arriba (N). Abajo y abajo: negro abajo (S). Bases juntas: negro arriba y abajo (E). Vértices juntos: negro en medio (W).
 Luces: piensa en un reloj. E = 3 centelleos (las 3), S = 6 (+ uno largo para distinguirla), W = 9, N = continua (las 12, o las 0).
 Todas las cardinales tienen luz blanca, Q o VQ.
+Ojo a la redacción. «Pasar por el sur» de una cardinal Sur es lo mismo que «dejarla por el norte»: la marca te queda al norte. El peligro está en el lado contrario al nombre de la marca: una cardinal Sur tiene el peligro al norte.
+Con rumbo y la cardinal por la proa. Pregunta típica: «navegando al 270° ves por la proa una cardinal…, ¿a qué banda caes?». Primero decide por qué lado pasar (el de su nombre) y luego dónde queda ese lado con tu rumbo:
+Rumbo 270°: el norte a estribor, el sur a babor.
+Rumbo 090°: el norte a babor, el sur a estribor.
+Rumbo 000°: el este a estribor, el oeste a babor.
+Rumbo 180°: el este a babor, el oeste a estribor.
+Ejemplo: al 270° con dos conos hacia abajo (cardinal Sur), pasas por el sur, así que caes a babor.
 Toca una cardinal del dibujo.
 5.5
 Luces: ritmos, fase y periodo
 INTERACTIVO · REPRODUCE CADA RITMO
 Q
-Centelleante continua: 60 destellos/min
+· examen: Ct BCentelleante continua: 60 destellos/min
 VQ
-Centelleante rápida: 120 destellos/min
+· examen: CtR BCentelleante rápida: 120 destellos/min
 Q(3) 10s
-3 centelleos cada 10 s
+· examen: Ct(3) B 10s3 centelleos cada 10 s
 Q(6)+LFl 15s
-6 centelleos + 1 destello largo cada 15 s
+· examen: Ct(6)+DL B 15s6 centelleos + 1 destello largo cada 15 s
 Q(9) 15s
-9 centelleos cada 15 s
+· examen: Ct(9) B 15s9 centelleos cada 15 s
 Fl(2) 5s
-Grupo de 2 destellos cada 5 s
+· examen: GpD(2) B 5sGrupo de 2 destellos cada 5 s
 Iso 4s
-Isofase: luz y oscuridad de igual duración
+· examen: Iso B 4sIsofase: luz y oscuridad de igual duración
 LFl 10s
-Destello largo (≥2 s) cada 10 s
+· examen: DL B 10sDestello largo (≥2 s) cada 10 s
 Mo(A) 6s
-Morse «A» (· —) cada 6 s
+· examen: Mo(A) B 6sMorse «A» (· —) cada 6 s
 Oc 4s
-Ocultación: más luz que oscuridad
+· examen: Oc B 4sOcultación: más luz que oscuridad
 Fl R 4s
-Destello rojo cada 4 s (babor)
+· examen: D R 4sDestello rojo cada 4 s (babor)
 Fl G 4s
-Destello verde cada 4 s (estribor)
+· examen: D V 4sDestello verde cada 4 s (estribor)
 Fl(2+1) R 10s
-Grupo 2+1 rojo: canal principal a estribor
+· examen: GpD(2+1) R 10sGrupo 2+1 rojo: canal principal a estribor
 Fl(2+1) G 10s
-Grupo 2+1 verde: canal principal a babor
+· examen: GpD(2+1) V 10sGrupo 2+1 verde: canal principal a babor
 Fl Y 5s
-Destello amarillo: marca especial
+· examen: D Am 5sDestello amarillo: marca especial
 Al Bu Y
-Azul 1 s y amarilla 1 s, con 0,5 s de oscuridad entre ambas: peligro nuevo
+· examen: Alt Az AmAzul 1 s y amarilla 1 s, con 0,5 s de oscuridad entre ambas: peligro nuevo
 Fase: cada uno de los aspectos de la luz (luz u oscuridad) dentro de la secuencia. Periodo: duración de un ciclo completo hasta que se repite. Característica: el conjunto de ritmo, color y periodo que identifica a una luz, como Fl(3) W 10s.
-Fl destello (luz más corta que la oscuridad). LFl destello largo (≥ 2 s). Oc ocultación (luz más larga que la oscuridad). Iso isofase (iguales). Q centelleante, 50–60/min. VQ centelleante rápida, 100–120/min. Al alternativa (cambia de color). Mo Morse. F fija.
+Fl destello (luz más corta que la oscuridad). LFl destello largo (≥ 2 s). Oc ocultación (luz más larga que la oscuridad). Iso isofase (iguales). Q centelleante, 50–79/min (normalmente 50 o 60). VQ centelleante rápida, 80–159/min (normalmente 100 o 120). Al alternativa (cambia de color). Mo Morse. F fija.
+Así lo escribe el examen (cartas y libros de faros españoles): F fija, D destello, GpD(n) grupo de destellos, DL destello largo, Oc ocultación, Iso isofase, Ct centelleante, CtR centelleante rápida, Mo Morse, Alt alternativa. Colores: B blanca, R roja, V verde, Am amarilla, Az azul. El examen escribe «GpD(2+1)», no «Fl(2+1)».
 Los faros se identifican por su característica y aparecen en el Libro de Faros y Señales de Niebla y en la carta, con su alcance en millas. Algunos tienen sectores de distinto color que marcan peligros o canales.
 5.6
 ¿Qué marca es?
@@ -226,34 +241,34 @@ Solo la luz (de noche)
 PARA FIJAR CONOCIMIENTOS
 Preguntas de examen del tema
 
-179 preguntas en el banco de este tema. Elige cuántas hacer; las que no has visto y las que fallaste se pueden repasar aparte.
+184 preguntas en el banco de este tema. Elige cuántas hacer; las que no has visto y las que fallaste se pueden repasar aparte.
 
-Tu progreso en este tema: 0/179 vistas · 0 dominadas.
+Tu progreso en este tema: 0/184 vistas · 0 dominadas.
 
 Preguntas:
-Todas (2061)
+Todas (2066)
 Exámenes reales (956)
-Banco de la guía (1105)
+Banco de la guía (1110)
 10 preguntas
 25 preguntas
-Todas (179)
-No vistas (179)
+Todas (184)
+No vistas (184)
 Mis fallos (0)
 Repetidas en exámenes (15)
 PREGUNTA 1 DE 10 · NUEVA
 0 aciertos
-Examen real · salió 2 veces
+Examen real · Abril 2021
 
-¿Cómo son las franjas de colores en una marca de aguas navegables?
+Las marcas laterales rojas y verdes indican:
 
 A
-Horizontales
+Los límites exteriores de un área militar y peligrosa no navegable.
 B
-Verticales
+Una zona de vertidos químicos peligrosa para la navegación.
 C
-En diagonal
+Los límites de áreas especiales de baño en las playas.
 D
-Perpendiculares entre ellas
+Los lados de babor y estribor respectivamente de un canal.
 Terminar aquí
 ← 4. Legislación
 6. Reglamento (RIPA) →
