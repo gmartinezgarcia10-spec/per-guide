@@ -51,7 +51,7 @@
     "q": "Podemos verter aguas sucias a la mar según la Orden FOM 1144/2003, a más de 12 millas siempre y cuando la velocidad del barco sea:",
     "options": ["1 nudo.", "2 nudos.", "3 nudos.", "Superior a 4 nudos."],
     "answer": 3,
-    "explanation": "Pregunta de la Orden FOM/1144/2003: aguas sucias sin tratar a más de 12 mn y a 4 nudos o más.",
+    "explanation": "La Orden FOM/1144/2003 está derogada, pero el RD 339/2021 (art. 23) mantiene la regla: sin tratar, a más de 12 mn; lo almacenado, poco a poco y navegando a 4 nudos o más.",
     "gva": {
       "index": 56,
       "sittings": ["2021-04"]
@@ -63,7 +63,7 @@
     "q": "Las zonas situadas en el interior de una banda litoral, paralela a la costa, en la cual la navegación está prohibida tienen una anchura de ….",
     "options": ["500 metros", "200 metros.", "30 metros.", "2 millas náuticas"],
     "answer": 1,
-    "explanation": "Franja de 200 m en playas balizadas (50 m en el resto del litoral).",
+    "explanation": "Zona de baño balizada: prohibido navegar dentro (suele llegar a 200 m). Sin balizar, se presume de 200 m en playas y 50 m en el resto, a 3 nudos como máximo (RD 876/2014, art. 73).",
     "gva": {
       "index": 100,
       "sittings": ["2021-07"]
@@ -109,7 +109,7 @@
       "Roja con una franja diagonal blanca."
     ],
     "answer": 3,
-    "explanation": "Bravo modificada (o «A» regional): roja con franja diagonal blanca = buceadores.",
+    "explanation": "Bravo modificada: roja con franja diagonal blanca. Mismo significado que la Alfa (buceadores).",
     "gva": {
       "index": 146,
       "sittings": ["2021-06"]
@@ -278,7 +278,7 @@
     "q": "En algunos espacios protegidos del medio marino en el mar Mediterráneo, existe una planta marina (fanerógama) que se extiende formando extensas praderas en el fondo cerca de la costa, y es la:",
     "options": ["Gorgonia", "Radofícea o alga roja", "Feofícea o alga parda", "Posidonia oceánica"],
     "answer": 3,
-    "explanation": "Posidonia oceánica. En la Comunitat Valenciana está prohibido fondear sobre ella (Decreto 64/2022).",
+    "explanation": "Posidonia oceánica, una fanerógama. Fondear sobre ella está prohibido en el Mediterráneo español (RD 191/2026; en la Comunitat Valenciana, también por el Decreto 64/2022).",
     "gva": {
       "index": 415,
       "sittings": ["2023-02"]
@@ -561,7 +561,7 @@
       "En la mar a más de 3 millas de la costa más próxima"
     ],
     "answer": 3,
-    "explanation": "Aguas sucias (tratadas): a más de 3 mn de la costa.",
+    "explanation": "Aguas sucias (desmenuzadas y desinfectadas): a más de 3 mn de la costa.",
     "gva": {
       "index": 803,
       "sittings": ["2025-09"]
@@ -578,7 +578,7 @@
       "Siempre que sean productos avícolas introducidos, incluidas las aves o partes de aves."
     ],
     "answer": 2,
-    "explanation": "MARPOL V, zona especial: restos de comida a no menos de 12 mn y lo más lejos posible.",
+    "explanation": "Zona especial: restos de comida a 12 mn o más y lo más lejos posible. Además deben ir triturados (25 mm), pero eso solo no basta: por eso la «a» es incorrecta.",
     "gva": {
       "index": 843,
       "sittings": ["2026-04"]
