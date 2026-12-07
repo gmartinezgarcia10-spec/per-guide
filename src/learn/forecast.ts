@@ -1,7 +1,10 @@
 // Pass forecast: "what's my chance of passing if the exam were today?"
 //
 // Per topic, accuracy is uncertain, so it's modelled as Beta(3 + correct, 2 + wrong): a 60 % prior
-// worth 5 answers, updated with every answer given. Each simulated exam draws an accuracy per topic,
+// worth 5 answers, updated with what you know now. Each answered question counts once, by its latest
+// result (the same rule as "dominada"), so drilling one easy question doesn't inflate the estimate;
+// and that result is weighted by its age (half-life HALF_LIFE_DAYS), so recent answers count more
+// than old ones. See docs/decisions/0006-forecast-recency.md. Each simulated exam draws an accuracy per topic,
 // answers that topic's questions with it, and applies the official rule (≥ 32 correct and the topic
 // minimums). The leverage of a topic is how much the pass rate rises if its accuracy were 10 points higher.
 //
@@ -42,24 +45,50 @@ export function rbeta(a: number, b: number, rng: Rng = Math.random): number {
   return x / (x + rgamma(b, rng));
 }
 
-/** Sum correct answers and attempts per topic from saved stats. */
+export const HALF_LIFE_DAYS = 21;
+const DAY = 86_400_000;
+
+/** Weight of an answer given at `ts`: 1 now, ½ after HALF_LIFE_DAYS. Unknown time counts as one half-life old. */
+export function recencyWeight(ts: number | undefined, now: number): number {
+  if (ts === undefined || !Number.isFinite(ts)) return 0.5;
+  const ageDays = Math.max(0, now - ts) / DAY;
+  return 0.5 ** (ageDays / HALF_LIFE_DAYS);
+}
+
+/**
+ * Effective [correct, answered] per topic from saved stats: each answered question adds its recency
+ * weight once, to `correct` if its latest answer was right. Values are fractional.
+ */
 export function topicAccuracy<Q>(
   bank: readonly Q[],
   stats: Record<string, Stat>,
   key: (q: Q) => string,
   topic: (q: Q) => string,
+  now: number = Date.now(),
 ): TopicAccuracy {
   const A = Object.fromEntries(TOPICS.map((t) => [t.id, [0, 0]])) as TopicAccuracy;
   for (const q of bank) {
     const s = stats[key(q)];
     const id = topic(q);
     const acc = Object.hasOwn(A, id) ? A[id as TopicId] : undefined;
-    if (s && acc) {
-      acc[0] += s[1];
-      acc[1] += s[0];
+    if (s && acc && s[0] > 0) {
+      const w = recencyWeight(s[3], now);
+      if (s[2]) acc[0] += w;
+      acc[1] += w;
     }
   }
   return A;
+}
+
+/** Distinct questions answered at least once (the forecast is shown from 40). */
+export function answeredCount<Q>(
+  bank: readonly Q[],
+  stats: Record<string, Stat>,
+  key: (q: Q) => string,
+): number {
+  let n = 0;
+  for (const q of bank) if ((stats[key(q)]?.[0] ?? 0) > 0) n++;
+  return n;
 }
 
 export interface Simulation {
@@ -111,11 +140,13 @@ export interface ForecastOptions {
   n?: number;
   /** Simulated exams per topic for the leverage ranking. */
   nLeverage?: number;
+  /** Distinct questions answered, for display; defaults to the (weighted) total in A. */
+  answered?: number;
 }
 
 export function forecast(A: TopicAccuracy, o: ForecastOptions = {}): Forecast {
   const rng = o.rng ?? Math.random;
-  const answered = TOPICS.reduce((s, t) => s + A[t.id][1], 0);
+  const answered = o.answered ?? TOPICS.reduce((s, t) => s + A[t.id][1], 0);
   const draws = (boost: TopicId | null) =>
     Object.fromEntries(
       TOPICS.map((t) => {

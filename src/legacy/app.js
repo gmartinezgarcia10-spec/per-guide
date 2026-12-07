@@ -210,14 +210,14 @@ function renderPlan(){renderContinue();
 
 
 /* ================= pass forecast (Monte Carlo): src/learn/forecast.ts ================= */
-function forecast(){return PER.forecast.forecast(PER.forecast.topicAccuracy(Q,S.stats,qid,q=>q[0]))}
+function forecast(){const F=PER.forecast;return F.forecast(F.topicAccuracy(Q,S.stats,qid,q=>q[0]),{answered:F.answeredCount(Q,S.stats,qid)})}
 function renderForecast(){
   const el=$("#forecast");if(!el)return;const f=forecast();const pc=Math.round(f.base.p*100);
   if(f.answered<40){el.innerHTML=`<p class="muted">Responde al menos 40 preguntas (llevas ${f.answered}) y aquí verás tu probabilidad de aprobar, calculada simulando miles de exámenes con tu acierto real por tema.</p>`;return f}
   const lost=T.map(t=>{const [a,b]=f.A[t.id];const p=(3+a)/(5+b);return {t,pts:t.q*(1-p)}}).sort((x,y)=>y.pts-x.pts);
-  const ci=f.answered<150?'<p class="small muted" style="margin:6px 0 0">Con menos de 150 respuestas la estimación es orientativa: parte de un supuesto de 60 % de acierto en los temas que aún no has practicado.</p>':"";
+  const ci=f.answered<150?'<p class="small muted" style="margin:6px 0 0">Con menos de 150 preguntas respondidas la estimación es orientativa: parte de un supuesto de 60 % de acierto en los temas que aún no has practicado.</p>':"";
   const top=f.lev[0];
-  el.innerHTML=`<div class="fc"><div class="gauge ${pc>=80?"pass":pc<50?"fail":""}">${pc} %</div><div><b>Probabilidad de aprobar si el examen fuera hoy</b><br><span class="small muted">Nota esperada ${f.base.exp.toFixed(1).replace(".",",")}/45 · 4.000 exámenes simulados con tu acierto por tema (${f.answered} respuestas)</span></div></div>
+  el.innerHTML=`<div class="fc"><div class="gauge ${pc>=80?"pass":pc<50?"fail":""}">${pc} %</div><div><b>Probabilidad de aprobar si el examen fuera hoy</b><br><span class="small muted">Nota esperada ${f.base.exp.toFixed(1).replace(".",",")}/45 · 4.000 exámenes simulados con tu acierto actual por tema (${f.answered} preguntas distintas; cuentan más las respuestas recientes)</span></div></div>
    <div class="blk" style="margin-top:12px">${T.filter(t=>t.min).map(t=>{const v=Math.round(f.base.mins[t.id]*100);return `<span>Mínimo de ${esc(t.name)} (${t.min}/${t.q})</span><span class="${v<80?"fail":"pass"}">${v} %</span><span class="mbar" style="width:90px;align-self:center"><i class="${v<80?"bad":""}" style="width:${v}%"></i></span>`}).join("")}</div>
    <p class="small" style="margin:10px 0 0">Donde más puntos pierdes: ${lost.slice(0,3).map(x=>`<a href="#tema/${x.t.n}/preguntas">${esc(x.t.name)}</a> (≈${x.pts.toFixed(1).replace(".",",")} de ${x.t.q})`).join(" · ")}.</p>
    ${top&&top.gain>0.005?`<div class="note"><b>Dónde rinde más estudiar:</b> subir 10 puntos de acierto en <a href="#tema/${top.t.n}/preguntas">${top.t.n}. ${esc(top.t.name)}</a> añade unos <b>${Math.round(top.gain*100)} puntos</b> a tu probabilidad de aprobar.${f.lev[1]&&f.lev[1].gain>0.005?` Después: ${f.lev[1].t.n}. ${esc(f.lev[1].t.name)} (+${Math.round(f.lev[1].gain*100)}).`:""}</div>`:""}${ci}`;

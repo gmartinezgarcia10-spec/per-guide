@@ -1,7 +1,16 @@
 import { describe, expect, it } from "vitest";
 import type { TopicId } from "../../src/exam/spec";
 import { TOPICS } from "../../src/exam/spec";
-import { forecast, rbeta, rgamma, simulate, topicAccuracy } from "../../src/learn/forecast";
+import {
+  answeredCount,
+  forecast,
+  HALF_LIFE_DAYS,
+  rbeta,
+  recencyWeight,
+  rgamma,
+  simulate,
+  topicAccuracy,
+} from "../../src/learn/forecast";
 
 /** Deterministic RNG (mulberry32), same as the e2e fixture. */
 function seeded(seed = 0x9e3779b9) {
@@ -129,22 +138,58 @@ describe("forecast", () => {
 });
 
 describe("topicAccuracy", () => {
-  it("sums correct answers and attempts per topic from the saved stats", () => {
-    const bank = [
-      { id: "g-1", topic: "nom" },
-      { id: "g-2", topic: "nom" },
-      { id: "g-3", topic: "ripa" },
-    ];
-    const stats = { "g-1": [3, 2, true], "g-3": [1, 0, false], other: [5, 5, true] } as const;
-    const A = topicAccuracy(
+  const DAY = 86_400_000;
+  const NOW = Date.UTC(2026, 11, 7);
+  const bank = [
+    { id: "g-1", topic: "nom" },
+    { id: "g-2", topic: "nom" },
+    { id: "g-3", topic: "ripa" },
+  ];
+  const A = (stats: Record<string, unknown>) =>
+    topicAccuracy(
       bank,
       stats as never,
       (q) => q.id,
       (q) => q.topic,
+      NOW,
     );
-    expect(A.nom).toEqual([2, 3]);
-    expect(A.ripa).toEqual([0, 1]);
-    expect(A.carta).toEqual([0, 0]);
+
+  it("counts each answered question once, by its latest result", () => {
+    // 10 attempts, 9 right, but the last one wrong: it counts as one wrong answer now.
+    const a = A({ "g-1": [10, 9, false, NOW], "g-3": [1, 1, true, NOW], other: [5, 5, true, NOW] });
+    expect(a.nom).toEqual([0, 1]);
+    expect(a.ripa).toEqual([1, 1]);
+    expect(a.carta).toEqual([0, 0]);
+  });
+
+  it("doesn't let drilling one question inflate the estimate", () => {
+    expect(A({ "g-1": [50, 50, true, NOW] }).nom).toEqual(A({ "g-1": [1, 1, true, NOW] }).nom);
+  });
+
+  it("weights answers by age: half after 21 days, a quarter after 42", () => {
+    expect(HALF_LIFE_DAYS).toBe(21);
+    expect(recencyWeight(NOW, NOW)).toBe(1);
+    expect(recencyWeight(NOW - 21 * DAY, NOW)).toBeCloseTo(0.5, 10);
+    expect(recencyWeight(NOW - 42 * DAY, NOW)).toBeCloseTo(0.25, 10);
+    expect(recencyWeight(NOW + DAY, NOW)).toBe(1); // clock skew: never above 1
+    const a = A({ "g-1": [1, 1, true, NOW - 21 * DAY], "g-2": [1, 0, false, NOW] });
+    expect(a.nom[0]).toBeCloseTo(0.5, 10);
+    expect(a.nom[1]).toBeCloseTo(1.5, 10);
+  });
+
+  it("treats old stats without a timestamp as one half-life old, and skips unanswered ones", () => {
+    const a = A({ "g-1": [3, 2, true], "g-2": [0, 0, false, NOW] });
+    expect(a.nom).toEqual([0.5, 0.5]);
+  });
+
+  it("answeredCount counts distinct answered questions", () => {
+    const stats = { "g-1": [7, 7, true, NOW], "g-2": [0, 0, false], "g-3": [1, 0, false, NOW] } as never;
+    expect(answeredCount(bank, stats, (q) => q.id)).toBe(2);
+  });
+
+  it("forecast reports the answered count it is given", () => {
+    const f = forecast(A({ "g-1": [9, 9, true, NOW] }), { answered: 1, n: 10, nLeverage: 10, rng: seeded() });
+    expect(f.answered).toBe(1);
   });
 });
 
