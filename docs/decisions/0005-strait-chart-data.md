@@ -26,6 +26,6 @@ Every one of the 94 real GVA chart questions is set on carta 25-C (Estrecho de G
   - the peaks used in transits (Silla del Papa, Órganos, Gitano, Sem-Sem);
   - depth contours (50, 200 and 500 m: EMODnet or GEBCO, both with attribution);
   - the compass-rose dm.
-- Two bank issues found by the validation:
-  - gva-0445: the correct option "8°" lost its minus sign (Ct −8°) next to a "+ 8°" distractor;
+- Bank issues found by the validation:
+  - gva-0445: the correct option "8°" had lost its minus sign (Ct −8°) next to a "+ 8°" distractor. Fixed in #15; the case now scores the Ct too;
   - several statements leave the dm out ("la dm de la carta").

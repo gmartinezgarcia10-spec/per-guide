@@ -102,17 +102,16 @@ const CASES: Case[] = [
     solve: () => ({ ct: course(M("carnero"), M("europa")).rv - 70 }),
   },
   {
-    // The bank's right option reads "8°" with the minus sign lost (next to a "+ 8°" distractor), so
-    // only the position is scored here and the Ct (−8°) is checked separately.
     id: "gva-0445",
-    facets: ["pos"],
+    facets: ["ct", "pos"],
     solve: () => {
       // South of Trafalgar on the Trafalgar–Roche transit, looking at both in line to the NNW.
       const dvTransit = course(M("trafalgar"), M("roche")).rv;
       const ctot = dvTransit - 331;
-      // The ship sees the transit 8° to the right of its true bearing on the compass: Ct = −8°.
-      expect(Math.abs(ctot + 8)).toBeLessThanOrEqual(1.5);
-      return { pos: fix(transitLine(M("trafalgar"), M("roche")), bearingLine(M("gracia"), 80 + ctot)) };
+      return {
+        ct: ctot,
+        pos: fix(transitLine(M("trafalgar"), M("roche")), bearingLine(M("gracia"), 80 + ctot)),
+      };
     },
   },
   {
