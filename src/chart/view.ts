@@ -285,6 +285,14 @@ export function mountChart(wrap: HTMLElement, onTap: (p: Pos) => void, onView: (
     if (insideChart(x, y)) onTap(toPos(x, y));
   };
 
+  // At full view touch-action is pan-y, so a two-finger gesture that drifts vertically would start a
+  // page scroll and cancel our pointers mid-pinch. Claiming multi-touch here keeps the pinch ours.
+  const claimMultiTouch = (e: TouchEvent) => {
+    if (e.touches.length > 1 && e.cancelable) e.preventDefault();
+  };
+  svg.addEventListener("touchstart", claimMultiTouch, { passive: false });
+  svg.addEventListener("touchmove", claimMultiTouch, { passive: false });
+
   // Pointers: one finger drags to pan (a tap if it barely moves), two fingers pinch.
   const down = new Map<number, { x: number; y: number }>();
   let moved = false;
