@@ -71,7 +71,7 @@ Sondas: en metros, referidas al cero hidrográfico: hoy, la bajamar mínima astr
 Naturaleza del fondo: las cartas siguen las normas de la OHI (Organización Hidrográfica Internacional), con abreviaturas en inglés, y el examen pregunta las inglesas («M» = fango o lodo, «St» = piedra).
 FONDO	ESPAÑOL	INGLÉS
 Arena	A	S (sand)
-Piedra	P	St (stone)
+Piedra	P	St (stone; ojo, en las cartas INT «P» es guijarro, pebbles)
 Fango, lodo	F	M (mud)
 Grava (cascajo)	Co	G (gravel)
 Alga	Alg	Wd (weed)
@@ -88,7 +88,7 @@ Ocultaciones	Oc	Oc
 Centelleante (50–79 por minuto, normalmente 50 o 60)	Ct	Q
 Centelleante rápida (80–159, normalmente 100 o 120)	Rp	VQ
 Grupo de…	Gp (GpD(3))	número entre paréntesis: Fl(3), Oc(2)
-Los faros se ven con su característica: Fl(3) 10s 23m 15M = grupo de 3 destellos cada 10 s, a 23 m de altura, alcance 15 millas. Otro: Fl(3) WR 15s 18M = faro de sectores blanco y rojo, 3 destellos cada 15 s, alcance 18 millas (el del sector blanco).
+Los faros se ven con su característica: Fl(3) 10s 23m 15M = grupo de 3 destellos cada 10 s, a 23 m de altura, alcance 15 millas. Otro: Fl(3) WR 15s 18M = faro de sectores blanco y rojo, 3 destellos cada 15 s, alcance 18 millas.
 Derroteros: describen la costa (con fotos y dibujos), los fondos, los faros, los vientos reinantes y las corrientes de cada zona, y dan instrucciones para recalar en puertos y fondeaderos. Se consultan al preparar la travesía. Guías náuticas: Código Internacional de Señales, manual de primeros auxilios, reglamento de comunicaciones… Libro de faros: todos los faros, balizas, marcas y señales de niebla y acústicas, con número, posición, característica, elevación sobre el nivel medio, alcance y descripción; imprescindible para navegar de noche. Anuario de mareas: alturas de marea por lugar y día.
 Publicaciones náuticas: Libro de Faros y Señales de Niebla, Derrotero (descripción de costas y puertos), Avisos a los Navegantes (correcciones semanales a cartas y libros), Anuario de Mareas, Radioavisos. El organismo responsable en España es el Instituto Hidrográfico de la Marina (Cádiz).
 10.3
@@ -118,7 +118,7 @@ Año de la carta: 2016 Año en curso: 2026
 4. Redondeo a medio grado: 2° 30′ NW
 La aguja náutica (compás)
 Da el rumbo en todo momento; funciona porque los imanes se orientan paralelos a las líneas de fuerza del campo magnético terrestre.
-Sus partes: la rosa, un disco ligero graduado de 0° a 360° con los imanes pegados por debajo; el chapitel, el hueco central de la rosa, que gira sobre la punta del estilo con muy poco rozamiento; el mortero, la caja con tapa de cristal donde va todo, lleno de un líquido que amortigua los movimientos y no se congela, con la línea de fe marcando la proa; la suspensión cardan, que lo mantiene horizontal con los balances; y la bitácora, el soporte no magnético donde se monta.
+Sus partes: la rosa, un disco ligero graduado de 0° a 360° con los imanes pegados por debajo; el chapitel, el hueco central de la rosa, que gira sobre la punta del estilo con muy poco rozamiento; el mortero, la caja con tapa de cristal donde va todo, lleno de un líquido (agua destilada con alcohol o glicerina) que amortigua los movimientos y no se congela, con la línea de fe marcando la proa; la suspensión cardan, que lo mantiene horizontal con los balances; y la bitácora, el soporte no magnético donde se monta.
 Propiedades: sensibilidad a cualquier cambio de rumbo (precisión) y estabilidad frente a vibraciones, balances, escora y cabeceo.
 Instalación: en el eje longitudinal si se puede (en barcos pequeños, donde se vea bien desde el gobierno) y lo más lejos posible del material magnético.
 Perturbaciones: navajas, ceniceros de hierro, pulseras y hebillas, motores eléctricos, altavoces, radio, radar, sondas…

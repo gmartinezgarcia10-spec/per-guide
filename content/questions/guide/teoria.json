@@ -520,7 +520,7 @@
       "En el número de alcance"
     ],
     "answer": 1,
-    "explanation": "La lágrima es de color rojizo."
+    "explanation": "La lágrima es de color magenta; la posición exacta es el punto donde arranca."
   },
   {
     "id": "g-0983",
@@ -544,7 +544,7 @@
     "q": "En una carta, «G» junto a una sonda significa fondo de…",
     "options": ["Arena", "Cascajo (gravel)", "Fango", "Roca"],
     "answer": 1,
-    "explanation": "Trozos de concha y piedra."
+    "explanation": "Gravel: grava o cascajo, piedras pequeñas. Las conchas son «Sh» (shells)."
   },
   {
     "id": "g-0986",
@@ -920,7 +920,7 @@
     "q": "Las demoras se toman normalmente con…",
     "options": ["El sextante", "El compás de alidada", "La corredera", "La sonda"],
     "answer": 1,
-    "explanation": "Una aguja portátil: da demoras de aguja (Da)."
+    "explanation": "La alidada se monta sobre la aguja del barco (o es una aguja de marcar): da demoras de aguja (Da), que se pasan a Dv con la Ct del rumbo que llevas."
   },
   {
     "id": "g-1033",
@@ -973,7 +973,7 @@
     "q": "Comparada con la enfilación, la oposición es…",
     "options": ["Más precisa", "Mucho menos precisa", "Igual de precisa", "No es línea de posición"],
     "answer": 1,
-    "explanation": "Las dos marcas quedan una por la proa y otra por la popa: no las ves a la vez «en línea», así que tienes que apuntar a una y luego a la otra, con mucho más error que en una enfilación, donde basta ver que una tapa a la otra."
+    "explanation": "En una oposición las dos marcas quedan en sentidos opuestos (sus demoras difieren 180°): no puedes verlas «en línea» a la vez y tienes que apuntar a una y luego a la otra, con mucho más error que en una enfilación, donde basta ver que una tapa a la otra."
   },
   {
     "id": "g-1039",

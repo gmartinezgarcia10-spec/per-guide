@@ -55,7 +55,7 @@ sections:[
 <div class="tablewrap"><table>
 <tr><th>Fondo</th><th>Español</th><th>Inglés</th></tr>
 <tr><td>Arena</td><td>A</td><td><b>S</b> (sand)</td></tr>
-<tr><td>Piedra</td><td>P</td><td><b>St</b> (stone)</td></tr>
+<tr><td>Piedra</td><td>P</td><td><b>St</b> (stone; ojo, en las cartas INT «P» es guijarro, pebbles)</td></tr>
 <tr><td>Fango, lodo</td><td>F</td><td><b>M</b> (mud)</td></tr>
 <tr><td>Grava (cascajo)</td><td>Co</td><td><b>G</b> (gravel)</td></tr>
 <tr><td>Alga</td><td>Alg</td><td><b>Wd</b> (weed)</td></tr>
@@ -74,7 +74,7 @@ sections:[
 <tr><td>Grupo de…</td><td>Gp (GpD(3))</td><td>número entre paréntesis: Fl(3), Oc(2)</td></tr>
 </table></div>
 <ul>
-<li>Los faros se ven con su característica: <span class="mono">Fl(3) 10s 23m 15M</span> = grupo de 3 destellos cada 10 s, a 23 m de altura, alcance 15 millas. Otro: <span class="mono">Fl(3) WR 15s 18M</span> = faro de sectores blanco y rojo, 3 destellos cada 15 s, alcance 18 millas (el del sector blanco).</li>
+<li>Los faros se ven con su característica: <span class="mono">Fl(3) 10s 23m 15M</span> = grupo de 3 destellos cada 10 s, a 23 m de altura, alcance 15 millas. Otro: <span class="mono">Fl(3) WR 15s 18M</span> = faro de sectores blanco y rojo, 3 destellos cada 15 s, alcance 18 millas.</li>
 <li><b>Derroteros</b>: describen la costa (con fotos y dibujos), los fondos, los faros, los vientos reinantes y las corrientes de cada zona, y dan instrucciones para recalar en puertos y fondeaderos. Se consultan al preparar la travesía. <b>Guías náuticas</b>: Código Internacional de Señales, manual de primeros auxilios, reglamento de comunicaciones… <b>Libro de faros</b>: todos los faros, balizas, marcas y señales de niebla y acústicas, con número, posición, característica, elevación sobre el nivel medio, alcance y descripción; imprescindible para navegar de noche. <b>Anuario de mareas</b>: alturas de marea por lugar y día.</li>
 <li><b>Publicaciones náuticas</b>: <i>Libro de Faros y Señales de Niebla</i>, <i>Derrotero</i> (descripción de costas y puertos), <i>Avisos a los Navegantes</i> (correcciones semanales a cartas y libros), <i>Anuario de Mareas</i>, <i>Radioavisos</i>. El organismo responsable en España es el <b>Instituto Hidrográfico de la Marina</b> (Cádiz).</li>
 </ul>`],
@@ -108,7 +108,7 @@ sections:[
 <h3>La aguja náutica (compás)</h3>
 <ul>
 <li>Da el rumbo en todo momento; funciona porque los imanes se orientan paralelos a las líneas de fuerza del campo magnético terrestre.</li>
-<li>Sus partes: la <b>rosa</b>, un disco ligero graduado de 0° a 360° con los imanes pegados por debajo; el <b>chapitel</b>, el hueco central de la rosa, que gira sobre la punta del <b>estilo</b> con muy poco rozamiento; el <b>mortero</b>, la caja con tapa de cristal donde va todo, lleno de un líquido que amortigua los movimientos y no se congela, con la <b>línea de fe</b> marcando la proa; la <b>suspensión cardan</b>, que lo mantiene horizontal con los balances; y la <b>bitácora</b>, el soporte no magnético donde se monta.</li>
+<li>Sus partes: la <b>rosa</b>, un disco ligero graduado de 0° a 360° con los imanes pegados por debajo; el <b>chapitel</b>, el hueco central de la rosa, que gira sobre la punta del <b>estilo</b> con muy poco rozamiento; el <b>mortero</b>, la caja con tapa de cristal donde va todo, lleno de un líquido (agua destilada con alcohol o glicerina) que amortigua los movimientos y no se congela, con la <b>línea de fe</b> marcando la proa; la <b>suspensión cardan</b>, que lo mantiene horizontal con los balances; y la <b>bitácora</b>, el soporte no magnético donde se monta.</li>
 <li><b>Propiedades</b>: <b>sensibilidad</b> a cualquier cambio de rumbo (precisión) y <b>estabilidad</b> frente a vibraciones, balances, escora y cabeceo.</li>
 <li><b>Instalación</b>: en el eje longitudinal si se puede (en barcos pequeños, donde se vea bien desde el gobierno) y lo más lejos posible del material magnético.</li>
 <li><b>Perturbaciones</b>: navajas, ceniceros de hierro, pulseras y hebillas, motores eléctricos, altavoces, radio, radar, sondas…</li>
