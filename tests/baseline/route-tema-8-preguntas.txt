@@ -23,7 +23,7 @@
 TEMA 8 DE 11 · 3 PREGUNTAS EN EL EXAMEN
 Emergencias en la mar
 
-Tres preguntas: fuego, vías de agua, varada, abordaje, primeros auxilios y abandono. La idea que repite el examen es siempre la misma: primero valorar la situación y mantener la calma.
+En el examen caen tres preguntas de este tema, sobre fuego, vías de agua, varada, abordaje, primeros auxilios y abandono. La idea que más se repite: valorar antes de actuar (no dar atrás al varar, no separarse tras un abordaje).
 
 Incendios
 Vías de agua
@@ -56,7 +56,7 @@ Clase F
 Clase E
 Elige una clase de fuego.
 
-Clases UNE-EN 2: A, B, C, D y F. La «E» (eléctrico) no es una clase oficial pero el manual y el examen la usan. Clase F (Foxtrot): aceites y grasas de cocina; agente químico húmedo (espuma AFF de pH bajo) que enfría y forma una capa que impide que se reactive.
+Clases UNE-EN 2: A, B, C, D y F. La «E» (eléctrico) no es una clase oficial pero algunos textos y el examen la usan. Clase F (Foxtrot): aceites y grasas de cocina; agente químico húmedo (solución alcalina de sales potásicas): enfría el aceite y reacciona con él formando una capa jabonosa que impide que se reavive.
 
 Dar la alarma y pedir ayuda si no se controla en segundos.
 Parar motores, cortar el combustible y la electricidad.
@@ -68,30 +68,30 @@ Además del triángulo, el examen pregunta por el tetraedro: combustible, combur
 
 MÉTODO	ELIMINA	CON QUÉ
 Enfriamiento	Temperatura	Agua o niebla de agua
-Sofocación	Oxígeno	CO₂ u otro gas inerte, espuma, mantas mojadas o arena, cierre hermético del compartimento y cortar la ventilación
-Eliminación del combustible	Combustible	Cerrar llaves y válvulas, reducir la fuga, retirar el sólido que arde
-Supresión de la reacción en cadena	Reacción	Polvo seco (bicarbonato sódico o potásico)
+Sofocación o ahogamiento	Oxígeno	CO₂ u otro gas inerte, espuma, mantas mojadas o arena, cierre hermético del compartimento y cortar la ventilación
+Dispersión o desalimentación	Combustible	Cerrar llaves y válvulas, reducir la fuga, retirar el sólido que arde
+Inhibición (rotura de la reacción en cadena)	Reacción	Polvo seco (bicarbonato sódico o potásico)
+
+Trampa: si preguntan por «retirar el combustible» y entre las opciones no aparece desalimentación (o dispersión), la respuesta es «ninguna». Y recuerda: en sólidos y líquidos no arde el material en sí, sino los gases que desprende al calentarse, mezclados con el oxígeno.
 
 El agua absorbe mucho calor y, al evaporarse, aumenta unas 1.700 veces su volumen y desplaza el aire (también sofoca). Pero reacciona con aluminio y magnesio liberando gases inflamables, conduce la electricidad y, más densa, no sirve en combustibles más ligeros. Ideal para clase A; ineficaz en C; peligrosa en D y E; en B, solo pulverizada (niebla) para refrigerar.
 
-Extintores: 21B ≈ 2 kg de polvo o 3,5 kg de CO₂; 34B ≈ 3 kg de polvo o 5 kg de CO₂; 55B ≈ 4 kg de polvo o 6,5 kg de CO₂. Siempre en vertical (inclinado, su rendimiento es parcial; nunca boca abajo).
+Extintores: mínimo a bordo hoy, 34B (RD 339/2021), unos 3 kg de polvo o 5 kg de CO₂; un examen de 2021 aún daba «al menos 2 kg», el antiguo mínimo 21B. Siempre en vertical (inclinado, su rendimiento es parcial; nunca boca abajo).
 
 Al declararse un incendio
 Localización: dónde está, qué arde, qué extensión tiene, qué combustibles hay cerca y por dónde puede propagarse (comunicaciones, viento, corrientes).
 Confinamiento: el calor pasa por radiación, conducción (sólidos, líquidos, gases) y convección. Taponar conductos, cerrar puertas y portillos, parar ventiladores, refrescar y humedecer las zonas próximas.
 Extinción: quitar uno de los elementos del tetraedro.
-No abrir de golpe un compartimento incendiado: con monóxido de carbono dentro, el aire puede provocar una explosión. No entrar en espacios cerrados sin máscara antigás (tipo OBA).
+No abrir de golpe un compartimento incendiado: con monóxido de carbono dentro, el aire puede provocar una explosión. No entrar en espacios cerrados sin equipo de respiración autónomo: una máscara de filtro no sirve en humo con poco oxígeno.
 Impedir que el fuego llegue a combustibles cercanos y que se acerquen más; evitar que los vapores pasen a otras zonas.
 Si es imposible sofocarlo, y sobre todo si hay riesgo de explosión, abandonar el barco sin dilación.
-Socairear el fuego: rumbo para que el viento aparente sea cero
-El foco principal debe quedar a sotavento del resto del barco.
+Socairear el fuego: rumbo para dejarlo al abrigo del viento (viento aparente cero)
+El foco principal debe quedar a sotavento del resto del barco, y se ataca con el viento a la espalda (desde barlovento), apuntando a la base de las llamas.
 Viento igual o más flojo que tu velocidad: popa al viento, igualando velocidades hasta tener viento aparente cero.
 Viento más fuerte que el barco y fuego a proa: popa al viento a toda máquina. Fuego a popa: proa al viento con la mínima máquina para gobernar.
-Si no se puede apagar y hay un fondo aplacerado y poco profundo cerca, se puede hundir el barco abriendo los grifos de fondo para reflotarlo después.
+Si no se puede apagar y hay un fondo aplacerado y poco profundo cerca, se puede hundir el barco abriendo los grifos de fondo: hundido se puede reflotar; quemado, no.
 
-Lugares de riesgo: cocina (apagar cerrando la llave de paso para vaciar los conductos y dejarla cerrada), cámara de motores (bien ventilada: muchos gases pesan más que el aire y van a la sentina), tomas de combustible (sin derrames, tapas cerradas), baterías (gases explosivos y venenosos al cargar: ventilación), instalación eléctrica (sin chispas) y pañol de pinturas (ventilado, botes cerrados, brochas limpias y envueltas, sin calor cerca).
-
-Dónde empieza: cocina, cámara de motores, baterías (desprenden hidrógeno al cargar), instalación eléctrica, pañol de pinturas. Al repostar: motores y fogones apagados, no fumar, escotillas cerradas, imbornales tapados y ventilar después.
+Dónde suele empezar y qué vigilar: la cocina (cierra la llave de paso del gas al acabar y déjala cerrada), la cámara de motores (los vapores pesan más que el aire y bajan a la sentina: ventila), las baterías (al cargar sueltan hidrógeno), la instalación eléctrica y el pañol de pinturas (botes cerrados, trapos y brochas fuera, nada de calor). Al repostar: motores y fogones apagados, no fumar, escotillas cerradas, imbornales tapados y ventilar después.
 
 8.2
 Vías de agua
@@ -123,20 +123,21 @@ Investigar la gravedad de las averías y detener el barco. Comprobar si hay heri
 Prestar ayuda al barco dañado.
 No separarse sin evaluar juntos la situación: la proa empotrada puede estar taponando la vía de agua y el abordado se hundiría.
 Tomar los datos del otro (barco, seguro, titulación del patrón) y comunicarlo a la aseguradora; en tierra, pedir la peritación.
-Si estás seguro de no ser culpable, formular una protesta de mar ante el juzgado más próximo.
+Dejar constancia de los hechos: anotarlo todo y, si procede, formular la protesta de mar ante notario (en el extranjero, ante el cónsul), según la Ley de Navegación Marítima.
 TIPO DE VARADA	QUÉ HACER
 En seco (ha bajado la marea)	Apuntalar el barco, reparar averías y reflotar en pleamar con remolque y escora.
-Fondo fangoso	No suele haber daños, pero el barco se incrusta, la hélice queda atrapada y las tomas de refrigeración pueden obturarse. Trasladar pesos para cambiar el asiento, anular el efecto ventosa «rabeando» (moviendo lateralmente a un lado y a otro), esperar la marea y, en el peor caso, aligerar carga.
-Fondo rocoso	Si no hay vías de agua, dar atrás rápidamente o desplazar pesos para aliviar la zona varada.
+Fondo fangoso	No suele haber daños, pero el barco se incrusta, la hélice queda atrapada y las tomas de refrigeración pueden obturarse. Trasladar pesos para cambiar el asiento, anular el efecto ventosa rabeando (moviendo lateralmente a un lado y a otro), esperar la marea y, en el peor caso, aligerar carga.
+Fondo rocoso	Primero evaluar daños: nunca dar atrás de inmediato, porque la roca puede estar taponando una vía de agua. Si se comprueba que no la hay, salir con poca máquina atrás o trasladando pesos para aliviar la zona varada.
 Velero	Provocar escora para que pierda calado: izar todo el aparejo o templar una driza desde la perilla del palo (otra embarcación tira de ella desde su popa y da avante), controlando las tensiones del mástil. En el Mediterráneo, sin mareas, casi siempre hará falta otra embarcación.
 8.4
 Primeros auxilios
 SITUACIÓN	QUÉ HACER	QUÉ NO HACER
 Hemorragia	Presión directa con gasa limpia (unos 15 min) y elevar el miembro	Torniquete salvo último recurso
 Hemorragia nasal	Sentarle y que se apriete suavemente las fosas nasales	Echar la cabeza hacia atrás
-Quemadura	Agua fría 10–20 min, cubrir con apósito limpio (graso)	Reventar las ampollas, poner hielo
+Quemadura	Agua fresca unos 20 min, luego apósito graso y venda (la clave del examen)	Reventar las ampollas, poner hielo
 Golpe de calor / insolación	Sombra, enfriar, agua a sorbos si está consciente	
-Hipotermia	Quitar la ropa mojada, abrigar, calentar el tronco poco a poco, bebidas calientes	Alcohol, frotar las extremidades
+Hipotermia	Quitar la ropa mojada, abrigar, calentar el tronco poco a poco, bebidas calientes y azucaradas solo si está consciente	Alcohol, frotar las extremidades
+Esguince	Reposo, frío local y elevar la zona	Masajear, aplicar calor, seguir caminando
 Mareo	Aire fresco, mirar el horizonte, centro del barco, llevar el timón, comer algo ligero	Bajar al interior, leer
 Ahogado inconsciente que no respira	RCP: 30 compresiones y 2 insuflaciones. Abrir la vía aérea con la maniobra frente-mentón	Perder tiempo intentando sacar el agua de los pulmones
 Fractura	Inmovilizar en la postura en que esté	Intentar recolocarla
@@ -147,22 +148,22 @@ de 30, luego 2 insuflaciones
 
 Comprime el centro del pecho 5–6 cm, a 100–120 por minuto, dejando que el pecho vuelva entero.
 
-Lo que dice el manual
+Actuación general ante un accidente
 
-Los accidentes más frecuentes a bordo son contusiones, heridas, fracturas y esguinces (cubierta mojada, movimientos imprevistos, golpes de mar). Primera asistencia: alejar al herido del peligro o cortar la causa; observarle; controlar respiración y pulso (RCP si hace falta); localizar y detener hemorragias; no intentar reducir fracturas ni luxaciones, inmovilizar; no dar nunca por muerto a un accidentado; y después, consulta radiomédica y evacuación (Salvamento, Cruz Roja del Mar o arribar al puerto más próximo).
+A bordo, la mayoría de los accidentes son golpes, cortes, torceduras y fracturas: cubierta mojada, un balance inesperado, un golpe de mar. El orden es siempre el mismo: poner a salvo al herido (y a ti), comprobar si respira y tiene pulso (RCP si no), parar las hemorragias, inmovilizar lo que pueda estar roto sin intentar colocarlo, y pedir consejo por el Radiomédico y la evacuación si hace falta. Nunca des por muerto a nadie: sigue con la reanimación hasta que llegue ayuda.
 
 Heridas: traumatismos abiertos; riesgos inmediatos, pérdida de sangre e infección. Desinfectar y cubrir con un apósito estéril.
 Contusiones: traumatismos cerrados, graves en cabeza o abdomen por posibles hemorragias internas. En la cabeza, vigilar pérdida de conocimiento y vómitos; en el tórax, dolor fuerte al toser o moverse puede indicar costillas rotas (reposo total); en el abdomen, riesgo para vejiga, hígado, riñones. Reposo, observación y consulta radiomédica.
-Hemorragias: arterial, rojo vivo, a borbotones con el pulso (reducir cuanto antes); venosa, rojo oscuro y continua; capilar, intermedia y poco importante. Riesgo: shock. Medio litro se tolera; 1,5 L es grave; 3 L, mortal. El torniquete, como última medida, se pone entre la herida y el corazón, un poco por encima; temporal (el manual dice máximo 3 h aflojándolo cada cuarto de hora). Evacuar con los pies más altos que el cuerpo. En la venosa, vendaje compresivo por debajo de la herida.
-Quemaduras: su gravedad depende sobre todo de la extensión (la palma de la mano ≈ 1 % del cuerpo): más del 33 % es grave; menos del 10 %, leve. Zonas más graves: cara y cuello, manos y pies, genitales, pliegues y orificios. 1.er grado: enrojecimiento y dolor. 2.º: ampollas de líquido transparente, dolor intenso. 3.er: costras, nervios destruidos, menos dolor pero más riesgo (shock, infección); no quitar la costra y prevenir el tétanos. Ampollas: cubrir con apósitos grasos, no romper nunca.
-Quemaduras solares: el viento reduce la sensación de calor y aumenta el riesgo. Filtro alto unos 30 min antes (cara, nariz, orejas, hombros), bálsamo labial, exposición moderada, evitar el mediodía, gorra, gafas y manga larga. Pueden tardar 24 h en manifestarse. Tratamiento: analgésico (ibuprofeno; nunca aspirina a los niños), cremas de cortisona o aloe vera, bañarse en el mar, compresas frías, no reventar ampollas, ropa holgada de algodón.
-Insolación: cara roja y caliente, dolor de cabeza en la frente, náuseas y vómitos, fatiga y calambres, sed intensa y sudor. Sombra, lugar fresco y ventilado, posición semisentado, compresas frías en frente y nuca, sorbos de agua fresca.
-Mareo: boca pastosa, somnolencia, náuseas, dolor de cabeza, sudor frío; vómitos repetidos pueden deshidratar. Se supera navegando con continuidad. Prevención con dimenhidrinato (Biodramina) una hora antes de embarcar, siguiendo el prospecto. Ya mareado: quieto, reclinado, mirando un punto fijo lejano o cerrando los ojos, en el centro del barco; comer algo seco (galletas, pan tostado), no en ayunas. El primer vómito suele marcar el inicio de la mejoría; si se repite, sales de rehidratación oral.
-Ojo: consejos anticuados. El manual propone para las quemaduras sumergirlas o aplicar alcohol, y para el inconsciente el lado derecho; también cita mercromina, morfina y pomadas antiguas. Las pautas actuales de primeros auxilios dicen otra cosa: agua fría 10–20 min para la quemadura (nunca alcohol) y posición lateral de seguridad, sin importar el lado. En el examen de la GVA, lo que se ha preguntado es «apósitos grasos y venda», «compresión directa» y «torniquete entre la herida y el corazón».
+Hemorragias: arterial, rojo vivo, a borbotones con el pulso (reducir cuanto antes); venosa, rojo oscuro y continua; capilar, intermedia y poco importante. Riesgo: shock. Un adulto tolera perder medio litro (una donación); a partir de 1,5 L hay riesgo de shock. El torniquete, como última medida, se pone entre la herida y el corazón, un poco por encima; una vez puesto, no se afloja: se anota la hora de colocación y se evacua cuanto antes. Evacuar con los pies más altos que el cuerpo. En la venosa, vendaje compresivo por debajo de la herida.
+Quemaduras: su gravedad depende sobre todo de la extensión (la palma de la mano ≈ 1 % del cuerpo), y también de la profundidad y la zona. Siempre graves: cara y cuello, manos y pies, genitales, pliegues y orificios. 1.er grado: enrojecimiento y dolor. 2.º: ampollas de líquido transparente, dolor intenso. 3.er: costras, nervios destruidos, menos dolor pero más riesgo (shock, infección); no quitar la costra y prevenir el tétanos. Ampollas: cubrir con apósitos grasos, no romper nunca.
+Quemaduras solares: el viento reduce la sensación de calor y aumenta el riesgo. Filtro alto unos 30 min antes (cara, nariz, orejas, hombros), bálsamo labial, exposición moderada, evitar el mediodía, gorra, gafas y manga larga. Pueden tardar 24 h en manifestarse. Tratamiento: analgésico (ibuprofeno; nunca aspirina a los niños), sombra, crema hidratante o aloe vera, compresas de agua fresca (no helada), no reventar ampollas, ropa holgada de algodón.
+Insolación: cara roja y caliente, dolor de cabeza en la frente, náuseas y vómitos, fatiga y calambres, sed intensa y sudor. Lugar fresco, a la sombra, ventilado y con poca luz, posición semisentado, compresas frías en frente y nuca, sorbos de agua fresca.
+Mareo: boca pastosa, somnolencia, náuseas, dolor de cabeza, sudor frío; vómitos repetidos pueden deshidratar. Se supera navegando con continuidad. Prevención con un antimareo como el dimenhidrinato una hora antes de embarcar, siguiendo el prospecto. Ya mareado: quieto, reclinado, mirando un punto fijo lejano o cerrando los ojos, en el centro del barco; comer algo seco (galletas, pan tostado), no en ayunas. El primer vómito suele marcar el inicio de la mejoría; si se repite, sales de rehidratación oral.
+Ojo: consejos anticuados. Algunos textos antiguos proponen para las quemaduras aplicar alcohol, y para el inconsciente siempre el lado derecho; también citan mercromina, morfina y pomadas antiguas. Las pautas actuales de primeros auxilios dicen otra cosa: agua fresca unos 20 min para la quemadura (nunca alcohol) y posición lateral de seguridad, sin importar el lado. En el examen de la GVA, lo que se ha preguntado es «apósitos grasos y venda», «compresión directa» y «torniquete entre la herida y el corazón».
 Servicio Radiomédico y Guía sanitaria
-El Centro Radio-Médico Español (CRME) depende del Instituto Social de la Marina (ISM). Se contacta por una estación costera pidiendo «consulta médica», por teléfono al 913 103 475 (24 h, los 365 días) o, con Inmarsat o móvil, marcando ese número directamente. Fax 913 083 302; télex 43340.
-El ISM recomienda las consultas no urgentes o de control entre las 09:00 y las 15:00 (hora peninsular); fuera de ese horario solo hay un médico de guardia.
-La Guía sanitaria a bordo (Guía médica sanitaria), del ISM, es gratuita; se reparte en mercantes y pesqueros y se puede descargar. Sirve para las consultas a distancia, para usar bien el botiquín y como guía de prevención.
+El Centro Radio-Médico Español (CRME) depende del Instituto Social de la Marina (ISM). Se contacta por una estación costera pidiendo «consulta médica», por teléfono al 913 103 475 (24 h, los 365 días) o, con Inmarsat o móvil, marcando ese número directamente. Ojo: en el examen, la vía por radio es «una radio costera»; «SASEMAR» es la opción incorrecta.
+Servicio gratuito, todos los días las 24 horas (así lo pregunta el examen).
+La Guía sanitaria a bordo (Guía médica sanitaria), del ISM, es gratuita y se puede descargar. En el examen: la llevan todas las embarcaciones de recreo. Sirve para las consultas a distancia, para usar bien el botiquín y como guía de prevención.
 
 Botiquín: el que corresponde a la zona de navegación.
 
@@ -170,15 +171,16 @@ Botiquín: el que corresponde a la zona de navegación.
 Abandono, helicóptero y comunicaciones
 Abandonar el barco es el último recurso: solo con peligro inminente de hundimiento o un incendio declarado con gran riesgo de explosión. Se está más seguro encima del barco, aunque esté escorado, semihundido o con la quilla al aire.
 Antes: instruir a quien embarca sobre los medios de salvamento y dónde están; decidido el abandono, alerta de socorro por LSD canal 70 o voz por el 16 indicando la naturaleza («abandono»), activar el respondedor de radar y la radiobaliza; coger agua (lo primero para sobrevivir), comida energética y la pirotecnia.
-Saltar al agua por sotavento (por barlovento si hay incendio o combustible derramado a sotavento), con el chaleco puesto, de pie y los brazos cruzados sujetándolo. El chaleco hinchable no se dispara hasta estar en el agua. Traje de agua puesto y bien cerrado en muñecas, tobillos y cuello: aísla. Alejarse unos metros, siempre hacia la balsa.
+Saltar al agua: no hay una banda obligatoria; lo habitual es sotavento, pero depende del oleaje, del tipo de barco y de si hay fuego o combustible en el agua (en el examen, «todas son ciertas»). Siempre con el chaleco puesto, de pie y los brazos cruzados sujetándolo. El chaleco hinchable no se dispara hasta estar en el agua. Traje de agua puesto y bien cerrado en muñecas, tobillos y cuello: aísla. Alejarse unos metros, siempre hacia la balsa.
 En el agua: los peligros son asfixia, hipotermia, sed, hambre y estrés por miedo. Posición fetal (HELP: rodillas a la barbilla, brazos cruzados al pecho, pies cruzados). En grupo, agruparse o formar un círculo cogidos de los brazos: conserva calor, ayuda a los más débiles y se ve mejor. Si se ve un buque, encender una bengala o bote de humo en el centro del círculo.
+Sin balsa: no abandonar mientras el barco flote; llevarse todo lo que flote (auxiliar, defensas, aros, tablas) y la radiobaliza; mantenerse juntos y amarrados entre sí, cerca del barco o de sus restos, que se ven mejor que una cabeza.
 Pirotecnia: solo cuando haya certeza de que alguien la puede ver, siempre por sotavento; leer antes las instrucciones.
 La balsa se lanza por sotavento, sujeta por su boza (al tirar de ella se infla). Se sube sin mojarse si se puede; si hay que saltar al agua, con los brazos cruzados sobre el chaleco y las piernas juntas.
-Evacuación en helicóptero: despejar la cubierta, navegar a rumbo constante con el viento entrando por la amura de babor (unos 30°), no tocar el cable ni el gancho hasta que toquen el agua o el barco (descarga electrostática) y nunca hacerlo firme al barco.
-Prioridad de las llamadas: MAYDAY (socorro, peligro grave e inminente) > PAN PAN (urgencia) > SÉCURITÉ (seguridad, avisos). Canal 16 VHF, LSD por el 70.
+Evacuación en helicóptero (ampliación, temario de Patrón de Yate): despejar la cubierta, navegar a rumbo constante con el viento entrando por la amura de babor (unos 30°), no tocar el cable ni el gancho hasta que toquen el agua o el barco (descarga electrostática) y nunca hacerlo firme al barco.
+Prioridad de las llamadas: MAYDAY (socorro, peligro grave e inminente) > PAN PAN (urgencia) > SÉCURITÉ (seguridad, avisos). Canal 16 VHF, LSD por el 70. Salvamento Marítimo también en el 900 202 202 o el 112.
 MAYDAY MAYDAY MAYDAY
 AQUÍ  [nombre ×3]  [indicativo]  MMSI [nº]
-MAYDAY  [nombre]
+MAYDAY  [nombre]  [indicativo]  MMSI [nº]
 POSICIÓN  [lat/long o demora y distancia]
 NATURALEZA  [vía de agua / incendio / hombre al agua…]
 AYUDA REQUERIDA · [nº] PERSONAS A BORDO · otra info

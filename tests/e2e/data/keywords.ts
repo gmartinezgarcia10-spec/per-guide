@@ -142,7 +142,7 @@ export const KEYWORDS: Record<number, string[]> = {
     "protesta de mar",
     "fondo rocoso",
     "radio-médico",
-    "09:00",
+    "24 horas",
     "insolación",
     "posición fetal",
     "consejos anticuados",

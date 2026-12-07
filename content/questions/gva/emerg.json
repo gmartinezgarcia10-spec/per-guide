@@ -102,7 +102,7 @@
       "5 kilogramos de agente extintor (polvo seco o cantidad equivalente de otro agente extintor)."
     ],
     "answer": 0,
-    "explanation": "Según la clave, los extintores de a bordo llevan al menos 2 kg de polvo o equivalente.",
+    "explanation": "La clave (2021) da 2 kg, que corresponde al antiguo mínimo 21B. Con el RD 339/2021 la eficacia mínima es 34B (≈ 3 kg de polvo); si vuelve a salir con estas opciones, la clave histórica es 2 kg.",
     "gva": {
       "index": 119,
       "sittings": ["2021-07"]
@@ -119,7 +119,7 @@
       "Las embarcaciones de recreo con tripulación profesional que naveguen en zonas 1, 2, 3 o 4."
     ],
     "answer": 1,
-    "explanation": "Según la clave, todas las embarcaciones de recreo llevan la guía sanitaria.",
+    "explanation": "Según la clave, todas las embarcaciones de recreo llevan la guía sanitaria. (En el tema 3 aparece ligada al botiquín de las zonas 1–4.)",
     "gva": {
       "index": 120,
       "sittings": ["2021-07"]
@@ -630,7 +630,7 @@
       "Sera visible de noche con mala visibilidad unas seis millas"
     ],
     "answer": 2,
-    "explanation": "La clave considera incorrecta la de «buena visibilidad, 6 mn».",
+    "explanation": "La clave da como incorrecta «buena visibilidad, unas 6 millas»: el alcance de unas 6 millas se refiere a la noche con mala visibilidad; con buena visibilidad se ven más lejos (unas 8 mn).",
     "gva": {
       "index": 612,
       "sittings": ["2024-04"]

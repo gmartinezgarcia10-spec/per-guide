@@ -2,28 +2,28 @@
   {
     "id": "g-0080",
     "topic": "emerg",
-    "q": "Ante ampollas por una larga exposición solar se debe…",
+    "q": "Para prevenir las quemaduras solares a bordo conviene…",
     "options": [
-      "Vaciarlas con una aguja",
-      "No vaciarlas y taparlas con un apósito graso",
-      "Cubrirlas con crema solar y seguir al sol",
-      "Aplicar alcohol y dejarlas al aire"
+      "Aplicar filtro alto unos 30 min antes y evitar las horas centrales",
+      "Ponerse la crema solo si se nota calor",
+      "Mojarse con agua de mar a menudo",
+      "Exponerse más cuando hay viento, que refresca"
     ],
-    "answer": 1,
-    "explanation": "Una ampolla es una barrera estéril: si se pincha, se abre la puerta a la infección. Se deja intacta, se cubre con un apósito graso y se evita volver a exponerla al sol."
+    "answer": 0,
+    "explanation": "El filtro alto unos 30 min antes protege la piel, y las horas centrales son las de más radiación. El viento quita la sensación de calor pero no protege; el agua salada y el sol empeoran la quemadura."
   },
   {
     "id": "g-0081",
     "topic": "emerg",
-    "q": "En la respiración boca a boca, para que la lengua no obstruya hay que…",
+    "q": "En la reanimación, para que la lengua no tape la vía aérea hay que…",
     "options": [
-      "Ponerle algodón en la boca",
-      "Presionar la frente hacia abajo y elevar el mentón",
-      "Taponarle los oídos",
+      "Girarle la cabeza a un lado sin abrir la vía aérea",
+      "Inclinar la cabeza hacia atrás con una mano en la frente y elevar el mentón",
+      "Flexionarle el cuello hacia el pecho",
       "Ponerlo boca abajo"
     ],
     "answer": 1,
-    "explanation": "Maniobra frente-mentón."
+    "explanation": "La lengua cae hacia atrás y tapa la vía aérea; al extender el cuello y elevar el mentón se despega."
   },
   {
     "id": "g-0082",
@@ -49,23 +49,23 @@
   {
     "id": "g-0084",
     "topic": "emerg",
-    "q": "El agua no debe usarse para apagar…",
-    "options": [
-      "Fuegos de madera",
-      "Fuegos de combustible líquido o eléctricos",
-      "Fuegos de papel",
-      "Fuegos de tela"
-    ],
+    "q": "El agua a chorro no debe usarse en…",
+    "options": ["Madera", "Gasoil o equipos eléctricos", "Papel", "Lonas y cabos"],
     "answer": 1,
-    "explanation": "Extiende el combustible y conduce la electricidad."
+    "explanation": "Esparce el líquido que arde y conduce la electricidad; en niebla sí sirve para enfriar en clase B."
   },
   {
     "id": "g-0085",
     "topic": "emerg",
-    "q": "Al declararse un incendio a bordo, conviene situar la embarcación de forma que el fuego quede…",
-    "options": ["A barlovento", "A sotavento", "Por la proa siempre", "Indiferente"],
-    "answer": 1,
-    "explanation": "Así el viento aleja las llamas del resto del barco."
+    "q": "¿Desde qué banda se ataca el fuego con el extintor?",
+    "options": [
+      "Desde barlovento, apuntando a la base",
+      "Desde sotavento, apuntando a las llamas",
+      "Desde cualquier banda, apuntando arriba",
+      "Desde sotavento, apuntando al humo"
+    ],
+    "answer": 0,
+    "explanation": "Con el viento a tu espalda, las llamas y el humo se alejan de ti y el agente llega a la base del fuego."
   },
   {
     "id": "g-0086",
@@ -133,10 +133,15 @@
   {
     "id": "g-0221",
     "topic": "emerg",
-    "q": "El tapón cónico de madera para taponar una vía de agua es el…",
-    "options": ["Pallete", "Espiche", "Bichero", "Estopor"],
-    "answer": 1,
-    "explanation": "Conviene uno junto a cada grifo de fondo."
+    "q": "¿Dónde conviene llevar los espiches?",
+    "options": [
+      "Atados junto a cada grifo de fondo o pasacascos",
+      "Todos juntos en el pañol de proa",
+      "En la balsa salvavidas",
+      "En casa, para no perderlos"
+    ],
+    "answer": 0,
+    "explanation": "Si un pasacascos o un grifo falla, el espiche tiene que estar a mano en segundos."
   },
   {
     "id": "g-0222",
@@ -175,15 +180,15 @@
   {
     "id": "g-0225",
     "topic": "emerg",
-    "q": "El abandono del barco debe hacerse…",
+    "q": "Antes de abandonar el barco hay que…",
     "options": [
-      "En cuanto haya una vía de agua",
-      "Como último recurso, cuando el barco ya no ofrece seguridad",
-      "Siempre de noche",
-      "Antes de pedir ayuda"
+      "Esperar a que se hunda del todo",
+      "Dar la alerta (LSD/canal 16), activar la radiobaliza y coger agua y pirotecnia",
+      "Soltar la balsa sin amarrarla",
+      "Quitarse el chaleco para nadar mejor"
     ],
     "answer": 1,
-    "explanation": "El barco es más seguro que la balsa mientras flote."
+    "explanation": "Que te busquen y te encuentren: alerta de socorro, radiobaliza y respondedor activados, y lo imprescindible para sobrevivir."
   },
   {
     "id": "g-0226",
@@ -220,12 +225,12 @@
     "q": "Ante una quemadura, lo primero es…",
     "options": [
       "Aplicar hielo",
-      "Enfriar con agua 10–20 minutos",
+      "Enfriar con agua fresca unos 20 minutos",
       "Reventar las ampollas",
-      "Untar aceite de motor"
+      "Aplicar pasta dentífrica"
     ],
     "answer": 1,
-    "explanation": "Después, apósito limpio."
+    "explanation": "El agua fresca frena la quemadura y calma el dolor. Después, apósito graso y venda. Hielo, pasta de dientes o reventar ampollas empeoran la lesión."
   },
   {
     "id": "g-0382",
@@ -294,9 +299,14 @@
     "id": "g-0388",
     "topic": "emerg",
     "q": "Ante una vía de agua, lo primero es…",
-    "options": ["Abandonar", "Localizar la entrada y achicar", "Esperar", "Acelerar"],
+    "options": [
+      "Abandonar",
+      "Localizar la entrada y achicar",
+      "Poner rumbo a tierra a toda máquina",
+      "Aligerar carga"
+    ],
     "answer": 1,
-    "explanation": "Después taponar."
+    "explanation": "Ante una vía de agua lo primero es localizarla y achicar; el rumbo a puerto viene después, con la vía controlada."
   },
   {
     "id": "g-0389",
@@ -329,13 +339,13 @@
     "topic": "emerg",
     "q": "Tras un abordaje no conviene separarse enseguida porque…",
     "options": [
-      "Es ilegal",
+      "Hay que esperar a la autoridad marítima",
       "La proa del otro puede estar taponando la brecha",
-      "Hay que esperar a la policía",
-      "No hace falta"
+      "Se pierde el seguro",
+      "Lo prohíbe el RIPA"
     ],
     "answer": 1,
-    "explanation": "Valorar primero las averías."
+    "explanation": "Al separarse, la brecha queda libre y el abordado puede hundirse. Primero se valoran las averías juntos."
   },
   {
     "id": "g-0392",
@@ -344,11 +354,11 @@
     "options": [
       "Un torniquete",
       "Presión directa sobre la herida y elevar el brazo",
-      "Agua caliente",
-      "Nada"
+      "Ponerle en posición lateral de seguridad",
+      "Lavar con agua caliente"
     ],
     "answer": 1,
-    "explanation": "Torniquete solo como último recurso."
+    "explanation": "La compresión directa para casi todas las hemorragias; el torniquete solo si no basta."
   },
   {
     "id": "g-0393",
@@ -390,12 +400,12 @@
     "q": "Las consultas médicas desde el barco se hacen con el…",
     "options": [
       "112 únicamente",
-      "Centro Radio-Médico Español, a través de Salvamento Marítimo",
+      "Centro Radio-Médico Español, por VHF a través de una estación radio costera o por teléfono",
       "Ayuntamiento",
       "Club náutico"
     ],
     "answer": 1,
-    "explanation": "Por radio o teléfono."
+    "explanation": "El CRME (ISM) atiende 24 h. Por radio se pide la conexión a una estación costera; por móvil o satélite, al 913 103 475."
   },
   {
     "id": "g-0397",
@@ -439,15 +449,15 @@
   {
     "id": "g-0856",
     "topic": "emerg",
-    "q": "Ante una fractura o luxación…",
+    "q": "Ante un esguince de tobillo…",
     "options": [
-      "Se intenta reducir",
-      "No se intenta reducir: se inmoviliza",
-      "Se masajea",
-      "Se aplica calor"
+      "Reposo, frío local y elevar la pierna",
+      "Masajear fuerte la zona",
+      "Aplicar calor enseguida",
+      "Seguir caminando para no enfriarlo"
     ],
-    "answer": 1,
-    "explanation": "Y se calma el dolor."
+    "answer": 0,
+    "explanation": "Frío y reposo reducen la inflamación; el calor y el masaje la aumentan en las primeras horas."
   },
   {
     "id": "g-0857",
@@ -463,15 +473,20 @@
     "q": "Una sangre rojo oscuro que sale de forma continua indica una hemorragia…",
     "options": ["Arterial", "Venosa", "Capilar", "Nasal"],
     "answer": 1,
-    "explanation": "Pregunta real (abril 2026)."
+    "explanation": "La venosa es rojo oscuro y sale continua; la arterial, rojo vivo y a borbotones con el pulso; la capilar, en sábana y poco importante."
   },
   {
     "id": "g-0859",
     "topic": "emerg",
-    "q": "La primera medida ante una hemorragia externa en un brazo es…",
-    "options": ["Un torniquete", "La compresión directa", "Agua fría", "Elevar las piernas"],
-    "answer": 1,
-    "explanation": "Con gasas o vendajes, unos 15 minutos."
+    "q": "Si la compresión directa no detiene una hemorragia arterial abundante en un brazo…",
+    "options": [
+      "Torniquete entre la herida y el corazón, anotando la hora",
+      "Torniquete por debajo de la herida",
+      "Agua caliente sobre la herida",
+      "Elevar las piernas y esperar"
+    ],
+    "answer": 0,
+    "explanation": "El torniquete es el último recurso: entre la herida y el corazón, un poco por encima; no se afloja y se anota la hora."
   },
   {
     "id": "g-0860",
@@ -489,10 +504,10 @@
   {
     "id": "g-0861",
     "topic": "emerg",
-    "q": "¿Qué pérdida de sangre se considera mortal según el manual?",
-    "options": ["0,5 L", "1 L", "1,5 L", "3 L"],
-    "answer": 3,
-    "explanation": "Medio litro se tolera; 1,5 L es grave."
+    "q": "¿Qué pérdida de sangre suele tolerar un adulto sano sin consecuencias graves?",
+    "options": ["Medio litro", "Litro y medio", "Dos litros y medio", "Tres litros"],
+    "answer": 0,
+    "explanation": "Es lo que se extrae en una donación; a partir de 1,5 L hay riesgo de shock."
   },
   {
     "id": "g-0862",
@@ -505,7 +520,7 @@
       "Poner un torniquete"
     ],
     "answer": 1,
-    "explanation": "Pregunta real (2019)."
+    "explanation": "Sentado e inclinado hacia delante, mirando hacia abajo, apretando las fosas unos 10 minutos. Echar la cabeza atrás hace tragar la sangre."
   },
   {
     "id": "g-0863",
@@ -521,7 +536,7 @@
     "q": "La gravedad de una quemadura depende sobre todo de…",
     "options": ["El color", "La extensión de piel quemada", "La hora", "La temperatura del agua"],
     "answer": 1,
-    "explanation": "Más del 33 %, grave; menos del 10 %, leve."
+    "explanation": "Sobre todo de la extensión (la palma ≈ 1 %), y también de la profundidad y la zona: cara, manos, pies y genitales siempre son graves."
   },
   {
     "id": "g-0865",
@@ -601,11 +616,11 @@
     "options": [
       "Estar en ayunas",
       "Comer pequeñas cantidades de alimentos secos",
-      "Bajar a la proa a leer",
+      "Bajar al interior a descansar",
       "Beber alcohol"
     ],
     "answer": 1,
-    "explanation": "Galletas, pan o tostadas para asentar el estómago."
+    "explanation": "Galletas, pan o tostadas asientan el estómago. Bajar al interior y no mirar el horizonte empeora el mareo."
   },
   {
     "id": "g-0873",
@@ -627,17 +642,22 @@
     "id": "g-0875",
     "topic": "emerg",
     "q": "El teléfono del Centro Radio-Médico Español es…",
-    "options": ["900 202 202", "913 103 475", "112", "913 083 302"],
+    "options": ["900 202 202", "913 103 475", "112", "070"],
     "answer": 1,
-    "explanation": "Disponible 24 h; el 913 083 302 es el fax."
+    "explanation": "913 103 475, disponible 24 h. El 900 202 202 es Salvamento Marítimo."
   },
   {
     "id": "g-0876",
     "topic": "emerg",
-    "q": "El ISM recomienda hacer las consultas radiomédicas no urgentes…",
-    "options": ["De noche", "Entre las 09:00 y las 15:00", "Solo los festivos", "A cualquier hora"],
-    "answer": 1,
-    "explanation": "Fuera de ese horario solo hay un médico de guardia."
+    "q": "¿En qué horario atiende el Centro Radio-Médico Español?",
+    "options": [
+      "De 08:00 a 20:00",
+      "De lunes a viernes, 24 h",
+      "Todos los días, las 24 horas",
+      "Solo en horario de oficina"
+    ],
+    "answer": 2,
+    "explanation": "Es un servicio gratuito, 24 horas los 365 días. Así lo pregunta el examen."
   },
   {
     "id": "g-0877",
@@ -650,15 +670,15 @@
   {
     "id": "g-0878",
     "topic": "emerg",
-    "q": "En una varada involuntaria en fondo rocoso y sin vías de agua…",
+    "q": "En una varada involuntaria en fondo rocoso, ¿qué NO se debe hacer en primer lugar?",
     "options": [
-      "Se espera a la bajamar",
-      "Se da atrás rápidamente o se desplazan pesos",
-      "Se abren los grifos de fondo",
-      "Se abandona el barco"
+      "Evaluar los daños y buscar vías de agua",
+      "Dar atrás inmediatamente",
+      "Sondar alrededor del casco",
+      "Trasladar pesos para aliviar la zona apoyada"
     ],
     "answer": 1,
-    "explanation": "Pregunta real (2023 y 2025)."
+    "explanation": "Al dar atrás sin mirar, la roca puede abrir o agrandar una vía de agua que el propio apoyo está taponando. Primero se evalúan los daños; solo si no hay vías de agua se intenta salir (atrás con poca máquina, trasladando pesos o aligerando). Así lo pregunta el examen."
   },
   {
     "id": "g-0879",
@@ -692,28 +712,28 @@
   {
     "id": "g-0882",
     "topic": "emerg",
-    "q": "Tras un abordaje, separar inmediatamente los barcos…",
+    "q": "Tras un abordaje, ¿qué datos se toman del otro barco?",
     "options": [
-      "Es lo primero",
-      "No se debe hacer sin evaluar antes la situación",
-      "Es obligatorio",
-      "Lo decide el seguro"
+      "Nombre, seguro y titulación del patrón",
+      "Solo el nombre",
+      "Ninguno, eso lo hace el seguro",
+      "El color del casco"
     ],
-    "answer": 1,
-    "explanation": "La proa empotrada puede estar taponando la vía de agua."
+    "answer": 0,
+    "explanation": "Nombre y matrícula, compañía de seguros y titulación del patrón, para comunicarlo a la aseguradora."
   },
   {
     "id": "g-0883",
     "topic": "emerg",
-    "q": "Si estás seguro de no ser culpable de un abordaje, conviene formular…",
+    "q": "Para dejar constancia formal de un abordaje u otro incidente del viaje se formula…",
     "options": [
       "Una denuncia en Capitanía",
-      "Una protesta de mar ante el juzgado más próximo",
+      "Una protesta de mar ante notario",
       "Un MAYDAY",
       "Un parte de varada"
     ],
     "answer": 1,
-    "explanation": "Muestra fehaciente de los hechos."
+    "explanation": "Desde la Ley de Navegación Marítima (2014), la protesta de mar es un acta notarial (en el extranjero, ante el cónsul). Sirve como prueba de lo ocurrido."
   },
   {
     "id": "g-0884",
@@ -726,7 +746,7 @@
       "Fondear"
     ],
     "answer": 1,
-    "explanation": "Pregunta real (2021)."
+    "explanation": "Saber por dónde entra el agua y achicar para ganar tiempo; luego taponar (espiches, colchonetas). Sin localizarla, no se puede hacer nada útil."
   },
   {
     "id": "g-0885",
@@ -734,7 +754,7 @@
     "q": "Las colchonetas y los espiches se usan sobre todo para…",
     "options": ["Incendios", "Taponar y reducir vías de agua", "Varadas", "Abandono"],
     "answer": 1,
-    "explanation": "Pregunta real (2022)."
+    "explanation": "El espiche (cono de madera) tapona orificios pequeños; la colchoneta o pallete se aplica por fuera sobre una brecha mayor, y la presión del agua la mantiene."
   },
   {
     "id": "g-0886",
@@ -755,10 +775,10 @@
   {
     "id": "g-0888",
     "topic": "emerg",
-    "q": "La capacidad de una bomba de achique manual debe ser de al menos…",
+    "q": "Una bomba de achique manual recomendable debería mover aproximadamente…",
     "options": ["0,1 L por embolada", "0,5 L por embolada", "2 L por embolada", "10 L por embolada"],
     "answer": 1,
-    "explanation": "Las eléctricas, unos 1.800 L/h."
+    "explanation": "Es una recomendación práctica, no una cifra del RD 339/2021. Las eléctricas, unos 1.800 L/h."
   },
   {
     "id": "g-0889",
@@ -784,7 +804,7 @@
       "Llama, humo, calor y brasas"
     ],
     "answer": 1,
-    "explanation": "Pregunta real (2019 y 2023)."
+    "explanation": "Combustible, comburente (oxígeno), calor y reacción en cadena. Quitando cualquiera de los cuatro el fuego se apaga."
   },
   {
     "id": "g-0891",
@@ -824,15 +844,15 @@
     "q": "Los fuegos de aceites y grasas de cocina son de clase…",
     "options": ["B", "D", "E", "F"],
     "answer": 3,
-    "explanation": "Agente químico húmedo."
+    "explanation": "La clase F se separó de la B porque el aceite de cocina, muy caliente, se reaviva aunque se apague la llama; el agente químico húmedo lo enfría y forma una capa jabonosa."
   },
   {
     "id": "g-0896",
     "topic": "emerg",
     "q": "Para un fuego de clase B, el agente más indicado es…",
-    "options": ["Agua a chorro", "Espuma", "Arena seca solamente", "Nada"],
+    "options": ["Arena mojada", "Espuma", "Agua a chorro o pulverizada", "Polvo para metales (clase D)"],
     "answer": 1,
-    "explanation": "Pregunta real (2021)."
+    "explanation": "La espuma forma una capa que aísla el líquido del aire (sofoca) y no lo esparce como el agua a chorro."
   },
   {
     "id": "g-0897",
@@ -840,7 +860,7 @@
     "q": "Un extintor de CO₂ usado en un equipo electrónico actúa por…",
     "options": ["Enfriamiento", "Sofocación", "Eliminación del combustible", "Reacción en cadena"],
     "answer": 1,
-    "explanation": "Pregunta real (2023)."
+    "explanation": "El CO₂ desplaza el oxígeno (sofoca) y no conduce la electricidad ni deja residuos: ideal en electrónica."
   },
   {
     "id": "g-0898",
@@ -864,7 +884,7 @@
     "q": "Un extintor 34B lleva aproximadamente…",
     "options": ["2 kg de polvo", "3 kg de polvo o 5 kg de CO₂", "6,5 kg de CO₂", "1 kg de polvo"],
     "answer": 1,
-    "explanation": "21B: 2 kg de polvo; 55B: 4 kg de polvo."
+    "explanation": "Es el mínimo exigido hoy por el RD 339/2021. El antiguo 21B equivalía a unos 2 kg de polvo."
   },
   {
     "id": "g-0901",
@@ -877,7 +897,7 @@
       "MAYDAY, chalecos y balsa"
     ],
     "answer": 1,
-    "explanation": "Modo de proceder del manual."
+    "explanation": "Primero saber qué arde y dónde, después impedir que se propague (puertas, ventilación, refrescar mamparos) y por último apagarlo atacando un lado del tetraedro."
   },
   {
     "id": "g-0902",
@@ -903,7 +923,7 @@
       "Se pierde el extintor"
     ],
     "answer": 1,
-    "explanation": "Y no se entra sin máscara antigás."
+    "explanation": "Con monóxido de carbono dentro, el aire que entra de golpe puede provocar una explosión. Y no se entra sin equipo de respiración autónomo (una máscara de filtro no sirve con poco oxígeno)."
   },
   {
     "id": "g-0904",
@@ -911,7 +931,7 @@
     "q": "En caso de incendio, se maniobra para que la parte incendiada quede…",
     "options": ["A barlovento", "A sotavento", "De través a la mar", "Hacia la costa"],
     "answer": 1,
-    "explanation": "Pregunta real (octubre 2026)."
+    "explanation": "A sotavento, el viento lleva llamas y humo fuera del barco y lejos de la tripulación, que ataca desde barlovento."
   },
   {
     "id": "g-0905",
@@ -950,7 +970,7 @@
       "Dar atrás"
     ],
     "answer": 1,
-    "explanation": "Medida extrema del manual."
+    "explanation": "Medida extrema: en poco fondo y fondo blando, el barco hundido puede reflotarse; quemado, no."
   },
   {
     "id": "g-0908",
@@ -972,11 +992,11 @@
     "options": [
       "Barlovento",
       "Sotavento, con el chaleco puesto, de pie y brazos cruzados",
-      "La proa",
-      "Cualquier banda"
+      "Siempre por la proa",
+      "Siempre por la popa"
     ],
     "answer": 1,
-    "explanation": "Por barlovento si hay incendio o combustible a sotavento."
+    "explanation": "Lo habitual es sotavento (el casco abriga y el barco no se te echa encima con el viento), pero depende de la mar, del barco y de dónde esté el fuego o el combustible derramado. En el examen la respuesta fue «todas»: barlovento o sotavento, amura o aleta, según las circunstancias."
   },
   {
     "id": "g-0910",
@@ -1014,10 +1034,10 @@
     "options": [
       "El sol y la lluvia",
       "Asfixia, hipotermia, sed, hambre y estrés por miedo",
-      "Los tiburones",
-      "La corriente"
+      "Las corrientes y el oleaje",
+      "La falta de luz"
     ],
     "answer": 1,
-    "explanation": "Según el manual."
+    "explanation": "Los cinco peligros son asfixia, hipotermia, sed, hambre y estrés; el que mata antes es el frío, por eso la prioridad es conservar el calor y mantenerse a flote."
   }
 ]
