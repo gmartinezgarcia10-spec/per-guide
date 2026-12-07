@@ -55,7 +55,7 @@ sections:[
 <tr><td>Baja lento y suave</td><td>Tendencia al empeoramiento</td></tr>
 <tr><td>Baja brusco y rápido</td><td>Empeoramiento con vientos fuertes, precipitaciones y riesgo de temporal</td></tr>
 </table></div>
-<div class="note"><b>Trampa de examen.</b> «Subida significativa del barómetro» = <b>mejoría del tiempo</b> (gva-0898). «Fuertes vientos» es la trampa: elígela solo si la pregunta dice expresamente que sube «brusca y rápidamente».</div>
+<div class="note"><b>Trampa de examen.</b> «Subida significativa del barómetro» = <b>mejoría del tiempo</b>. «Fuertes vientos» es la trampa: elígela solo si la pregunta dice expresamente que sube «brusca y rápidamente».</div>
 <p class="small"> <span class="es">Gradiente de presión</span>: diferencia de presión entre dos puntos al mismo nivel, por unidad de distancia.</p>
 <h3>Temperatura</h3>
 <ul>
@@ -117,7 +117,7 @@ sections:[
 <div class="tablewrap"><table><tr><th>Douglas</th><th>Nombre</th><th>Altura de ola</th></tr>${DG.map((d,i)=>`<tr><td>${i}</td><td>${d[0]}</td><td>${d[1]}</td></tr>`).join("")}</table></div>
 <p class="small">Escala <b>Douglas</b>: ideada por el vicealmirante Douglas y adoptada internacionalmente; 10 grados (0 a 9) del estado de la mar y la altura de ola. Tampoco hace falta memorizar la tabla; la de arriba usa los límites de la OMM.</p>
 <p>La altura de ola no depende solo de la fuerza del viento. Las tres variables son: <b>intensidad</b>, <b>persistencia</b> (el número de horas que ha soplado con la misma dirección e intensidad: la mar necesita tiempo para crecer) y <b>fetch</b> (la extensión de mar sobre la que sopla con la misma dirección e intensidad, medida en esa dirección en km o millas). <span class="es">Mar de viento</span>: la que levanta el viento local, corta y desordenada. <span class="es">Mar de fondo</span> (mar tendida): olas largas y regulares que vienen de un temporal lejano.</p>
-<p><b>Brisas costeras</b>: vientos flojos que aparecen en la costa cuando no hay gradiente de presión, es decir, sin viento general. <b>Terral</b>: de noche, la tierra se enfría antes que el mar; sobre el mar queda una baja relativa, el aire cálido sube y lo sustituye el aire frío de tierra: sopla de <b>tierra al mar</b>; es más flojo que la virazón y se nota unas pocas millas mar adentro. <b>Virazón</b>: de día, la tierra se calienta antes; sopla del <b>mar a tierra</b> y penetra bastante tierra adentro. Entre uno y otro hay calmas, cuando tierra y mar están a la misma temperatura.</p>
+<p><b>Brisas costeras</b>: vientos flojos que aparecen en la costa cuando no hay gradiente de presión, es decir, sin viento general. <b>Terral</b>: de noche, la tierra se enfría antes que el mar; sobre el mar queda una baja relativa, el aire cálido sube y lo sustituye el aire frío de tierra: sopla de <b>tierra al mar</b>; suele ser más flojo que la virazón y se nota unas pocas millas mar adentro. <b>Virazón</b>: de día, la tierra se calienta antes; sopla del <b>mar a tierra</b> y penetra bastante tierra adentro. Entre uno y otro hay calmas, cuando tierra y mar están a la misma temperatura.</p>
 <div class="widget"><div class="eyebrow">Interactivo · brisas costeras</div>
 <div class="seg"><button class="btn sm" id="brD" aria-pressed="true">De día</button><button class="btn sm ghost" id="brN" aria-pressed="false">De noche</button></div>
 <figure>${breezeSVG()}</figure></div>

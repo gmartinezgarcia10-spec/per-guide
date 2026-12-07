@@ -60,7 +60,7 @@ Sube lento y suave	Tendencia a la mejoría
 Sube brusco y rápido	Mejoría pero con vientos fuertes (por el gradiente)
 Baja lento y suave	Tendencia al empeoramiento
 Baja brusco y rápido	Empeoramiento con vientos fuertes, precipitaciones y riesgo de temporal
-Trampa de examen. «Subida significativa del barómetro» = mejoría del tiempo (gva-0898). «Fuertes vientos» es la trampa: elígela solo si la pregunta dice expresamente que sube «brusca y rápidamente».
+Trampa de examen. «Subida significativa del barómetro» = mejoría del tiempo. «Fuertes vientos» es la trampa: elígela solo si la pregunta dice expresamente que sube «brusca y rápidamente».
 
 Gradiente de presión: diferencia de presión entre dos puntos al mismo nivel, por unidad de distancia.
 
@@ -164,7 +164,7 @@ Escala Douglas: ideada por el vicealmirante Douglas y adoptada internacionalment
 
 La altura de ola no depende solo de la fuerza del viento. Las tres variables son: intensidad, persistencia (el número de horas que ha soplado con la misma dirección e intensidad: la mar necesita tiempo para crecer) y fetch (la extensión de mar sobre la que sopla con la misma dirección e intensidad, medida en esa dirección en km o millas). Mar de viento: la que levanta el viento local, corta y desordenada. Mar de fondo (mar tendida): olas largas y regulares que vienen de un temporal lejano.
 
-Brisas costeras: vientos flojos que aparecen en la costa cuando no hay gradiente de presión, es decir, sin viento general. Terral: de noche, la tierra se enfría antes que el mar; sobre el mar queda una baja relativa, el aire cálido sube y lo sustituye el aire frío de tierra: sopla de tierra al mar; es más flojo que la virazón y se nota unas pocas millas mar adentro. Virazón: de día, la tierra se calienta antes; sopla del mar a tierra y penetra bastante tierra adentro. Entre uno y otro hay calmas, cuando tierra y mar están a la misma temperatura.
+Brisas costeras: vientos flojos que aparecen en la costa cuando no hay gradiente de presión, es decir, sin viento general. Terral: de noche, la tierra se enfría antes que el mar; sobre el mar queda una baja relativa, el aire cálido sube y lo sustituye el aire frío de tierra: sopla de tierra al mar; suele ser más flojo que la virazón y se nota unas pocas millas mar adentro. Virazón: de día, la tierra se calienta antes; sopla del mar a tierra y penetra bastante tierra adentro. Entre uno y otro hay calmas, cuando tierra y mar están a la misma temperatura.
 
 INTERACTIVO · BRISAS COSTERAS
 De día

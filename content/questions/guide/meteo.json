@@ -228,7 +228,7 @@
       "La presión normal al nivel del mar, en dos unidades",
       "Dos presiones distintas: alta y baja",
       "La presión de una borrasca",
-      "Valores sin relación"
+      "Presión normal en mmHg y en pulgadas"
     ],
     "answer": 0,
     "explanation": "760 mm de mercurio = 1013,2 mb (hPa). Trampa: escribir «1013 mmHg» o «760 hPa»."
@@ -274,14 +274,9 @@
     "id": "g-0403",
     "topic": "meteo",
     "q": "Fuerza 8 en la escala Beaufort corresponde a…",
-    "options": [
-      "Frescachón (28–33 nudos)",
-      "Temporal (34–40 nudos)",
-      "Temporal fuerte (41–47 nudos)",
-      "Fresco (22–27 nudos)"
-    ],
+    "options": ["Frescachón", "Temporal", "Temporal fuerte", "Fresco"],
     "answer": 1,
-    "explanation": "Fuerza 8 es «temporal»: es la palabra que usan partes y avisos."
+    "explanation": "Fuerza 8 es «temporal»: es la palabra que usan partes y avisos. No hace falta memorizar la tabla de nudos."
   },
   {
     "id": "g-0404",
@@ -395,10 +390,10 @@
   {
     "id": "g-0917",
     "topic": "meteo",
-    "q": "En los mapas de superficie de AEMET, las líneas que unen puntos de igual presión se llaman…",
-    "options": ["Isobaras", "Isotermas", "Isóbatas", "Isógonas"],
+    "q": "En un mapa del tiempo, cuando las isobaras están muy juntas…",
+    "options": ["Hay mucho viento", "Hay calma", "Hay niebla", "Sube la temperatura"],
     "answer": 0,
-    "explanation": "Isobaras: igual presión. Isotermas: igual temperatura; isóbatas: igual profundidad; isógonas: igual declinación magnética."
+    "explanation": "Isobaras juntas = gradiente de presión fuerte = viento fuerte. Muy separadas, poco viento."
   },
   {
     "id": "g-0918",
@@ -535,12 +530,12 @@
     "q": "Una subida brusca y rápida del barómetro indica…",
     "options": ["Mejoría sin viento", "Mejoría pero con vientos fuertes", "Empeoramiento", "Calma chicha"],
     "answer": 1,
-    "explanation": "Con una subida brusca suele entrar viento fuerte por el gradiente. Pero ojo: si el examen dice solo «subida significativa», la respuesta es «mejoría del tiempo» (gva-0898)."
+    "explanation": "Con una subida brusca suele entrar viento fuerte por el gradiente. Pero ojo: si el examen dice solo «subida significativa», la respuesta es «mejoría del tiempo»."
   },
   {
     "id": "g-0932",
     "topic": "meteo",
-    "q": "Para que una caída del barómetro anuncie viento fuerte, en 3 horas debe superar unos…",
+    "q": "¿A partir de cuántos hPa de caída en 3 horas se considera una señal clara de viento fuerte?",
     "options": ["0,5 hPa", "3 hPa", "30 hPa", "100 hPa"],
     "answer": 1,
     "explanation": "Más de 3 hPa en 3 horas: señal clara de viento fuerte; más de 6, temporal probable."
@@ -847,10 +842,15 @@
   {
     "id": "g-0961",
     "topic": "meteo",
-    "q": "¿Cuál de las dos brisas costeras suele ser más flojo?",
-    "options": ["El terral", "La virazón", "Son iguales", "Depende de la marea"],
+    "q": "Las brisas costeras (terral y virazón) aparecen sobre todo cuando…",
+    "options": [
+      "No hay viento general (sin gradiente de presión)",
+      "Pasa un frente frío",
+      "Sopla un temporal del norte",
+      "Hay una borrasca encima"
+    ],
     "answer": 0,
-    "explanation": "El terral (de noche, de tierra al mar) es más flojo y llega poco mar adentro; la virazón, de día, es más fuerte."
+    "explanation": "Son vientos locales por la diferencia de temperatura entre tierra y mar; con viento general fuerte, este manda y las borra."
   },
   {
     "id": "g-0962",
