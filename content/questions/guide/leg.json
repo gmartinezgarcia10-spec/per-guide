@@ -423,7 +423,7 @@
       "Una marca lateral de babor y otra de estribor",
       "Dos marcas cardinales",
       "Una boya de aguas navegables",
-      "Dos boyas especiales sin luz"
+      "Dos marcas de peligro aislado"
     ],
     "answer": 0,
     "explanation": "La entrada se marca con una lateral roja y otra verde; el resto del canal, con boyarines amarillos. Mide 25–50 m de ancho."
@@ -674,10 +674,10 @@
     "topic": "leg",
     "q": "El tamaño de cualquier otra bandera izada junto al pabellón nacional no puede superar…",
     "options": [
-      "La mitad de su superficie",
-      "Un tercio de su superficie",
-      "Dos tercios de su superficie",
-      "El mismo tamaño"
+      "La mitad de la superficie del pabellón nacional",
+      "Un tercio de la superficie del pabellón nacional",
+      "Dos tercios de la superficie del pabellón nacional",
+      "El mismo tamaño que el pabellón nacional"
     ],
     "answer": 1,
     "explanation": "RD 2335/1980: un tercio de la superficie del pabellón nacional, y ninguna puede ir izada sin él."
@@ -727,7 +727,7 @@
   {
     "id": "g-0668",
     "topic": "leg",
-    "q": "¿Cuántas ZEPIM tiene España?",
+    "q": "Con el Corredor de migración de cetáceos (2019), ¿cuántas ZEPIM tiene España?",
     "options": ["5", "9", "10", "15"],
     "answer": 2,
     "explanation": "Las nueve de 2001-2003 más el Corredor de migración de cetáceos del Mediterráneo (2019)."
