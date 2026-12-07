@@ -10,7 +10,7 @@
       "Exponerse más cuando hay viento, que refresca"
     ],
     "answer": 0,
-    "explanation": "El viento quita la sensación de calor pero no protege; el agua salada y el sol empeoran la quemadura."
+    "explanation": "El filtro alto unos 30 min antes protege la piel, y las horas centrales son las de más radiación. El viento quita la sensación de calor pero no protege; el agua salada y el sol empeoran la quemadura."
   },
   {
     "id": "g-0081",
@@ -306,7 +306,7 @@
       "Aligerar carga"
     ],
     "answer": 1,
-    "explanation": "Primero saber por dónde entra y achicar; después taponar. Correr a toda máquina puede meter más agua."
+    "explanation": "Ante una vía de agua lo primero es localizarla y achicar; el rumbo a puerto viene después, con la vía controlada."
   },
   {
     "id": "g-0389",
@@ -405,7 +405,7 @@
       "Club náutico"
     ],
     "answer": 1,
-    "explanation": "El CRME (ISM) atiende 24 h. Por radio se pide la conexión a una estación costera; por móvil o satélite, al 913 103 475. Ojo: en el examen, «SASEMAR» es la opción incorrecta."
+    "explanation": "El CRME (ISM) atiende 24 h. Por radio se pide la conexión a una estación costera; por móvil o satélite, al 913 103 475."
   },
   {
     "id": "g-0397",
@@ -775,7 +775,7 @@
   {
     "id": "g-0888",
     "topic": "emerg",
-    "q": "Una bomba de achique manual recomendable mueve al menos…",
+    "q": "Una bomba de achique manual recomendable debería mover aproximadamente…",
     "options": ["0,1 L por embolada", "0,5 L por embolada", "2 L por embolada", "10 L por embolada"],
     "answer": 1,
     "explanation": "Es una recomendación práctica, no una cifra del RD 339/2021. Las eléctricas, unos 1.800 L/h."
@@ -850,12 +850,7 @@
     "id": "g-0896",
     "topic": "emerg",
     "q": "Para un fuego de clase B, el agente más indicado es…",
-    "options": [
-      "Agua a chorro",
-      "Espuma",
-      "Agua pulverizada como único agente",
-      "Polvo para metales (clase D)"
-    ],
+    "options": ["Arena mojada", "Espuma", "Agua a chorro o pulverizada", "Polvo para metales (clase D)"],
     "answer": 1,
     "explanation": "La espuma forma una capa que aísla el líquido del aire (sofoca) y no lo esparce como el agua a chorro."
   },
@@ -889,7 +884,7 @@
     "q": "Un extintor 34B lleva aproximadamente…",
     "options": ["2 kg de polvo", "3 kg de polvo o 5 kg de CO₂", "6,5 kg de CO₂", "1 kg de polvo"],
     "answer": 1,
-    "explanation": "21B: 2 kg de polvo; 55B: 4 kg de polvo."
+    "explanation": "Es el mínimo exigido hoy por el RD 339/2021. El antiguo 21B equivalía a unos 2 kg de polvo."
   },
   {
     "id": "g-0901",
@@ -928,7 +923,7 @@
       "Se pierde el extintor"
     ],
     "answer": 1,
-    "explanation": "Y no se entra sin máscara antigás."
+    "explanation": "Con monóxido de carbono dentro, el aire que entra de golpe puede provocar una explosión. Y no se entra sin equipo de respiración autónomo (una máscara de filtro no sirve con poco oxígeno)."
   },
   {
     "id": "g-0904",
@@ -1043,6 +1038,6 @@
       "La falta de luz"
     ],
     "answer": 1,
-    "explanation": "La hipotermia y el agotamiento matan antes que la sed o el hambre; por eso la prioridad es conservar el calor y mantenerse a flote."
+    "explanation": "Los cinco peligros son asfixia, hipotermia, sed, hambre y estrés; el que mata antes es el frío, por eso la prioridad es conservar el calor y mantenerse a flote."
   }
 ]

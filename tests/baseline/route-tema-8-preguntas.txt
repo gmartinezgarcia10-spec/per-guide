@@ -76,7 +76,7 @@ Trampa: si preguntan por «retirar el combustible» y entre las opciones no apar
 
 El agua absorbe mucho calor y, al evaporarse, aumenta unas 1.700 veces su volumen y desplaza el aire (también sofoca). Pero reacciona con aluminio y magnesio liberando gases inflamables, conduce la electricidad y, más densa, no sirve en combustibles más ligeros. Ideal para clase A; ineficaz en C; peligrosa en D y E; en B, solo pulverizada (niebla) para refrigerar.
 
-Extintores: mínimo a bordo hoy, 34B (RD 339/2021); un examen de 2021 aún daba «al menos 2 kg», el antiguo mínimo 21B. Siempre en vertical (inclinado, su rendimiento es parcial; nunca boca abajo).
+Extintores: mínimo a bordo hoy, 34B (RD 339/2021), unos 3 kg de polvo o 5 kg de CO₂; un examen de 2021 aún daba «al menos 2 kg», el antiguo mínimo 21B. Siempre en vertical (inclinado, su rendimiento es parcial; nunca boca abajo).
 
 Al declararse un incendio
 Localización: dónde está, qué arde, qué extensión tiene, qué combustibles hay cerca y por dónde puede propagarse (comunicaciones, viento, corrientes).
@@ -86,7 +86,7 @@ No abrir de golpe un compartimento incendiado: con monóxido de carbono dentro, 
 Impedir que el fuego llegue a combustibles cercanos y que se acerquen más; evitar que los vapores pasen a otras zonas.
 Si es imposible sofocarlo, y sobre todo si hay riesgo de explosión, abandonar el barco sin dilación.
 Socairear el fuego: rumbo para dejarlo al abrigo del viento (viento aparente cero)
-El foco principal debe quedar a sotavento del resto del barco.
+El foco principal debe quedar a sotavento del resto del barco, y se ataca con el viento a la espalda (desde barlovento), apuntando a la base de las llamas.
 Viento igual o más flojo que tu velocidad: popa al viento, igualando velocidades hasta tener viento aparente cero.
 Viento más fuerte que el barco y fuego a proa: popa al viento a toda máquina. Fuego a popa: proa al viento con la mínima máquina para gobernar.
 Si no se puede apagar y hay un fondo aplacerado y poco profundo cerca, se puede hundir el barco abriendo los grifos de fondo: hundido se puede reflotar; quemado, no.
@@ -137,6 +137,7 @@ Hemorragia nasal	Sentarle y que se apriete suavemente las fosas nasales	Echar la
 Quemadura	Agua fresca unos 20 min, luego apósito graso y venda (la clave del examen)	Reventar las ampollas, poner hielo
 Golpe de calor / insolación	Sombra, enfriar, agua a sorbos si está consciente	
 Hipotermia	Quitar la ropa mojada, abrigar, calentar el tronco poco a poco, bebidas calientes y azucaradas solo si está consciente	Alcohol, frotar las extremidades
+Esguince	Reposo, frío local y elevar la zona	Masajear, aplicar calor, seguir caminando
 Mareo	Aire fresco, mirar el horizonte, centro del barco, llevar el timón, comer algo ligero	Bajar al interior, leer
 Ahogado inconsciente que no respira	RCP: 30 compresiones y 2 insuflaciones. Abrir la vía aérea con la maniobra frente-mentón	Perder tiempo intentando sacar el agua de los pulmones
 Fractura	Inmovilizar en la postura en que esté	Intentar recolocarla
@@ -154,7 +155,7 @@ A bordo, la mayoría de los accidentes son golpes, cortes, torceduras y fractura
 Heridas: traumatismos abiertos; riesgos inmediatos, pérdida de sangre e infección. Desinfectar y cubrir con un apósito estéril.
 Contusiones: traumatismos cerrados, graves en cabeza o abdomen por posibles hemorragias internas. En la cabeza, vigilar pérdida de conocimiento y vómitos; en el tórax, dolor fuerte al toser o moverse puede indicar costillas rotas (reposo total); en el abdomen, riesgo para vejiga, hígado, riñones. Reposo, observación y consulta radiomédica.
 Hemorragias: arterial, rojo vivo, a borbotones con el pulso (reducir cuanto antes); venosa, rojo oscuro y continua; capilar, intermedia y poco importante. Riesgo: shock. Un adulto tolera perder medio litro (una donación); a partir de 1,5 L hay riesgo de shock. El torniquete, como última medida, se pone entre la herida y el corazón, un poco por encima; una vez puesto, no se afloja: se anota la hora de colocación y se evacua cuanto antes. Evacuar con los pies más altos que el cuerpo. En la venosa, vendaje compresivo por debajo de la herida.
-Quemaduras: su gravedad depende sobre todo de la extensión (la palma de la mano ≈ 1 % del cuerpo): y también de la profundidad y la zona. Siempre graves: cara y cuello, manos y pies, genitales, pliegues y orificios. 1.er grado: enrojecimiento y dolor. 2.º: ampollas de líquido transparente, dolor intenso. 3.er: costras, nervios destruidos, menos dolor pero más riesgo (shock, infección); no quitar la costra y prevenir el tétanos. Ampollas: cubrir con apósitos grasos, no romper nunca.
+Quemaduras: su gravedad depende sobre todo de la extensión (la palma de la mano ≈ 1 % del cuerpo), y también de la profundidad y la zona. Siempre graves: cara y cuello, manos y pies, genitales, pliegues y orificios. 1.er grado: enrojecimiento y dolor. 2.º: ampollas de líquido transparente, dolor intenso. 3.er: costras, nervios destruidos, menos dolor pero más riesgo (shock, infección); no quitar la costra y prevenir el tétanos. Ampollas: cubrir con apósitos grasos, no romper nunca.
 Quemaduras solares: el viento reduce la sensación de calor y aumenta el riesgo. Filtro alto unos 30 min antes (cara, nariz, orejas, hombros), bálsamo labial, exposición moderada, evitar el mediodía, gorra, gafas y manga larga. Pueden tardar 24 h en manifestarse. Tratamiento: analgésico (ibuprofeno; nunca aspirina a los niños), sombra, crema hidratante o aloe vera, compresas de agua fresca (no helada), no reventar ampollas, ropa holgada de algodón.
 Insolación: cara roja y caliente, dolor de cabeza en la frente, náuseas y vómitos, fatiga y calambres, sed intensa y sudor. Lugar fresco, a la sombra, ventilado y con poca luz, posición semisentado, compresas frías en frente y nuca, sorbos de agua fresca.
 Mareo: boca pastosa, somnolencia, náuseas, dolor de cabeza, sudor frío; vómitos repetidos pueden deshidratar. Se supera navegando con continuidad. Prevención con un antimareo como el dimenhidrinato una hora antes de embarcar, siguiendo el prospecto. Ya mareado: quieto, reclinado, mirando un punto fijo lejano o cerrando los ojos, en el centro del barco; comer algo seco (galletas, pan tostado), no en ayunas. El primer vómito suele marcar el inicio de la mejoría; si se repite, sales de rehidratación oral.
