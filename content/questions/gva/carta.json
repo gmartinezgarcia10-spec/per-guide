@@ -438,7 +438,7 @@
       "l = 35º 57,8′ N, L = 005º 42,4′ W"
     ],
     "answer": 3,
-    "explanation": "Con la carta 25-C. Pasa cada Da a Dv: Dv = Da + Ct (dm + Δ; NE/E +, NW/W −). Traza las líneas de posición desde los faros (Dv + 180º hacia ti). Tu situación es el corte; léela en las escalas de los márgenes.",
+    "explanation": "Con la carta 25-C. Pasa cada Da a Dv: Dv = Da + Ct (dm + Δ; NE/E +, NW/W −). Traza las líneas de posición desde los faros (Dv + 180º hacia ti). Tu situación es el corte; léela en las escalas de los márgenes. Ojo: el enunciado dice HRB 1230 y luego HRB 1000 (errata del examen); la situación pedida es la de las 10:00.",
     "gva": {
       "index": 356,
       "sittings": ["2022-06"]
@@ -688,7 +688,7 @@
     "q": "Siendo HRB 21 00 nos encontramos en la situación l 36º 02,7´N y L 006º 13,7´W, teniendo una Vb de 10 nudos. ¿A qué HRB llegaremos al puerto de Barbate (luz roja)?",
     "options": ["HRB 22 41", "HRB 2312", "HRB 22 20", "HRB 23 00"],
     "answer": 0,
-    "explanation": "Con la carta 25-C. Tiempo = distancia ÷ velocidad (en horas × 60 = minutos). Súmalo a la HRB de salida (y las paradas, si las hay).",
+    "explanation": "Con la carta 25-C. Tiempo = distancia ÷ velocidad (en horas × 60 = minutos). Súmalo a la HRB de salida (y las paradas, si las hay). Resuelto: unas 16,8 mn a 10 nudos = 101 min; 21:00 + 1:41 = 22:41.",
     "gva": {
       "index": 533,
       "sittings": ["2023-11"]
@@ -835,7 +835,7 @@
     "q": "¿Cuál será la sonda que tendremos debajo de la quilla en el momento de la 1ª pleamar del día 16 de septiembre de 2024 en el Puerto de Cádiz teniendo un calado de 1,8 metros?",
     "options": ["1,30 m", "3,10 m", "4,90 m", "1,62 m"],
     "answer": 0,
-    "explanation": "Tabla de Cádiz, 16 sep: 1ª pleamar 3,10 m. Sonda bajo la quilla = Sc + altura de marea − calado = 0 + 3,10 − 1,8 = 1,30 m.",
+    "explanation": "Tabla de Cádiz, 16 sep: 1ª pleamar 3,10 m. Sonda bajo la quilla = Sc + altura de marea − calado = 0 + 3,10 − 1,8 = 1,30 m. El enunciado no da sonda en carta, así que Sc = 0.",
     "gva": {
       "index": 626,
       "sittings": ["2024-04"],
@@ -901,7 +901,7 @@
     "q": "Siendo HRB 21 00 nos encontramos en la situación l 35º 50,0´N y L 005º 15,0´W, momento en el cual recibimos la llamada de la embarcación Albacora Tres pidiéndonos auxilio por problemas en la máquina, encontrándose a 5 millas al Levante verdadero del Faro de Punta Europa. Damos rumbo para acudir en su ayuda con una Vb de 8 nudos. ¿A qué hora llegaremos a su costado y cuál será el Rv necesario?",
     "options": ["HRB 23 04 Rv 002º", "HRB 11 01 Rv 006º", "HRB 11 17 Rv 356º", "HRB 11 28 Rv 000º"],
     "answer": 0,
-    "explanation": "Con la carta 25-C. Las distancias a un faro son arcos de compás con centro en el faro, medidos en la escala de latitudes. Rv: el ángulo de la derrota en la carta desde el norte verdadero. Tiempo = distancia ÷ velocidad (en horas × 60 = minutos). Súmalo a la HRB de salida (y las paradas, si las hay).",
+    "explanation": "Con la carta 25-C. Las distancias a un faro son arcos de compás con centro en el faro, medidos en la escala de latitudes. Rv: el ángulo de la derrota en la carta desde el norte verdadero. Tiempo = distancia ÷ velocidad (en horas × 60 = minutos). Súmalo a la HRB de salida (y las paradas, si las hay). Resuelto: Rv ≈ 002°, unas 16,5 mn a 8 nudos ≈ 2 h 04 min → 23:04.",
     "gva": {
       "index": 713,
       "sittings": ["2024-06"]
@@ -1069,7 +1069,7 @@
       "l 35º 56,0´N y L 005º 33,4´W Rv 286°"
     ],
     "answer": 3,
-    "explanation": "Con la carta 25-C. Las distancias a un faro son arcos de compás con centro en el faro, medidos en la escala de latitudes. Mide el Rv en la carta con el transportador. Ra = Rv − Ct, con Ct = dm + Δ. Para pasar a X millas: dibuja el círculo de radio X sobre el faro y traza la tangente desde tu posición.",
+    "explanation": "Con la carta 25-C. Las distancias a un faro son arcos de compás con centro en el faro, medidos en la escala de latitudes. Mide el Rv en la carta con el transportador. Ra = Rv − Ct, con Ct = dm + Δ. Para pasar a X millas: dibuja el círculo de radio X sobre el faro y traza la tangente desde tu posición. Ojo: las opciones dan Rv, no Ra; con dm 1° y desvío −1° la Ct es 0°, así que coinciden.",
     "gva": {
       "index": 771,
       "sittings": ["2025-04"]
@@ -1098,7 +1098,7 @@
     "q": "¿Cuál será la sonda que tendremos debajo de la quilla en el momento de la 1ª pleamar del día 2 de noviembre de 2024 en el Puerto de Cádiz teniendo un calado de 1,1 metros y Sc 2 metros?",
     "options": ["3,20 m", "6,29 m", "2,30 m", "4,09 m"],
     "answer": 3,
-    "explanation": "Tabla (la del examen es la de 2025), 2 nov: 1ª pleamar 3,19 m. Bajo la quilla = 2 + 3,19 − 1,1 = 4,09 m.",
+    "explanation": "El enunciado dice 2024, pero la tabla del examen es la de 2025, 2 nov: 1ª pleamar 3,19 m. Bajo la quilla = 2 + 3,19 − 1,1 = 4,09 m.",
     "gva": {
       "index": 773,
       "sittings": ["2025-04"],
@@ -1268,7 +1268,7 @@
     "q": "Con una variación local de 1,5° NW y un desvío de aguja de ‒2,5°, nos encontramos situados en un punto C de coordenadas l = 36°00′N L = 006°10′W. Desde esta posición damos rumbo hacia el extremo del espigón del puerto de Tánger (farola verde). ¿Qué rumbo de aguja habría que poner para llegar a Tánger?",
     "options": ["Ra = 128º", "Ra = 120º", "Ra = 124º", "Ra = 116º"],
     "answer": 0,
-    "explanation": "Con la carta 25-C. Ejercicio de carta 25-C: plantea Rv / Ra con Ct = dm + Δ, y mide distancias en la escala de latitudes.",
+    "explanation": "Con la carta 25-C. Ejercicio de carta 25-C: plantea Rv / Ra con Ct = dm + Δ, y mide distancias en la escala de latitudes. Resuelto: Ct = −1,5° − 2,5° = −4°; Rv medido ≈ 124° → Ra = 124° + 4° = 128°.",
     "gva": {
       "index": 865,
       "sittings": ["2026-04"]

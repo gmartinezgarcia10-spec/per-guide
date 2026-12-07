@@ -2,10 +2,10 @@
   {
     "id": "g-0107",
     "topic": "carta",
-    "q": "Ra = 045°, dm = 3° W, Δ = +1°. El Rv es…",
-    "options": ["049°", "047°", "043°", "041°"],
-    "answer": 2,
-    "explanation": "Ct = −3 + 1 = −2, así que Rv = 045 − 2 = 043°."
+    "q": "Ra = 358°, dm = 3° E, Δ = +1°. El Rv es…",
+    "options": ["002°", "354°", "000°", "356°"],
+    "answer": 0,
+    "explanation": "Ct = +3 + 1 = +4°. Rv = 358° + 4° = 362°, que es 002° (al pasar de 360° se resta una vuelta)."
   },
   {
     "id": "g-0108",
@@ -58,10 +58,10 @@
   {
     "id": "g-0256",
     "topic": "carta",
-    "q": "Dv de una enfilación en la carta 120°, Da observada 125°. La Ct es…",
-    "options": ["+5°", "−5°", "+125°", "0°"],
-    "answer": 1,
-    "explanation": "Ct = Dv − Da = 120 − 125 = −5°."
+    "q": "Dv de una enfilación en la carta 130°, Da observada 125°. La Ct es…",
+    "options": ["+5°", "−5°", "+255°", "0°"],
+    "answer": 0,
+    "explanation": "Ct = Dv − Da = 130° − 125° = +5°. Cuando la verdadera es mayor que la de aguja, la Ct es positiva."
   },
   {
     "id": "g-0257",
@@ -74,10 +74,10 @@
   {
     "id": "g-0258",
     "topic": "carta",
-    "q": "Da de un faro 300°, Ct = +4°. La Dv que trazamos es…",
+    "q": "Da de un faro 300°, Ct = +4°. La Dv del faro es…",
     "options": ["296°", "304°", "124°", "120°"],
     "answer": 1,
-    "explanation": "Dv = Da + Ct. Desde el faro se traza la opuesta, 124°."
+    "explanation": "Dv = Da + Ct = 300° + 4° = 304°. La opuesta, 124°, es la que se traza desde el faro hacia nosotros."
   },
   {
     "id": "g-0259",
@@ -98,7 +98,7 @@
       "Cualquier escala"
     ],
     "answer": 1,
-    "explanation": "1′ de latitud = 1 mn."
+    "explanation": "1′ de latitud = 1 mn, y en la Mercator esa escala se estira con la latitud: por eso se toma a la altura de la derrota. La escala de longitudes no sirve para medir millas."
   },
   {
     "id": "g-0261",
@@ -113,26 +113,26 @@
     "topic": "carta",
     "q": "Para pasar a 3 mn de un faro se traza…",
     "options": [
-      "Una demora",
-      "Un círculo de 3 mn de radio con centro en el faro y la tangente desde la situación",
-      "Una enfilación",
-      "Un paralelo"
+      "Una línea paralela al rumbo, separada 3 mn",
+      "Un círculo de 3 mn de radio con centro en el faro, y la derrota tangente a él",
+      "Una demora del faro de 3°",
+      "Un arco de 3 mn con centro en nuestra situación"
     ],
     "answer": 1,
-    "explanation": "La derrota tangente al círculo."
+    "explanation": "El círculo reúne todos los puntos a 3 mn del faro. Si la derrota lo toca sin cortarlo, en el punto más cercano estarás justo a 3 mn."
   },
   {
     "id": "g-0263",
     "topic": "carta",
     "q": "La situación por dos demoras simultáneas es…",
     "options": [
-      "El punto medio de los faros",
+      "El punto medio entre los dos faros",
       "El corte de las dos líneas de demora trazadas desde los faros",
-      "La distancia al faro",
-      "La sonda"
+      "El corte de una demora y un paralelo",
+      "La intersección de dos rumbos"
     ],
     "answer": 1,
-    "explanation": "Desde cada faro se traza la demora opuesta."
+    "explanation": "Cada demora es una línea de posición: estás en algún punto de ella. Desde cada faro se traza la demora opuesta, y donde se cortan las dos estás tú."
   },
   {
     "id": "g-0430",
@@ -217,10 +217,15 @@
   {
     "id": "g-0440",
     "topic": "carta",
-    "q": "Se trazan dos demoras simultáneas y se cortan. Ese punto es…",
-    "options": ["La situación verdadera observada", "La estima", "El rumbo", "La sonda"],
-    "answer": 0,
-    "explanation": "Situación por dos demoras."
+    "q": "Un punto trazado desde la salida solo con el rumbo y la distancia navegada se llama…",
+    "options": [
+      "Situación observada",
+      "Situación de estima",
+      "Situación por demoras",
+      "Situación astronómica"
+    ],
+    "answer": 1,
+    "explanation": "La estima se calcula con rumbo, velocidad y tiempo, sin observar nada fuera del barco. La observada sale de demoras, distancias o enfilaciones."
   },
   {
     "id": "g-0441",
@@ -228,7 +233,7 @@
     "q": "En la carta, el rumbo directo medido entre dos puntos con el transportador es un rumbo…",
     "options": ["De aguja", "Magnético", "Verdadero", "De superficie"],
     "answer": 2,
-    "explanation": "Para gobernar hay que restar la Ct."
+    "explanation": "El transportador mide respecto a los meridianos de la carta, que apuntan al norte verdadero. Para gobernar se pasa a Ra restando la Ct (y el abatimiento, si lo hay)."
   },
   {
     "id": "g-0442",
@@ -242,46 +247,51 @@
     "id": "g-0443",
     "topic": "carta",
     "q": "Para leer la latitud de un punto en la carta se usa…",
-    "options": ["La escala inferior", "La escala lateral", "La rosa", "El compás"],
+    "options": [
+      "La escala inferior",
+      "La escala lateral (izquierda o derecha)",
+      "La rosa",
+      "La escala superior"
+    ],
     "answer": 1,
-    "explanation": "La longitud, en la escala superior o inferior."
+    "explanation": "La latitud se lee en las escalas laterales, a la altura del punto; la longitud, en las escalas superior e inferior."
   },
   {
     "id": "g-1016",
     "topic": "carta",
-    "q": "Rv medido 215°, dm 1° NW y Δ 5° W. El Ra es…",
-    "options": ["209°", "221°", "215°", "216°"],
+    "q": "Rv medido 185°, dm 1° NW y Δ 2° W. El Ra es…",
+    "options": ["182°", "188°", "185°", "186°"],
     "answer": 1,
-    "explanation": "Ct = −6°; Ra = Rv − Ct = 215° + 6°."
+    "explanation": "Ct = −1° − 2° = −3°; Ra = Rv − Ct = 185° + 3° = 188°. Restar la Ct negativa es sumar."
   },
   {
     "id": "g-1017",
     "topic": "carta",
-    "q": "Distancia 16,2 millas a 8,1 nudos, salida HRB 10:00. La llegada es a las…",
-    "options": ["11:00", "12:00", "12:30", "13:00"],
-    "answer": 1,
-    "explanation": "t = 16,2 / 8,1 = 2 h."
+    "q": "Distancia 14,9 millas a 6 nudos, salida HRB 09:15. La llegada es a las…",
+    "options": ["11:44", "11:15", "12:44", "11:29"],
+    "answer": 0,
+    "explanation": "t = 14,9 / 6 = 2,48 h = 2 h 29 min; 09:15 + 2:29 = 11:44."
   },
   {
     "id": "g-1018",
     "topic": "carta",
-    "q": "Al leer la latitud con el transportador, este debe estar…",
+    "q": "Para leer la latitud de un punto con el transportador, este se coloca…",
     "options": [
-      "Girado 45°",
-      "Perfectamente orientado al norte",
-      "Sobre el faro siempre",
-      "En la escala de longitudes"
+      "Girado 45° respecto a los meridianos",
+      "Con un lado alineado con un paralelo o un meridiano",
+      "Siempre centrado sobre un faro",
+      "Sobre la escala de longitudes"
     ],
     "answer": 1,
-    "explanation": "Alguna línea paralela a un meridiano o paralelo."
+    "explanation": "Si un lado del transportador sigue un paralelo (o una cuadrícula sigue un meridiano), al llevarlo hasta la escala lateral lees la latitud exacta del punto."
   },
   {
     "id": "g-1019",
     "topic": "carta",
-    "q": "En la escala de una carta, cada celda pequeña de un minuto se divide en cinco partes de…",
+    "q": "En la carta 25-C, cada minuto de la escala se divide en cinco partes de…",
     "options": ["0,1′", "0,2′", "0,5′", "1″"],
     "answer": 1,
-    "explanation": "Las fracciones van en décimas, no en segundos."
+    "explanation": "Cinco divisiones de 0,2′ hacen un minuto. La escala va en décimas de minuto, no en segundos."
   },
   {
     "id": "g-1020",
@@ -289,70 +299,70 @@
     "q": "En una carta del hemisferio norte, la escala de latitudes crece…",
     "options": ["De arriba abajo", "De abajo arriba", "De izquierda a derecha", "No cambia"],
     "answer": 1,
-    "explanation": "Pregunta real (2021)."
+    "explanation": "En el hemisferio norte la latitud crece hacia el norte, que en la carta está arriba. Ojo: si la pregunta no dice el hemisferio, la respuesta es «depende del hemisferio» (examen de febrero de 2022)."
   },
   {
     "id": "g-1074",
     "topic": "carta",
-    "q": "Ra 032°, Ct −7°. El Rv es…",
-    "options": ["039°", "025°", "032°", "018°"],
+    "q": "Ra 284°, Ct −4°. El Rv es…",
+    "options": ["288°", "280°", "284°", "276°"],
     "answer": 1,
-    "explanation": "Rv = Ra + Ct."
+    "explanation": "Rv = Ra + Ct = 284° − 4° = 280°."
   },
   {
     "id": "g-1075",
     "topic": "carta",
-    "q": "Da Tarifa 296°, Ct −5°. La Dv que se traza es…",
+    "q": "Da de Isla de Tarifa 296°, Ct −5°. La Dv del faro es…",
     "options": ["301°", "291°", "111°", "296°"],
     "answer": 1,
-    "explanation": "Desde el faro, hacia el mar."
+    "explanation": "Dv = Da + Ct = 296° − 5° = 291°. Los 111° son la demora opuesta, la línea que se traza en la carta desde el faro hacia nosotros."
   },
   {
     "id": "g-1076",
     "topic": "carta",
-    "q": "Dv medida de una oposición 350°, Da N 05° W. La Ct es…",
-    "options": ["+5°", "−5°", "−15°", "+15°"],
+    "q": "En una oposición, la Dv medida en la carta es 311° y la aguja da N 45° W. La Ct es…",
+    "options": ["+4°", "−4°", "−49°", "+49°"],
     "answer": 1,
-    "explanation": "N 05° W = 355°; Ct = 350° − 355°."
+    "explanation": "N 45° W = 360° − 45° = 315°; Ct = Dv − Da = 311° − 315° = −4°."
   },
   {
     "id": "g-1077",
     "topic": "carta",
-    "q": "Dv de la enfilación en la carta 244°, Da 251°. La Ct es…",
-    "options": ["+7°", "−7°", "−3°", "+3°"],
+    "q": "Dv de la enfilación en la carta 097°, Da 103°. La Ct es…",
+    "options": ["+6°", "−6°", "−4°", "+4°"],
     "answer": 1,
-    "explanation": "Ct = Dv − Da."
+    "explanation": "Ct = Dv − Da = 097° − 103° = −6°."
   },
   {
     "id": "g-1078",
     "topic": "carta",
-    "q": "Estás al W verdadero de un faro y a 5 millas. Para situarte trazas desde el faro…",
-    "options": ["El 090° y 5 millas", "El 270° y 5 millas", "El 180° y 5 millas", "El 000° y 5 millas"],
+    "q": "Estás a 4 millas al S verdadero de un faro. Para situarte trazas desde el faro…",
+    "options": ["El 000° y 4 millas", "El 180° y 4 millas", "El 090° y 4 millas", "El 270° y 4 millas"],
     "answer": 1,
-    "explanation": "Si estás al W del faro, desde el faro trazas hacia el W."
+    "explanation": "Si estás al S del faro, desde el faro trazas hacia el S (180°) y mides 4 millas."
   },
   {
     "id": "g-1079",
     "topic": "carta",
-    "q": "Sonda en la carta 6,2 m y altura de marea corregida 2,41 m. La sonda real es…",
-    "options": ["3,79 m", "8,61 m", "6,20 m", "2,41 m"],
+    "q": "Sc 2,5 m, altura de la pleamar 3,05 m y calado 1,4 m. El agua bajo la quilla en la pleamar es…",
+    "options": ["6,95 m", "4,15 m", "1,15 m", "5,55 m"],
     "answer": 1,
-    "explanation": "Se suman."
+    "explanation": "Bajo la quilla = Sc + altura de marea − calado = 2,5 + 3,05 − 1,4 = 4,15 m. Sumar el calado (6,95 m) es el error típico."
   },
   {
     "id": "g-1080",
     "topic": "carta",
-    "q": "Con 1003 hPa, la corrección por presión a la altura de la marea es de unos…",
-    "options": ["−0,10 m", "+0,10 m", "+1,0 m", "0"],
-    "answer": 1,
-    "explanation": "10 hPa por debajo de 1013: +10 cm."
+    "q": "Con 1023 hPa, la corrección por presión a la altura de la marea es de unos…",
+    "options": ["−0,10 m", "+0,10 m", "−1,0 m", "0"],
+    "answer": 0,
+    "explanation": "10 hPa por encima de 1013: la presión alta aplasta el agua, −10 cm. Solo se aplica si el enunciado da la presión."
   },
   {
     "id": "g-1081",
     "topic": "carta",
     "q": "Una dm de 2° 50′ W en 2005 con variación anual de 7′ E vale en 2015…",
-    "options": ["4° 00′ W", "1° 30′ W (redondeada)", "2° 50′ W", "1° 10′ E"],
+    "options": ["4° 00′ W", "1° 40′ W", "2° 50′ W", "1° 10′ E"],
     "answer": 1,
-    "explanation": "−2° 50′ + 1° 10′ = −1° 40′ ≈ 1° 30′ W."
+    "explanation": "10 años × 7′ E = 70′ = 1° 10′ E. Una variación E resta a una dm W: 2° 50′ W − 1° 10′ = 1° 40′ W. Sumar daría 4° 00′ W."
   }
 ]

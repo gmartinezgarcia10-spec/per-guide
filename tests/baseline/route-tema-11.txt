@@ -27,8 +27,8 @@ Cuatro preguntas sobre la carta 25-C del Estrecho y hace falta acertar dos. Son 
 
 Instrumentos y método
 Carta de práctica interactiva
-Trazado paso a paso (ejemplos del manual)
-Situarse y mareas paso a paso (ejemplos del manual)
+Trazado paso a paso
+Situarse y mareas paso a paso
 Los ejercicios del examen
 Generador de ejercicios de cálculo
 Preguntas de examen (136)
@@ -54,9 +54,9 @@ CALCULADORA
 
 No programable, para D = V·t y las horas.
 
-LO PRIMERO
+LA DM
 
-Corregir siempre la dm al año del examen con la rosa de la carta antes de pasar rumbos.
+Si el enunciado da la dm (o la «variación local»), usa esa. Si no la da, o dice «la dm de la carta», actualízala al año del enunciado con los datos de la rosa: en 2026 sale ≈ 0° 23′ W.
 
 11.2
 Carta de práctica interactiva
@@ -136,7 +136,7 @@ Carta dibujada para la app con datos abiertos de la misma zona que la carta 25-C
 Línea de costa © colaboradores de OpenStreetMap (ODbL). Carta de práctica, no apta para navegar.
 
 11.3
-Trazado paso a paso (ejemplos del manual)
+Trazado paso a paso
 En la carta los meridianos son rectas verticales con su longitud en los bordes de arriba y abajo; los paralelos, rectas horizontales con la latitud en los bordes laterales. En el hemisferio norte la latitud crece hacia arriba; la longitud W crece de derecha a izquierda (la E, al revés).
 En las escalas, cada celda es 1′, dividida en cinco de 0,2′.
 Transportador rectangular: ángulos de 0° a 360° en el borde y líneas N-S y E-W dentro. Su centro se pone en el barco o en el faro, orientado al norte (alguna línea paralela o encima de un meridiano o paralelo).
@@ -147,84 +147,78 @@ Situar unas coordenadas	Al revés: transportador en la latitud exacta de la esca
 Medir una distancia	Compás sobre los dos puntos y a la escala de latitudes a esa altura. Si es larga, toma 10 millas en la escala y ve marcándolas sobre la línea, midiendo luego el resto.
 Medir un rumbo	Centro del transportador en el punto de salida, orientado al norte; el rumbo se lee donde la línea corta el borde.
 Trazar un rumbo	Centro en el punto, orientado; marca el valor en el borde y une. Traza en el sentido de avance del barco.
-ISLA DE TARIFA → TÁNGER
+PUNTA PALOMA → PUNTA MALABATA
 
-dm 1° NW, Δ 5° W. Rv medido 215°. Ct = −1° − 5° = −6°. Ra = 215° − (−6°) = 221°.
+Salida HRB 09:15, 6 nudos, dm 1° W, Δ 2° W. Rv medido 185°; Ct = −1° − 2° = −3°; Ra = 185° − (−3°) = 188°. Distancia 14,9 mn; t = 14,9 / 6 = 2,48 h = 2 h 29 min; llegada 11:44.
 
-ALGECIRAS → CEUTA
+PASAR A 3 MILLAS DE CABO ESPARTEL
 
-Salida HRB 10:00, 8,1 nudos, dm 3° NW, Δ 5° E. Rv 158°, Ct +2°, Ra 156°. Distancia 16,2 mn; t = 16,2 / 8,1 = 2 h; llegada 12:00.
-
-PASAR A 4 MILLAS DE PUNTA EUROPA
-
-Desde l 36° 09,6′ N, L 005° 12,4′ W, Ct −8°. Arco de 4 mn de radio con centro en el faro, tangente desde la situación: Rv 213° → Ra = 213° + 8° = 221°.
+Desde l 36° 00,0′ N, L 006° 05,0′ W, dejándolo por babor, Ct +2°. Arco de 3 mn con centro en el faro y tangente desde la situación por su lado de fuera: Rv 160° → Ra = 160° − 2° = 158°. La otra tangente (136°) te llevaría por dentro, hacia la costa.
 
 FÓRMULA DEL TIEMPO
 
 t = D / V · D = V · t · V = D / t. Hora de llegada = hora de salida + t.
 
 11.4
-Situarse y mareas paso a paso (ejemplos del manual)
+Situarse y mareas paso a paso
 Trazar una demora: igual que un rumbo, pero el centro del transportador va en la estrellita del faro, orientado al norte, y la marca queda en el lado contrario al que vas a trazar. Con la regla unes la marca con el faro y trazas desde el faro hacia el mar (el ángulo opuesto).
 Trazar una enfilación u oposición: el borde de la regla sobre las estrellitas de los dos faros.
 Trazar una distancia: con el compás, la distancia en la escala de latitudes a la altura del faro, y un arco con centro en el faro.
-ESTIMA DESDE TÁNGER
+ESTIMA DESDE PUNTA CIRES
 
-HRB 12:00 en el espigón de Tánger, Ra 032°, 8 nudos, Ct −7°. Rv = 32° − 7° = 25°. En una hora, 8 millas sobre el Rv: a las 13:00, s/e l 35° 54,6′ N, L 005° 43,6′ W.
+HRB 16:00 a 2 mn al N verdadero de Pta. Cires (l 35° 56,6′ N, L 005° 28,9′ W). Ra 284°, Ct −4° → Rv 280°, 7 nudos. En 1 h 30 min navegas 10,5 mn sobre el Rv: a las 17:30, s/e l 35° 58,4′ N, L 005° 41,7′ W.
 
-DOS DEMORAS: TARIFA Y PTA. CARNERO
+DOS DEMORAS: PTA. EUROPA Y PTA. ALMINA
 
-Da Tarifa 296°, Da Pta. Carnero 020°, Ct −5°. Dv 291° y 015°. Se trazan desde cada faro hacia el mar: s/v l 35° 57,2′ N, L 005° 27,7′ W.
+Ct −4°. Da Europa 013° → Dv 009°; Da Almina 150° → Dv 146°. Desde cada faro se traza la opuesta (189° y 326°): s/v l 36° 00,0′ N, L 005° 22,0′ W.
 
 CT POR UNA OPOSICIÓN
 
-Oposición Pta. de Gracia–Pta. Malabata; Dv medida en la carta (referencia Gracia) 350°. Da a Gracia N 05° W = 360° − 5° = 355°. Ct = 350° − 355° = −5°.
+Entre Isla de Tarifa y Pta. Cires, con los dos faros en línea, uno por la proa y otro por la popa. En la carta, la Dv de Tarifa desde esa línea es 311°; la aguja da 315°. Ct = Dv − Da = 311° − 315° = −4°.
 
 CT CON LA DM DE LA CARTA
 
-Estrecho, Δ 4° NE, rosa: 2° 50′ W en 2005, 7′ E por año; año 2015. 10 × 7′ = 1° 10′ E; dm = −2° 50′ + 1° 10′ = −1° 40′ ≈ 1° 30′ W. Ct = −1° 30′ + 4° = +2° 30′.
+Rosa: 2° 50′ W en 2005, 7′ E por año. Año 2026: 21 × 7′ = 147′ = 2° 27′ E; dm = −2° 50′ + 2° 27′ = −0° 23′ (0° 23′ W). Con Δ 3° NE: Ct = −0° 23′ + 3° = +2° 37′ (en la práctica, +3°).
 
-DEMORA + ENFILACIÓN SIN CONOCER LA CT
+DOS DISTANCIAS: TARIFA Y PTA. PALOMA
 
-En la enfilación Pta. Europa–Pta. Carnero: Dv de Europa en la carta 244°, Da 251° → Ct −7°. Da Pta. Carbonera 342° → Dv 335°. Corte: s/v l 36° 09′ N, L 005° 14,6′ W.
-
-DOS OPOSICIONES
-
-Pta. Carnero–Pta. Alcázar e Isla de Tarifa–Pta. Cires: basta trazar las dos rectas, sin cálculos. s/v l 35° 55,8′ N, L 005° 30,8′ W. Es un caso bastante excepcional.
-
-DOS DISTANCIAS
-
-4 mn al faro de Pta. Carnero y 2,2 mn al de Pta. Europa. Dos arcos; su corte: s/v l 36° 04,3′ N, L 005° 20,5′ W.
+3,5 mn al faro de Tarifa y 6,4 mn al de Paloma. Los dos arcos se cortan en dos puntos: uno cae en tierra (l 36° 03,4′ N), así que la situación es el otro, s/v l 35° 58,0′ N, L 005° 40,0′ W.
 
 DEMORA Y DISTANCIA AL MISMO FARO
 
-Al W verdadero de Cabo Espartel y a 5 mn: desde el faro se traza el 270° y se miden 5 millas sobre él: s/v l 35° 47,4′ N, L 006° 01,6′ W.
-
-DEMORA Y VERIL
-
-Dv 017° a Cabo Trafalgar y la sonda marca 50 m: el corte de la demora con el veril de 50 m es la situación estimada l 36° 05,8′ N, L 006° 04′ W.
+4 mn al S verdadero de Pta. Carnero: desde el faro se traza el 180° y se miden 4 millas sobre él: s/v l 36° 00,6′ N, L 005° 25,6′ W.
 
 MARCACIONES SIMULTÁNEAS
 
-Ra 123°, Ct −12° → Rv 111°. Pta. de Gracia 30° Br → Dv 81°; Cabo Trafalgar 154° Br → Dv 317°. s/v l 36° 04,6′ N, L 005° 54,6′ W.
+Rv 260°. Isla de Tarifa 57° Er → Dv = 260° + 57° = 317°; Pta. Carnero 138° Er → Dv = 398° − 360° = 038°. s/v l 35° 57,0′ N, L 005° 33,0′ W.
 
-MAREAS EN BARBATE
+FARO POR EL TRAVÉS
 
-22-12-2014, sonda carta 6,2 m, 1003 hPa, entre las 12:00 y las 23:00. Anuario: pleamar 14:09 GMT 2,31 m; bajamar 20:10 GMT 0,23 m. Corrección por presión +0,10 m. Sonda en pleamar 2,41 + 6,2 = 8,61 m; en bajamar 0,33 + 6,2 = 6,53 m.
+Desde esa situación sigues al Rv 260° a 6 nudos. Tarifa queda por el través de estribor cuando su Dv = 260° + 90° = 350°: traza desde el faro la opuesta, 170°, hasta cortar tu derrota. Distancia hasta el corte 2,3 mn → t = 2,3 / 6 = 23 min.
 
-En el examen, las respuestas de situación difieren a veces en décimas de minuto: los resultados de arriba son los del manual sobre la carta del Estrecho, y tu trazado puede variar un poco.
+DEMORA Y VERIL
+
+Con una demora y la sonda: la situación es el corte de la línea de demora con el veril (isóbata) de esa profundidad. Es una situación observada aproximada, poco fiable si el fondo es tendido; no la confundas con la de estima (s/e).
+
+AGUA BAJO LA QUILLA (TABLA DE CÁDIZ)
+
+Es lo que pregunta el examen. Agua bajo la quilla: Sc + marea − calado. Ejemplo: Sc 2,5 m, 1ª pleamar del día 3,05 m, calado 1,4 m → 2,5 + 3,05 − 1,4 = 4,15 m. Mira bien si piden la 1ª o la 2ª pleamar, y si el enunciado no da la sonda en carta, toma Sc = 0. La corrección por presión (≈ 1 cm por hPa respecto de 1013: con 1003 hPa, +0,10 m) solo se aplica si te dan la presión.
+
+En el examen, las respuestas de situación difieren a veces en décimas de minuto: los resultados de arriba están calculados sobre las posiciones reales de los faros, y tu trazado sobre papel puede variar un poco.
 
 11.5
 Los ejercicios del examen
 Coordenadas de un faro o un punto: latitud en las escalas laterales, longitud en las de arriba y abajo.
 Rumbo y distancia entre dos puntos. El rumbo que mides es verdadero; si te piden el de aguja, réstale la Ct.
-Situación por dos demoras simultáneas: pasa las Da a Dv (suma la Ct) o las marcaciones a Dv (Dv = Rv + M), y traza desde cada faro la opuesta. El corte es tu posición.
+Situación por dos demoras simultáneas: pasa las Da a Dv (suma la Ct) o las marcaciones a Dv (Dv = Rv + M), y traza desde cada faro la opuesta. El corte es tu posición. La marcación puede venir también circular, de 0° a 360° desde la proa hacia estribor: entonces Dv = Rv + M sin más (M 269° = 91° Br; M 180° = por la popa).
 Demora y distancia a un mismo faro: traza la demora y mide la distancia sobre ella.
 Estima: desde una situación, navegar el Rv durante t a V. D = V·t sobre la línea del rumbo.
 Ct por enfilación: Ct = Dv (carta) − Da (aguja). Y Δ = Ct − dm.
-Corriente: rumbo y velocidad efectivos, o qué Rv hay que hacer para seguir un rumbo efectivo dado (el problema inverso).
-Mareas: sonda en el momento, o la hora a la que habrá agua suficiente.
-Pasar a X millas de un faro: círculo de radio X con centro en el faro y tangente desde tu posición.
+Corriente: rumbo y velocidad efectivos, o qué Rv hay que hacer para seguir un rumbo efectivo dado (el problema inverso). En las convocatorias GVA de 2019 a 2026 no ha salido ninguno en la carta: domina antes los demás tipos.
+Mareas: con la tabla de Cádiz, el agua bajo la quilla en una pleamar o bajamar: Sc + marea − calado. Fíjate en si piden la 1ª o la 2ª pleamar.
+Pasar a X millas de un faro: círculo de radio X con centro en el faro y tangente desde tu posición. Salen dos tangentes: elige la que deja el faro por el costado lógico, no corta tierra y lleva hacia el destino.
+Faro por el través: ¿a qué hora lo tendrás por el través? Dv del faro = Rv ± 90° (+90° por estribor, −90° por babor). Traza desde el faro la opuesta hasta cortar tu derrota, mide la distancia hasta ese punto y aplica t = D / V. Suma las paradas, si las hay.
+Vocabulario del enunciado. HRB = hora del reloj de bitácora. Levante = E y poniente = W («a 5 millas al levante verdadero del faro»). Veril o isóbata = línea de igual profundidad. 1 braza ≈ 1,83 m: 275 brazas ≈ 500 m, el veril de 500 m.
 Truco de velocidad. Las cuatro respuestas suelen diferir en pocos grados o décimas de minuto. Traza con cuidado una sola vez, no redondees hasta el final y descarta primero las opciones absurdas (rumbos al revés, latitudes fuera de la carta).
 11.6
 Generador de ejercicios de cálculo
@@ -246,10 +240,12 @@ Gobiernas Ra = 129°. dm = 5° W, Δ = +2°. ¿Rv?
 Comprobar
 Ver solución
 MAGNITUD	POSITIVO (+)	NEGATIVO (−)
-dm	Este (NE)	Oeste (NW)
-Δ	Este / «+»	Oeste / «−»
+dm (variación local)	Este (NE)	Oeste (NW)
+Δ desvío	NE / E / «+»	NW / W / «−» («4° negativos»)
+Ct	NE / E / «+»	NW / W / «−»
 M marcación	Estribor	Babor
 Abt	Viento por babor	Viento por estribor
+Trampa: si el enunciado da el desvío o la dm sin signo ni letra («desvío 2°», «dm 1°»), tómalo como positivo.
 PARA FIJAR CONOCIMIENTOS
 Preguntas de examen del tema
 
