@@ -149,11 +149,11 @@ Medir un rumbo	Centro del transportador en el punto de salida, orientado al nort
 Trazar un rumbo	Centro en el punto, orientado; marca el valor en el borde y une. Traza en el sentido de avance del barco.
 PUNTA PALOMA → PUNTA MALABATA
 
-Salida HRB 09:15, 6 nudos, dm 1° W, Δ 2° W. Rv medido 185°; Ct = −1° − 2° = −3°; Ra = 185° − (−3°) = 188°. Distancia 14,9 mn; t = 14,9 / 6 = 2,48 h = 2 h 29 min; llegada 11:44.
+Salida HRB 09:15, 6 nudos, dm 1° W, Δ 2° W. Rv medido ≈ 185°; Ct = −1° − 2° = −3°; Ra = 185° − (−3°) = 188°. Distancia 14,9 mn; t = 14,9 / 6 = 2,48 h = 2 h 29 min; llegada 11:44.
 
 PASAR A 3 MILLAS DE CABO ESPARTEL
 
-Desde l 36° 00,0′ N, L 006° 05,0′ W, dejándolo por babor, Ct +2°. Arco de 3 mn con centro en el faro y tangente desde la situación por su lado de fuera: Rv 160° → Ra = 160° − 2° = 158°. La otra tangente (136°) te llevaría por dentro, hacia la costa.
+Desde l 36° 00,0′ N, L 006° 05,0′ W, dejándolo por babor, Ct +2°. Arco de 3 mn con centro en el faro y tangente desde la situación por su lado de fuera: Rv 160° → Ra = 160° − 2° = 158°. La otra tangente (≈ 137°) dejaría el faro por estribor, al contrario de lo que pide el enunciado.
 
 FÓRMULA DEL TIEMPO
 
@@ -170,7 +170,7 @@ HRB 16:00 a 2 mn al N verdadero de Pta. Cires (l 35° 56,6′ N, L 005° 28,9′
 
 DOS DEMORAS: PTA. EUROPA Y PTA. ALMINA
 
-Ct −4°. Da Europa 013° → Dv 009°; Da Almina 150° → Dv 146°. Desde cada faro se traza la opuesta (189° y 326°): s/v l 36° 00,0′ N, L 005° 22,0′ W.
+Ct −4°. Da Europa 013° → Dv 009°; Da Almina 150° → Dv 146°. Desde cada faro se traza la opuesta (189° y 326°): situación observada l 36° 00,0′ N, L 005° 22,0′ W.
 
 CT POR UNA OPOSICIÓN
 
@@ -182,15 +182,15 @@ Rosa: 2° 50′ W en 2005, 7′ E por año. Año 2026: 21 × 7′ = 147′ = 2°
 
 DOS DISTANCIAS: TARIFA Y PTA. PALOMA
 
-3,5 mn al faro de Tarifa y 6,4 mn al de Paloma. Los dos arcos se cortan en dos puntos: uno cae en tierra (l 36° 03,4′ N), así que la situación es el otro, s/v l 35° 58,0′ N, L 005° 40,0′ W.
+3,5 mn al faro de Tarifa y 6,4 mn al de Paloma. Los dos arcos se cortan en dos puntos: uno cae en tierra (l 36° 03,4′ N), así que la situación es el otro, situación observada l 35° 58,0′ N, L 005° 40,0′ W.
 
 DEMORA Y DISTANCIA AL MISMO FARO
 
-4 mn al S verdadero de Pta. Carnero: desde el faro se traza el 180° y se miden 4 millas sobre él: s/v l 36° 00,6′ N, L 005° 25,6′ W.
+4 mn al S verdadero de Pta. Carnero: desde el faro se traza el 180° y se miden 4 millas sobre él: situación observada l 36° 00,6′ N, L 005° 25,6′ W.
 
 MARCACIONES SIMULTÁNEAS
 
-Rv 260°. Isla de Tarifa 57° Er → Dv = 260° + 57° = 317°; Pta. Carnero 138° Er → Dv = 398° − 360° = 038°. s/v l 35° 57,0′ N, L 005° 33,0′ W.
+Rv 260°. Isla de Tarifa 57° Er → Dv = 260° + 57° = 317°; Pta. Carnero 138° Er → Dv = 260° + 138° = 398° − 360° = 038°. situación observada l 35° 57,0′ N, L 005° 33,0′ W.
 
 FARO POR EL TRAVÉS
 
@@ -214,11 +214,11 @@ Situación por dos demoras simultáneas: pasa las Da a Dv (suma la Ct) o las mar
 Demora y distancia a un mismo faro: traza la demora y mide la distancia sobre ella.
 Estima: desde una situación, navegar el Rv durante t a V. D = V·t sobre la línea del rumbo.
 Ct por enfilación: Ct = Dv (carta) − Da (aguja). Y Δ = Ct − dm.
-Corriente: rumbo y velocidad efectivos, o qué Rv hay que hacer para seguir un rumbo efectivo dado (el problema inverso). En las convocatorias GVA de 2019 a 2026 no ha salido ninguno en la carta: domina antes los demás tipos.
+Corriente: rumbo y velocidad efectivos, o qué Rv hay que hacer para seguir un rumbo efectivo dado (el problema inverso). En las convocatorias recogidas en esta app (de noviembre de 2019 a 2026) no ha salido ninguno en la carta: domina antes los demás tipos.
 Mareas: con la tabla de Cádiz, el agua bajo la quilla en una pleamar o bajamar: Sc + marea − calado. Fíjate en si piden la 1ª o la 2ª pleamar.
 Pasar a X millas de un faro: círculo de radio X con centro en el faro y tangente desde tu posición. Salen dos tangentes: elige la que deja el faro por el costado lógico, no corta tierra y lleva hacia el destino.
 Faro por el través: ¿a qué hora lo tendrás por el través? Dv del faro = Rv ± 90° (+90° por estribor, −90° por babor). Traza desde el faro la opuesta hasta cortar tu derrota, mide la distancia hasta ese punto y aplica t = D / V. Suma las paradas, si las hay.
-Vocabulario del enunciado. HRB = hora del reloj de bitácora. Levante = E y poniente = W («a 5 millas al levante verdadero del faro»). Veril o isóbata = línea de igual profundidad. 1 braza ≈ 1,83 m: 275 brazas ≈ 500 m, el veril de 500 m.
+Vocabulario del enunciado. HRB = hora del reloj de bitácora. Levante = E y poniente = W («a 5 millas al levante verdadero del faro»). S/v, N/v o Nv = al sur o norte verdadero del faro (no «situación verdadera»). Veril o isóbata = línea de igual profundidad. 1 braza ≈ 1,83 m: 275 brazas ≈ 500 m, el veril de 500 m.
 Truco de velocidad. Las cuatro respuestas suelen diferir en pocos grados o décimas de minuto. Traza con cuidado una sola vez, no redondees hasta el final y descarta primero las opciones absurdas (rumbos al revés, latitudes fuera de la carta).
 11.6
 Generador de ejercicios de cálculo

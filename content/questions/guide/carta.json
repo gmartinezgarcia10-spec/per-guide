@@ -103,7 +103,7 @@
   {
     "id": "g-0261",
     "topic": "carta",
-    "q": "La dm de la carta es 3°10′ W en 2010 con variación anual 7′ E. En 2026 vale aproximadamente…",
+    "q": "Una rosa indica dm 3°10′ W en 2010 con variación anual 7′ E. En 2026 vale aproximadamente…",
     "options": ["1°18′ W", "5°02′ W", "3°10′ W", "0°"],
     "answer": 0,
     "explanation": "16 años × 7′ = 112′ = 1°52′ E. 3°10′ W − 1°52′ = 1°18′ W."
@@ -355,7 +355,7 @@
     "q": "Con 1023 hPa, la corrección por presión a la altura de la marea es de unos…",
     "options": ["−0,10 m", "+0,10 m", "−1,0 m", "0"],
     "answer": 0,
-    "explanation": "10 hPa por encima de 1013: la presión alta aplasta el agua, −10 cm. Solo se aplica si el enunciado da la presión."
+    "explanation": "10 hPa por encima de 1013: la presión alta hace bajar el nivel del mar, −10 cm. Solo se aplica si el enunciado da la presión."
   },
   {
     "id": "g-1081",

@@ -50,8 +50,8 @@ sections:[
 <tr><td>Trazar un rumbo</td><td>Centro en el punto, orientado; marca el valor en el borde y une. Traza en el sentido de avance del barco.</td></tr>
 </table></div>
 <div class="grid2">
-<div class="panel"><h4>Punta Paloma → Punta Malabata</h4><p>Salida HRB 09:15, 6 nudos, dm 1° W, Δ 2° W. Rv medido <b>185°</b>; Ct = −1° − 2° = −3°; Ra = 185° − (−3°) = <b>188°</b>. Distancia 14,9 mn; t = 14,9 / 6 = 2,48 h = 2 h 29 min; llegada <b>11:44</b>.</p></div>
-<div class="panel"><h4>Pasar a 3 millas de Cabo Espartel</h4><p>Desde l 36° 00,0′ N, L 006° 05,0′ W, dejándolo por babor, Ct +2°. Arco de 3 mn con centro en el faro y tangente desde la situación por su lado de fuera: Rv <b>160°</b> → Ra = 160° − 2° = <b>158°</b>. La otra tangente (136°) te llevaría por dentro, hacia la costa.</p></div>
+<div class="panel"><h4>Punta Paloma → Punta Malabata</h4><p>Salida HRB 09:15, 6 nudos, dm 1° W, Δ 2° W. Rv medido ≈ <b>185°</b>; Ct = −1° − 2° = −3°; Ra = 185° − (−3°) = <b>188°</b>. Distancia 14,9 mn; t = 14,9 / 6 = 2,48 h = 2 h 29 min; llegada <b>11:44</b>.</p></div>
+<div class="panel"><h4>Pasar a 3 millas de Cabo Espartel</h4><p>Desde l 36° 00,0′ N, L 006° 05,0′ W, dejándolo por babor, Ct +2°. Arco de 3 mn con centro en el faro y tangente desde la situación por su lado de fuera: Rv <b>160°</b> → Ra = 160° − 2° = <b>158°</b>. La otra tangente (≈ 137°) dejaría el faro por estribor, al contrario de lo que pide el enunciado.</p></div>
 <div class="panel"><h4>Fórmula del tiempo</h4><p><span class="formula">t = D / V</span> · <span class="formula">D = V · t</span> · <span class="formula">V = D / t</span>. Hora de llegada = hora de salida + t.</p></div>
 </div>`],
 ["situar","Situarse y mareas paso a paso",`
@@ -62,12 +62,12 @@ sections:[
 </ul>
 <div class="grid2">
 <div class="panel"><h4>Estima desde Punta Cires</h4><p>HRB 16:00 a 2 mn al N verdadero de Pta. Cires (l 35° 56,6′ N, L 005° 28,9′ W). Ra 284°, Ct −4° → Rv <b>280°</b>, 7 nudos. En 1 h 30 min navegas 10,5 mn sobre el Rv: a las 17:30, s/e <b>l 35° 58,4′ N, L 005° 41,7′ W</b>.</p></div>
-<div class="panel"><h4>Dos demoras: Pta. Europa y Pta. Almina</h4><p>Ct −4°. Da Europa 013° → Dv <b>009°</b>; Da Almina 150° → Dv <b>146°</b>. Desde cada faro se traza la opuesta (189° y 326°): s/v <b>l 36° 00,0′ N, L 005° 22,0′ W</b>.</p></div>
+<div class="panel"><h4>Dos demoras: Pta. Europa y Pta. Almina</h4><p>Ct −4°. Da Europa 013° → Dv <b>009°</b>; Da Almina 150° → Dv <b>146°</b>. Desde cada faro se traza la opuesta (189° y 326°): situación observada <b>l 36° 00,0′ N, L 005° 22,0′ W</b>.</p></div>
 <div class="panel"><h4>Ct por una oposición</h4><p>Entre Isla de Tarifa y Pta. Cires, con los dos faros en línea, uno por la proa y otro por la popa. En la carta, la Dv de Tarifa desde esa línea es 311°; la aguja da 315°. Ct = Dv − Da = 311° − 315° = <b>−4°</b>.</p></div>
 <div class="panel"><h4>Ct con la dm de la carta</h4><p>Rosa: 2° 50′ W en 2005, 7′ E por año. Año 2026: 21 × 7′ = 147′ = 2° 27′ E; dm = −2° 50′ + 2° 27′ = <b>−0° 23′</b> (0° 23′ W). Con Δ 3° NE: Ct = −0° 23′ + 3° = <b>+2° 37′</b> (en la práctica, +3°).</p></div>
-<div class="panel"><h4>Dos distancias: Tarifa y Pta. Paloma</h4><p>3,5 mn al faro de Tarifa y 6,4 mn al de Paloma. Los dos arcos se cortan en dos puntos: uno cae en tierra (l 36° 03,4′ N), así que la situación es el otro, s/v <b>l 35° 58,0′ N, L 005° 40,0′ W</b>.</p></div>
-<div class="panel"><h4>Demora y distancia al mismo faro</h4><p>4 mn al S verdadero de Pta. Carnero: desde el faro se traza el <b>180°</b> y se miden 4 millas sobre él: s/v <b>l 36° 00,6′ N, L 005° 25,6′ W</b>.</p></div>
-<div class="panel"><h4>Marcaciones simultáneas</h4><p>Rv 260°. Isla de Tarifa 57° Er → Dv = 260° + 57° = <b>317°</b>; Pta. Carnero 138° Er → Dv = 398° − 360° = <b>038°</b>. s/v <b>l 35° 57,0′ N, L 005° 33,0′ W</b>.</p></div>
+<div class="panel"><h4>Dos distancias: Tarifa y Pta. Paloma</h4><p>3,5 mn al faro de Tarifa y 6,4 mn al de Paloma. Los dos arcos se cortan en dos puntos: uno cae en tierra (l 36° 03,4′ N), así que la situación es el otro, situación observada <b>l 35° 58,0′ N, L 005° 40,0′ W</b>.</p></div>
+<div class="panel"><h4>Demora y distancia al mismo faro</h4><p>4 mn al S verdadero de Pta. Carnero: desde el faro se traza el <b>180°</b> y se miden 4 millas sobre él: situación observada <b>l 36° 00,6′ N, L 005° 25,6′ W</b>.</p></div>
+<div class="panel"><h4>Marcaciones simultáneas</h4><p>Rv 260°. Isla de Tarifa 57° Er → Dv = 260° + 57° = <b>317°</b>; Pta. Carnero 138° Er → Dv = 260° + 138° = 398° − 360° = <b>038°</b>. situación observada <b>l 35° 57,0′ N, L 005° 33,0′ W</b>.</p></div>
 <div class="panel"><h4>Faro por el través</h4><p>Desde esa situación sigues al Rv 260° a 6 nudos. Tarifa queda por el través de estribor cuando su Dv = 260° + 90° = 350°: traza desde el faro la opuesta, 170°, hasta cortar tu derrota. Distancia hasta el corte 2,3 mn → t = 2,3 / 6 = 23 min.</p></div>
 <div class="panel"><h4>Demora y veril</h4><p>Con una demora y la sonda: la situación es el corte de la línea de demora con el veril (isóbata) de esa profundidad. Es una situación <b>observada aproximada</b>, poco fiable si el fondo es tendido; no la confundas con la de estima (s/e).</p></div>
 <div class="panel"><h4>Agua bajo la quilla (tabla de Cádiz)</h4><p>Es lo que pregunta el examen. Agua bajo la quilla: <span class="formula">Sc + marea − calado</span>. Ejemplo: Sc 2,5 m, 1ª pleamar del día 3,05 m, calado 1,4 m → 2,5 + 3,05 − 1,4 = <b>4,15 m</b>. Mira bien si piden la 1ª o la 2ª pleamar, y si el enunciado no da la sonda en carta, toma Sc = 0. La corrección por presión (≈ 1 cm por hPa respecto de 1013: con 1003 hPa, +0,10 m) solo se aplica si te dan la presión.</p></div>
@@ -81,12 +81,12 @@ sections:[
 <li><b>Demora y distancia</b> a un mismo faro: traza la demora y mide la distancia sobre ella.</li>
 <li><b>Estima</b>: desde una situación, navegar el Rv durante t a V. D = V·t sobre la línea del rumbo.</li>
 <li><b>Ct por enfilación</b>: Ct = Dv (carta) − Da (aguja). Y Δ = Ct − dm.</li>
-<li><b>Corriente</b>: rumbo y velocidad efectivos, o qué Rv hay que hacer para seguir un rumbo efectivo dado (el problema inverso). En las convocatorias GVA de 2019 a 2026 no ha salido ninguno en la carta: domina antes los demás tipos.</li>
+<li><b>Corriente</b>: rumbo y velocidad efectivos, o qué Rv hay que hacer para seguir un rumbo efectivo dado (el problema inverso). En las convocatorias recogidas en esta app (de noviembre de 2019 a 2026) no ha salido ninguno en la carta: domina antes los demás tipos.</li>
 <li><b>Mareas</b>: con la tabla de Cádiz, el agua bajo la quilla en una pleamar o bajamar: <span class="formula">Sc + marea − calado</span>. Fíjate en si piden la 1ª o la 2ª pleamar.</li>
 <li><b>Pasar a X millas de un faro</b>: círculo de radio X con centro en el faro y tangente desde tu posición. Salen dos tangentes: elige la que deja el faro por el costado lógico, no corta tierra y lleva hacia el destino.</li>
 <li><b>Faro por el través</b>: ¿a qué hora lo tendrás por el través? Dv del faro = Rv ± 90° (+90° por estribor, −90° por babor). Traza desde el faro la opuesta hasta cortar tu derrota, mide la distancia hasta ese punto y aplica t = D / V. Suma las paradas, si las hay.</li>
 </ol>
-<div class="note"><b>Vocabulario del enunciado.</b> HRB = hora del reloj de bitácora. Levante = E y poniente = W («a 5 millas al levante verdadero del faro»). Veril o isóbata = línea de igual profundidad. 1 braza ≈ 1,83 m: 275 brazas ≈ 500 m, el veril de 500 m.</div>
+<div class="note"><b>Vocabulario del enunciado.</b> HRB = hora del reloj de bitácora. Levante = E y poniente = W («a 5 millas al levante verdadero del faro»). S/v, N/v o Nv = al sur o norte verdadero del faro (no «situación verdadera»). Veril o isóbata = línea de igual profundidad. 1 braza ≈ 1,83 m: 275 brazas ≈ 500 m, el veril de 500 m.</div>
 <div class="note"><b>Truco de velocidad.</b> Las cuatro respuestas suelen diferir en pocos grados o décimas de minuto. Traza con cuidado una sola vez, no redondees hasta el final y descarta primero las opciones absurdas (rumbos al revés, latitudes fuera de la carta).</div>`],
 ["generador","Generador de ejercicios de cálculo",`
 <div class="widget"><div class="eyebrow">Interactivo · ejercicios infinitos</div>
