@@ -19,17 +19,17 @@
     "id": "g-0003",
     "topic": "nom",
     "q": "El orificio por donde la mecha del timón atraviesa el casco es la…",
-    "options": ["Bocina", "Limera", "Gatera", "Lumbrera"],
+    "options": ["Bocina", "Limera", "Gatera", "Escobén"],
     "answer": 1,
-    "explanation": "Limera es el timón. La bocina es el eje de la hélice."
+    "explanation": "La limera es el orificio por el que la mecha del timón atraviesa el casco; la bocina, el del eje de la hélice."
   },
   {
     "id": "g-0004",
     "topic": "nom",
     "q": "El tubo por el que el eje de la hélice sale al exterior se llama…",
-    "options": ["Limera", "Bocina", "Escobén", "Imbornal"],
+    "options": ["Limera", "Bocina", "Escobén", "Pasacascos"],
     "answer": 1,
-    "explanation": "Bocina: uno de los puntos clásicos de vía de agua."
+    "explanation": "Bocina: tubo por donde sale el eje; es uno de los puntos clásicos de vía de agua. Un pasacascos es una toma o descarga, no lleva eje."
   },
   {
     "id": "g-0005",
@@ -45,15 +45,15 @@
     "q": "Las aberturas en los costados que desaguan el agua embarcada en cubierta son…",
     "options": ["Portillos", "Lumbreras", "Imbornales", "Escotillas"],
     "answer": 2,
-    "explanation": "Imbornales. Se tapan al repostar para que no salga combustible."
+    "explanation": "Imbornales: orificios a la altura del trancanil por los que sale el agua de cubierta. Portillos y lumbreras dan luz."
   },
   {
     "id": "g-0007",
     "topic": "nom",
-    "q": "La distancia vertical entre la línea de flotación y la cubierta principal es el…",
+    "q": "La distancia vertical entre la línea de flotación y la cubierta estanca más alta es el…",
     "options": ["Calado", "Puntal", "Francobordo", "Asiento"],
     "answer": 2,
-    "explanation": "Francobordo. El puntal se mide desde la quilla."
+    "explanation": "Francobordo: la altura de la obra muerta. El calado mide hacia abajo, y el puntal va desde la quilla."
   },
   {
     "id": "g-0008",
@@ -67,17 +67,17 @@
     "id": "g-0009",
     "topic": "nom",
     "q": "La parte del costado próxima a la proa es la…",
-    "options": ["Aleta", "Amura", "Través", "Bañera"],
+    "options": ["Aleta", "Amura", "Través", "Regala"],
     "answer": 1,
-    "explanation": "Amura a proa, aleta a popa."
+    "explanation": "Amura a proa, aleta a popa; el través, en medio."
   },
   {
     "id": "g-0114",
     "topic": "nom",
     "q": "La línea longitudinal que divide el barco en dos mitades simétricas es la…",
-    "options": ["Línea de flotación", "Línea de crujía", "Línea de agua", "Manga"],
+    "options": ["Línea de flotación", "Línea de crujía", "Línea de agua", "Línea de la sección media"],
     "answer": 1,
-    "explanation": "La crujía va de proa a popa; separa babor de estribor."
+    "explanation": "La crujía va de proa a popa y separa babor de estribor; la sección media es transversal."
   },
   {
     "id": "g-0115",
@@ -111,10 +111,10 @@
   {
     "id": "g-0118",
     "topic": "nom",
-    "q": "Las piezas curvas transversales que forman el esqueleto del casco son…",
+    "q": "Las piezas transversales que salen de la quilla y suben por los costados, como costillas, son…",
     "options": ["Baos", "Cuadernas", "Esloras", "Mamparos"],
     "answer": 1,
-    "explanation": "Las cuadernas son las «costillas»; los baos sostienen la cubierta."
+    "explanation": "Las cuadernas son las «costillas» del casco; los baos van de banda a banda bajo la cubierta."
   },
   {
     "id": "g-0119",
@@ -143,10 +143,15 @@
   {
     "id": "g-0122",
     "topic": "nom",
-    "q": "La abertura en cubierta que sirve para dar luz y ventilación es la…",
-    "options": ["Escotilla", "Lumbrera", "Bocina", "Limera"],
-    "answer": 1,
-    "explanation": "La escotilla es para pasar; la lumbrera, para luz y aire."
+    "q": "¿Qué diferencia una lumbrera de una escotilla?",
+    "options": [
+      "La lumbrera solo da luz y ventilación; la escotilla además da paso",
+      "La lumbrera va en el costado y la escotilla en cubierta",
+      "La lumbrera es redonda y la escotilla rectangular",
+      "Son sinónimos"
+    ],
+    "answer": 0,
+    "explanation": "Las dos están en cubierta. Por la escotilla se pasa al interior; la lumbrera, normalmente con cristal, solo da luz y aire."
   },
   {
     "id": "g-0123",
@@ -160,9 +165,14 @@
     "id": "g-0124",
     "topic": "nom",
     "q": "Una hélice dextrógira, vista desde popa y en marcha avante, gira…",
-    "options": ["En sentido antihorario", "En sentido horario", "Alternativamente", "Depende del timón"],
+    "options": [
+      "En sentido antihorario",
+      "En sentido horario",
+      "Horario vista desde proa",
+      "Antihorario en avante y horario atrás"
+    ],
     "answer": 1,
-    "explanation": "Dextrógira = a derechas (horario)."
+    "explanation": "Dextrógira (de paso a la derecha) = horaria vista desde popa en avante; en marcha atrás gira al revés."
   },
   {
     "id": "g-0125",
@@ -178,7 +188,7 @@
     "q": "El tabique estanco más a proa, que protege en caso de choque, es el mamparo…",
     "options": ["De popa", "De colisión", "De máquinas", "Maestro"],
     "answer": 1,
-    "explanation": "Mamparo de colisión."
+    "explanation": "El mamparo estanco más a proa se llama de colisión porque limita la inundación si se golpea la proa."
   },
   {
     "id": "g-0264",
@@ -226,7 +236,7 @@
     "q": "La zona abierta y rebajada a popa desde la que se gobierna es la…",
     "options": ["Sentina", "Bañera", "Cámara", "Regala"],
     "answer": 1,
-    "explanation": "Bañera."
+    "explanation": "Bañera: zona abierta y rebajada desde la que se gobierna. La sentina es el fondo interior."
   },
   {
     "id": "g-0270",
@@ -242,15 +252,15 @@
     "q": "La zona curva de unión entre el fondo y el costado del casco es el…",
     "options": ["Pantoque", "Codaste", "Bao", "Plan"],
     "answer": 0,
-    "explanation": "Pantoque."
+    "explanation": "Pantoque: la curva entre el fondo y el costado. El plan es el piso interior más bajo."
   },
   {
     "id": "g-0272",
     "topic": "nom",
     "q": "El tabique que divide el interior del barco en compartimentos es el…",
-    "options": ["Bao", "Mamparo", "Puntal", "Candelero"],
+    "options": ["Cuaderna", "Mamparo", "Varenga", "Bao"],
     "answer": 1,
-    "explanation": "Los estancos dan seguridad."
+    "explanation": "Mamparo: tabique vertical que separa compartimentos; los estancos limitan una inundación. Cuadernas, varengas y baos son piezas de la estructura."
   },
   {
     "id": "g-0273",
@@ -258,7 +268,7 @@
     "q": "La ventana, normalmente redonda, en el costado o en la superestructura es el…",
     "options": ["Portillo", "Lumbrera", "Imbornal", "Escobén"],
     "answer": 0,
-    "explanation": "Portillo."
+    "explanation": "Portillo: ventana del costado o la superestructura. La lumbrera está en cubierta."
   },
   {
     "id": "g-0274",
@@ -266,7 +276,7 @@
     "q": "El conducto por donde sale la cadena del ancla al exterior es el…",
     "options": ["Imbornal", "Escobén", "Limera", "Bocina"],
     "answer": 1,
-    "explanation": "Escobén."
+    "explanation": "Escobén: conducto por donde sale la cadena. Por la gatera baja a la caja de cadenas."
   },
   {
     "id": "g-0275",
@@ -279,18 +289,18 @@
   {
     "id": "g-0276",
     "topic": "nom",
-    "q": "El volumen interior de un barco, expresado en GT, es el…",
+    "q": "La medida de la capacidad interior de un barco (no de su peso) es el…",
     "options": ["Desplazamiento", "Arqueo", "Porte", "Calado"],
     "answer": 1,
-    "explanation": "El arqueo es un volumen, no un peso."
+    "explanation": "El arqueo (GT) mide la capacidad interior; el desplazamiento es el peso."
   },
   {
     "id": "g-0277",
     "topic": "nom",
     "q": "Con una caña, para caer a babor la caña se lleva a…",
-    "options": ["Babor", "Estribor", "Al centro", "Depende del motor"],
+    "options": ["Babor", "Estribor", "A babor si es rueda", "Primero a babor y luego al centro"],
     "answer": 1,
-    "explanation": "La caña va al lado contrario del giro."
+    "explanation": "Con caña se empuja al lado contrario al que quieres caer. Con rueda se gira hacia el lado al que quieres ir."
   },
   {
     "id": "g-0278",
@@ -307,11 +317,11 @@
     "options": [
       "Con un timón independiente",
       "Girando el propio motor",
-      "Solo con las velas",
-      "Con la hélice de proa"
+      "Con la hélice de proa y el timón",
+      "Con un timón de espadilla"
     ],
     "answer": 1,
-    "explanation": "El empuje cambia de dirección con el motor."
+    "explanation": "El fueraborda no lleva timón: al girar el motor cambia la dirección del empuje."
   },
   {
     "id": "g-0280",
@@ -345,10 +355,10 @@
       "Un casco y dos orzas",
       "Tres cascos: uno central y dos laterales",
       "Tres palos",
-      "Tres motores"
+      "Un casco con dos flotadores inflables"
     ],
     "answer": 1,
-    "explanation": "Los cascos laterales le dan estabilidad."
+    "explanation": "Los cascos laterales (patines) le dan estabilidad; un casco con flotadores inflables sería una neumática."
   },
   {
     "id": "g-0446",
@@ -361,10 +371,15 @@
   {
     "id": "g-0447",
     "topic": "nom",
-    "q": "Las aberturas circulares en los costados para luz y ventilación son…",
-    "options": ["Lumbreras", "Escotillas", "Portillos", "Manguerotes"],
-    "answer": 2,
-    "explanation": "Portillos (o tragaluces), en los costados."
+    "q": "¿Qué función tienen los portillos?",
+    "options": [
+      "Dar luz y ventilación al interior",
+      "Desaguar la cubierta",
+      "Dar paso a la tripulación",
+      "Tomar agua de mar para el motor"
+    ],
+    "answer": 0,
+    "explanation": "Son las ventanas (normalmente redondas) del costado o la superestructura. Desaguar es cosa de los imbornales."
   },
   {
     "id": "g-0448",
@@ -388,7 +403,7 @@
     "q": "Las válvulas situadas bajo la flotación para tomar agua de mar del motor o los aseos son…",
     "options": ["Imbornales", "Grifos de fondo", "Lumbreras", "Bombas de achique"],
     "answer": 1,
-    "explanation": "Solo se abren cuando hace falta y se mantienen limpias."
+    "explanation": "Solo se abren cuando hace falta y se mantienen limpias (y para descargar aguas grises o del WC)."
   },
   {
     "id": "g-0451",
@@ -396,15 +411,15 @@
     "q": "Las piezas que atraviesan el casco y en las que se roscan los grifos de fondo se llaman…",
     "options": ["Bocinas", "Pasacascos", "Limeras", "Gateras"],
     "answer": 1,
-    "explanation": "Pasacascos."
+    "explanation": "Pasacascos: pieza que atraviesa el casco y a la que se rosca el grifo de fondo."
   },
   {
     "id": "g-0452",
     "topic": "nom",
     "q": "Además de las bombas de achique eléctricas, es muy aconsejable llevar…",
-    "options": ["Un segundo molinete", "Una bomba manual", "Un manguerote extra", "Una hélice de proa"],
+    "options": ["Un cubo con cabo", "Una bomba manual", "Un manguerote extra", "Una hélice de proa"],
     "answer": 1,
-    "explanation": "La manual funciona aunque falle la electricidad."
+    "explanation": "La manual funciona aunque falle la electricidad, y achica mucho más que un cubo."
   },
   {
     "id": "g-0453",
@@ -417,10 +432,15 @@
   {
     "id": "g-0454",
     "topic": "nom",
-    "q": "El cable que corre de proa a popa por cada banda, sostenido por los candeleros, es el…",
-    "options": ["Pasamanos", "Guardamancebos", "Guardín", "Púlpito"],
-    "answer": 1,
-    "explanation": "Guardamancebos: seguridad de la tripulación."
+    "q": "El guardamancebo va de proa a popa…",
+    "options": [
+      "Por las cabezas de los candeleros",
+      "Por la base de los candeleros",
+      "Por dentro de la regala",
+      "Sujeto solo al púlpito"
+    ],
+    "answer": 0,
+    "explanation": "Es el cable o cabo de seguridad que corre por lo alto de los candeleros, a cada banda."
   },
   {
     "id": "g-0455",
@@ -428,7 +448,7 @@
     "q": "Un timón cuya pala gira sobre su borde de proa es un timón…",
     "options": ["Compensado", "Ordinario", "Semicompensado", "De rueda"],
     "answer": 1,
-    "explanation": "El ordinario es más sensible pero exige más fuerza."
+    "explanation": "El ordinario es más sensible pero exige más fuerza. Toda la pala queda a popa del eje (gva-0314)."
   },
   {
     "id": "g-0456",
@@ -449,7 +469,7 @@
     "q": "En un barco de rueda, los cables y poleas que llevan el movimiento a la pala son los…",
     "options": ["Guardamancebos", "Guardines", "Grilletes", "Candeleros"],
     "answer": 1,
-    "explanation": "Guardines."
+    "explanation": "Guardines: cables y poleas entre la rueda y la mecha. El guardamancebo es la barandilla."
   },
   {
     "id": "g-0458",
@@ -504,7 +524,7 @@
   {
     "id": "g-0463",
     "topic": "nom",
-    "q": "Al medir la eslora máxima…",
+    "q": "Al medir la eslora que figura en la documentación del barco…",
     "options": [
       "Se incluye el púlpito de proa",
       "Se excluye el púlpito de proa",
@@ -512,7 +532,7 @@
       "Se incluyen las piezas desmontables"
     ],
     "answer": 1,
-    "explanation": "Se mide desde donde la cubierta corta la roda; también se excluyen las piezas desmontables."
+    "explanation": "Se excluyen las piezas que se desmontan sin romper nada, como el púlpito, el timón o la plataforma de baño; se incluyen las estructurales (roda, unión casco-cubierta)."
   },
   {
     "id": "g-0464",
@@ -525,7 +545,7 @@
       "La eslora entre perpendiculares"
     ],
     "answer": 2,
-    "explanation": "Cuenta todo lo que ocupa el barco en el atraque."
+    "explanation": "Dato práctico de puerto, no de examen: los puertos cobran por la longitud total ocupada, con plataformas y salientes."
   },
   {
     "id": "g-0465",
@@ -578,7 +598,7 @@
     "q": "Recuperar la posición derecha de un barco escorado es…",
     "options": ["Arrizar", "Adrizar", "Achicar", "Zarpar"],
     "answer": 1,
-    "explanation": "Adrizar."
+    "explanation": "Adrizar: quitar la escora. Arrizar es trincar o sujetar algo."
   },
   {
     "id": "g-0471",
@@ -591,9 +611,9 @@
   {
     "id": "g-0472",
     "topic": "nom",
-    "q": "El tramo del costado entre el través y la proa es la…",
-    "options": ["Aleta", "Amura", "Regala", "Roda"],
+    "q": "Las partes del costado que convergen hacia la roda formando la proa son las…",
+    "options": ["Aletas", "Amuras", "Regalas", "Bordas"],
     "answer": 1,
-    "explanation": "Amura a proa, aleta a popa."
+    "explanation": "Las amuras son los costados de proa; las aletas, los de popa."
   }
 ]

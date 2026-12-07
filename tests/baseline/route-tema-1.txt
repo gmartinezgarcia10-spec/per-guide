@@ -30,6 +30,7 @@ Babor, estribor y direcciones a bordo
 Estructura del casco
 Dimensiones
 Cubierta, aberturas y accesorios
+Equipo de fondeo (repaso)
 Timón y hélice
 Tipos de casco y de embarcación
 Preguntas de examen (154)
@@ -80,7 +81,7 @@ Por la amura de estribor
 
 Marcación 45° Er (+) · 4.0 cuartas
 
-Las marcaciones se miden desde la proa, de 0° a 180°, hacia estribor (+) o hacia babor (−). Una cuarta son 11,25° (la rosa tiene 32 cuartas): «dos cuartas por la amura» son 22,5°.
+Las marcaciones se miden desde la proa, de 0° a 180°, hacia estribor (+) o hacia babor (−). Una cuarta son 11,25° (la rosa tiene 32 cuartas): «dos cuartas a estribor de la proa» son 22,5°; la amura está a cuatro cuartas (45°) y el través a ocho (90°).
 
 TÉRMINO	DÓNDE
 Costados	Cada una de las dos caras laterales exteriores del casco, de proa a popa. Cada costado tiene amura, través y aleta.
@@ -108,11 +109,11 @@ PIEZA	QUÉ ES
 Quilla	Pieza longitudinal del fondo, de proa a popa
 Roda · codaste	Pieza robusta, recta o curva, que sube desde la quilla y cierra el casco a proa · pieza que cierra la popa; en barcos pequeños y veleros clásicos sujeta el timón
 Cuadernas	Piezas transversales y simétricas que salen de la quilla hacia cada banda y suben por los costados (costillas)
-Baos	Vigas transversales de banda a banda que sostienen la cubierta
+Baos	Vigas transversales de banda a banda, apoyadas en las cuadernas, que sostienen la cubierta. Tienen una ligera curvatura (brusca) para que escurra el agua.
 Mamparos	Separaciones verticales (transversales o longitudinales) del interior: las «paredes». Los estancos dan seguridad; el de proa es el de colisión.
 Sentina	Parte más baja del interior, donde se acumula el agua. Hay que achicarla (bombas de achique).
 Plan	Superficie horizontal interior más baja del casco: el «suelo» del barco
-Bombas de achique	Sacan el agua de la sentina. Además de las eléctricas conviene llevar una manual (aspira en la sentina, se acciona desde la bañera y descarga por el costado sobre la flotación).
+Bombas de achique	Sacan el agua de la sentina. Además de las eléctricas conviene llevar una manual que se pueda manejar desde la bañera aunque falle la batería.
 Grifos de fondo	Válvulas de mar bajo la flotación que dan o cortan el agua de refrigeración del motor, aseos, cocina… Abrir solo cuando haga falta y mantener limpios. Van roscados a los pasacascos, piezas que atraviesan el casco.
 Pantoque	Zona curva de unión entre el fondo y el costado
 Para el examen. La estructura la forman quilla + roda + codaste + cuadernas + baos. Los grifos de fondo y la bocina son puntos por donde puede entrar agua: revísalos.
@@ -124,13 +125,13 @@ MANGA
 PUNTAL
 CALADO
 FRANCOBORDO
-Eslora máxima: distancia entre la parte más saliente de proa y la de popa, medida paralela a la flotación de diseño. Incluye las partes estructurales y la unión casco-cubierta; excluye el púlpito (se mide desde donde la cubierta corta la roda) y las piezas desmontables sin romper nada. Es la que figura en la documentación oficial. Para amarrar en puerto, en cambio, cuenta la mayor longitud ocupacional (con todo lo que sobresalga). La eslora de flotación es la medida en el agua.
-Manga máxima: anchura máxima con las estructuras fijas, medida por fuera de los forros (el revestimiento del casco).
+Eslora (del casco): lo que mide el casco de punta a punta, en paralelo a la flotación y a la crujía. Cuenta todo lo estructural (roda, popa, amuradas, la unión del casco con la cubierta) y deja fuera lo que se puede desmontar sin romper nada: púlpito, palos, timón, soportes del motor, plataforma de baño, defensas. Es la que figura en la documentación del barco (RD 875/2014). En puerto, en cambio, suelen cobrar por la longitud total que ocupas, con todo lo que sobresale. La eslora de flotación es la que queda en el agua.
+Manga máxima: la mayor anchura del barco, contando las partes fijas y midiendo por fuera del casco.
 Puntal: altura máxima medida a media eslora, desde la línea de cubierta hasta el canto superior de la quilla.
 Calado: distancia vertical del canto inferior de la quilla a la flotación (altura de la obra viva). Lo que necesitas saber para no varar. Hay calado a proa, a popa y en el medio; no confundir con el calado medio = (Cpr + Cpp) / 2.
 Francobordo: altura del costado desde la flotación, con máxima carga, hasta la cubierta estanca más alta, es decir, la altura de la obra muerta. Más francobordo, más reserva de flotabilidad.
 Desplazamiento máximo: peso del barco con la máxima carga segura de tripulantes, equipaje y carga. Se da en toneladas métricas.
-Desplazamiento: peso del agua que desaloja el barco = peso del barco (Arquímedes). Arqueo: volumen interior (GT), no es un peso.
+Desplazamiento: peso del agua que desaloja el barco = peso del barco (Arquímedes). Arqueo: medida de la capacidad interior (arqueo bruto, GT, un índice sin unidades); no es un peso.
 INTERACTIVO · ASIENTO
 Calado a proa: 1.10 m Calado a popa: 1.30 m
 
@@ -144,15 +145,17 @@ proa
 1.5
 Cubierta, aberturas y accesorios
 TÉRMINO	QUÉ ES
-Cubierta	Pieza horizontal que cierra el casco por arriba; se fabrica aparte y se une al casco
-Escotilla	Abertura en cubierta, normalmente rectangular, que comunica los distintos departamentos del barco
+Cubierta	El «techo» del casco, por donde se camina. En fibra suele ser una pieza moldeada que se pega al casco
+Escotilla	Abertura en cubierta, normalmente rectangular, por la que se pasa de cubierta al interior (y que también da luz y aire)
 Escotilla principal	La de acceso de la tripulación al interior, con escalera. Suele estar junto a la bañera.
 Lumbrera	Abertura en cubierta, cerrada con cristal, solo para dar luz y ventilación a las cámaras
 Portillos y tragaluces	Aberturas, normalmente redondas, en los costados para dar luz y ventilación
-Manguerotes	Tubos verticales de fibra o acero para ventilar. Si puede entrar agua de lluvia o de mar, se orienta la boca a sotavento.
+Manguerotes	Tomas de aire con forma de codo. Para ventilar se orienta la boca a barlovento; si puede entrar lluvia o rociones, a sotavento.
 Bañera	Zona abierta desde donde se gobierna (caña o rueda) y se maneja la maniobra. Debe ser autoachicable.
 Imbornales	Orificios de desagüe de la bañera, y a la altura del trancanil para la cubierta. Siempre limpios. Se tapan al repostar para que no salga combustible al mar.
-Borda / regala	Canto superior del costado (la regala es la parte de arriba de la borda). Se usan como sinónimos.
+Borda	Parte del costado que sobresale por encima de la cubierta, hasta la regala
+Regala	Pieza que remata la borda por arriba, cubriendo las cabezas de los barraganetes (los puntales que la sostienen). No es lo mismo que la borda: el examen los distingue
+Trancanil	Unión de la cubierta con el costado; a su altura van los imbornales
 Pasamanos	Asideros de madera o inox sobre cubierta para sujetarse al moverse por ella
 Candeleros · guardamancebos	Postes · cable o cabo de seguridad que sostienen
 Púlpito · balcón de popa	Pasamanos metálico a proa · a popa
@@ -163,6 +166,11 @@ Tambucho	Cierre corredizo de la entrada a la cabina
 Pañol	Compartimento para guardar material
 Recuerda. Portillos, escotillas y lumbreras deben cerrar herméticamente para que no entre agua de lluvia ni de los golpes de mar.
 1.6
+Equipo de fondeo (repaso)
+
+El temario oficial también incluye en este tema el equipo de fondeo: el molinete (con barbotén, embrague y freno), la línea de fondeo y el grillete, las partes del ancla (arganeo, caña, cruz, brazos, uñas), sus tipos (arado, Danforth, rezón) y las voces de maniobra: a la pendura, a pique, zarpar, levar, virar, filar, orincar (poner el orinque). Todo se explica en el tema 2; el examen lo pregunta también en este bloque.
+
+1.7
 Timón y hélice
 casco
 caña (o rueda)
@@ -174,19 +182,19 @@ dextrógira: horaria vista desde popa, en avante
 palas
 núcleo
 Caña: se mueve al contrario de donde quieres ir. Caña a babor → la proa cae a estribor. Rueda: se gira hacia donde quieres ir, como un coche.
-Hélice dextrógira: en marcha avante gira en sentido horario mirándola desde popa. Levógira: al revés. Su efecto lateral (la popa «camina») se estudia en el tema 7.
+Hélice dextrógira (de paso a la derecha): en marcha avante gira en sentido horario vista desde popa, y en marcha atrás, al revés. Levógira (paso a la izquierda): lo contrario. Su efecto lateral (la popa «camina») se estudia en el tema 7.
 Paso de la hélice: lo que avanzaría en una vuelta completa sin resbalar. El retroceso o resbalamiento es la diferencia con lo que avanza de verdad.
 Pala del timón: si gira sobre su borde de proa es timón ordinario (más sensible, pero más duro); si gira sobre un eje más o menos centrado es timón compensado (más suave y algo menos sensible). Con fueraborda o dentro-fueraborda no hay pala: gobierna la cola del motor.
 La mecha une la pala con la caña o rueda y pasa por la limera. Con rueda, los cables y poleas que llevan el movimiento a la pala son los guardines.
 Partes de la hélice: núcleo (se rosca al eje), palas y capacete (pieza cónica que cubre el núcleo, con pasador de seguridad para que la hélice no se suelte). Diámetro: el del círculo que describen las palas.
 Hélices gemelas de giro al exterior: con dos motores, la dextrógira va a estribor y la levógira a babor; sus efectos laterales se anulan.
 Hélice de paso variable (reversible): orienta las palas para ir avante, atrás o quedarse sin empuje, siempre girando en el mismo sentido; el motor no lleva inversora. Hélice abatible o plegable («pico de pato»): en veleros, se pliega al navegar a vela y se abre por fuerza centrífuga.
-Hélice de proa: empuja la proa a una banda en el atraque. Habitual por encima de 15 m de eslora y cada vez más en barcos de más de 9 m.
+Hélice de proa: empuja la proa a una banda en el atraque. La llevan casi todos los barcos grandes y cada vez más los medianos.
 Según su uso: hélice de velocidad (mucho paso y poco diámetro, típica de fuerabordas) o de arrastre (poco paso y mucho diámetro, barcos de gran desplazamiento).
 La bocina recubre el orificio por donde sale el eje: hay que revisarla periódicamente, porque un golpe en la hélice o una red enganchada pueden abrir una vía de agua rápida.
 Motores: intraborda (dentro del casco, con eje y bocina), fueraborda (colgado del espejo, gira entero para gobernar) y dentro-fueraborda o sterndrive (motor dentro, cola fuera que orienta el empuje). Los waterjet no llevan hélice exterior.
 A bordo. En una lancha con fueraborda o cola, no hay timón separado: giras la propia hélice. Sin motor en marcha casi no gobiernas, así que no lo pongas en punto muerto en mitad de una maniobra.
-1.7
+1.8
 Tipos de casco y de embarcación
 CASCO DE DESPLAZAMIENTO
 

@@ -10,7 +10,7 @@ export const KEYWORDS: Record<number, string[]> = {
     "guardines",
     "capacete",
     "calado medio",
-    "mayor longitud ocupacional",
+    "longitud total que ocupas",
     "desplazamiento máximo",
   ],
   2: [

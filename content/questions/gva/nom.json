@@ -526,7 +526,7 @@
     "q": "Los candeleros de los barcos forman parte de la:",
     "options": ["Iluminación interior de la cabina", "Barandilla", "Roda", "Escotilla"],
     "answer": 1,
-    "explanation": "Candeleros: los puntales que sostienen barandilla y guardamancebos.",
+    "explanation": "Candeleros: los postes que sostienen la barandilla y guardamancebos.",
     "gva": {
       "index": 406,
       "sittings": ["2023-02"]
