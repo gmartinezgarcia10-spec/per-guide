@@ -26,88 +26,89 @@ function globeSVG(){
 }
 function roseSVG(){return `<svg viewBox="0 0 320 320" id="crSvg" role="img" aria-label="Rosa con norte verdadero, magnético y de aguja"></svg>`}
 CH[10]={
-intro:"Cinco preguntas de teoría que luego aplicas en la carta: coordenadas, unidades, rumbos, corrección total, demoras, marcaciones, mareas y publicaciones. Si entiendes la rosa de abajo, la mitad del tema está hecho.",
+intro:"Cinco preguntas de teoría que luego aplicas en la carta: coordenadas, unidades, rumbos, corrección total, demoras, marcaciones, mareas y publicaciones. Si entiendes la rosa de abajo, la mitad del tema está hecha.",
 sections:[
 ["tierra","La Tierra, coordenadas y unidades",`
 <figure>${globeSVG()}</figure>
 <ul>
 <li>Se escribe la latitud primero: <span class="mono">36° 05,2′ N · 005° 21,8′ W</span>. Los minutos se dividen en décimas (no en segundos) en la navegación.</li>
-<li><b>Meridianos</b>: semicírculos de polo a polo (todos iguales). <b>Paralelos</b>: círculos paralelos al ecuador, cada vez más pequeños hacia los polos. Por eso 1′ de longitud vale cada vez menos millas al subir de latitud, y <b>las distancias siempre se miden en la escala de latitudes</b>.</li>
+<li>Como los paralelos se achican hacia los polos, 1′ de longitud vale cada vez menos millas al subir de latitud, y <b>las distancias siempre se miden en la escala de latitudes</b>.</li>
 <li><b>Eje</b>: diámetro sobre el que gira la Tierra; sus extremos son los <b>polos</b> Norte (Pn) y Sur (Ps). <b>Ecuador</b>: circunferencia máxima perpendicular al eje; divide la Tierra en los hemisferios <b>norte</b> y <b>sur</b>.</li>
 <li><b>Paralelos</b>: circunferencias <b>menores</b> paralelas al ecuador (infinitas). <b>Meridianos</b>: circunferencias <b>máximas</b> que pasan por los polos, perpendiculares al ecuador y a los paralelos. Los polos dividen cada meridiano en dos mitades: el <b>meridiano superior</b> (el «visible») y el <b>inferior o antimeridiano</b>.</li>
 <li><b>Meridiano del lugar</b>: el que pasa por donde está el barco (si está en B, Pn-B-Ps). <b>Meridiano cero</b> o primer meridiano: el de <b>Greenwich</b>; divide la Tierra en las mitades oriental y occidental.</li>
-<li><span class="es">Latitud (l)</span>: arco de meridiano del lugar desde el ecuador hasta el punto. De 0° (ecuador) a 90° (polos), <b>N o S</b>; nunca pasa de 90°. Todo un paralelo tiene la misma latitud.</li>
+<li><span class="es">Latitud (l)</span>: arco de meridiano del lugar desde el ecuador hasta el punto. De 0° (ecuador) a 90° (polos), <b>N o S</b>; nunca pasa de 90°. Todo un paralelo tiene la misma latitud. En las cartas del hemisferio norte la latitud crece hacia arriba; en las del sur, hacia abajo.</li>
 <li><span class="es">Longitud (L)</span>: arco de ecuador desde Greenwich hasta el meridiano del lugar. De 0° a 180°, <b>E o W</b>; Greenwich es 0° y su antimeridiano 180°. Todo un meridiano tiene la misma longitud. En el cruce de Greenwich con el ecuador, l = 0 y L = 0.</li>
-<li>La <b>situación</b> es el cruce del meridiano y el paralelo del lugar, en grados, minutos y décimas de minuto, siempre con su N/S y E/W. Ejemplo del manual: l = 36° 04,5′ N, L = 005° 55,0′ W.</li>
+<li>La <b>situación</b> es el cruce del meridiano y el paralelo del lugar, en grados, minutos y décimas de minuto, siempre con su N/S y E/W. Por ejemplo: l = 36° 10,0′ N, L = 005° 20,0′ W.</li>
 <li><b>Loxodrómica</b>: línea que corta todos los meridianos con el mismo ángulo (rumbo constante). En la carta Mercator es una recta. <b>Ortodrómica</b>: el camino más corto (círculo máximo).</li>
 </ul>`],
 ["carta","La carta náutica",`
 <ul>
-<li><b>Proyección Mercator</b>: cilíndrica, <b>conforme</b> (conserva los ángulos), meridianos y paralelos son rectas perpendiculares, la loxodrómica es una recta. Deforma las superficies en latitudes altas (las latitudes «crecen»).</li>
+<li><b>Proyección Mercator</b>: cilíndrica, <b>conforme</b> (conserva los ángulos), meridianos y paralelos son rectas perpendiculares, la loxodrómica es una recta. Deforma las superficies en latitudes altas (las latitudes «crecen»): los paralelos se separan cada vez más hacia los polos, así que <b>no son equidistantes</b>. No es una proyección gnomónica.</li>
 <li>Las edita en España el <b>Instituto Hidrográfico de la Marina</b>. Representan la costa, accidentes, faros, boyas, bajos, fondos, sondas y la cuadrícula de meridianos y paralelos.</li>
 <li><b>Escala</b>: índice de reducción, en fracción con numerador 1: una carta 1/10.000 muestra la zona 10.000 veces más pequeña. Por escala: <b>general</b> (oceánica), <b>arrumbamiento</b> (rumbos directos, navegación media), <b>navegación costera</b> (costa a la vista), <b>aproches o recalada</b> (aproximación a puertos) y <b>portulanos</b> (puertos, radas, fondeaderos; la mayor escala). Las cifras de escala de cada tipo <b>no hay que memorizarlas</b>.</li>
 <li>Cartas de <b>punto menor</b>: grandes extensiones (escala pequeña). De <b>punto mayor</b>: escala grande (costeras y portulanos). <span class="es">Cartucho</span>: recuadro dentro de una carta con una zona importante a mayor escala.</li>
-<li>Información: unos <b>mil signos y abreviaturas</b>. Accidentes de la costa y del terreno, puntos de referencia (iglesias, torres, antenas), luces con su fase, periodo y color, marcas para situarse o enfilar, boyas y balizas (las de peligro suelen ser <b>espeques</b>, palos clavados al fondo para que no se muevan con los temporales), sondas y veriles, naturaleza del fondo, peligros (bajos, rocas, naufragios), zonas prohibidas (militares, dispositivos de separación de tráfico) y la <b>rosa de declinación magnética</b> con su variación anual (en cartas generales puede haber varias).</li>
-<li><b>Faros y farolas</b>: una <b>lágrima</b> rojiza; la posición exacta es el punto (estrellita) donde arranca la lágrima.</li>
-<li><b>Sondas</b>: en metros, referidas a la <b>bajamar escorada</b> (cero hidrográfico), el nivel más bajo esperable. <b>Veriles</b> o isobáticas: líneas que unen puntos de igual sonda.</li>
-<li>Naturaleza del fondo: por decisión de la <b>OMI</b>, las abreviaturas de las cartas deben ir en <b>inglés</b>, y el examen pregunta las inglesas («M» = fango o lodo, «St» = piedra).</li>
+<li>Información: cientos de signos y abreviaturas normalizados. Accidentes de la costa y del terreno, puntos de referencia (iglesias, torres, antenas), luces con su fase, periodo y color, marcas para situarse o enfilar, boyas y balizas (las de peligro suelen ser <b>espeques</b>, postes fijos en el fondo que el temporal no puede mover), sondas y veriles, naturaleza del fondo, peligros (bajos, rocas, naufragios), zonas prohibidas (militares, dispositivos de separación de tráfico) y la <b>rosa de declinación magnética</b> con su variación anual (en cartas generales puede haber varias).</li>
+<li><b>Faros y farolas</b>: una <b>lágrima</b> de color magenta; la posición exacta es el punto (estrellita) donde arranca la lágrima.</li>
+<li><b>Sondas</b>: en metros, referidas al <b>cero hidrográfico</b>: hoy, la bajamar mínima astronómica (LAT), el nivel más bajo esperable; en textos antiguos, «bajamar escorada». <b>Veriles</b> o isobáticas: líneas que unen puntos de igual sonda.</li>
+<li>Naturaleza del fondo: las cartas siguen las normas de la <b>OHI</b> (Organización Hidrográfica Internacional), con abreviaturas en <b>inglés</b>, y el examen pregunta las inglesas («M» = fango o lodo, «St» = piedra).</li>
 </ul>
 <div class="tablewrap"><table>
 <tr><th>Fondo</th><th>Español</th><th>Inglés</th></tr>
 <tr><td>Arena</td><td>A</td><td><b>S</b> (sand)</td></tr>
 <tr><td>Piedra</td><td>P</td><td><b>St</b> (stone)</td></tr>
 <tr><td>Fango, lodo</td><td>F</td><td><b>M</b> (mud)</td></tr>
-<tr><td>Cascajo (trozos de concha y piedra)</td><td>Co</td><td><b>G</b> (gravel)</td></tr>
+<tr><td>Grava (cascajo)</td><td>Co</td><td><b>G</b> (gravel)</td></tr>
 <tr><td>Alga</td><td>Alg</td><td><b>Wd</b> (weed)</td></tr>
-<tr><td>Roca</td><td>R</td><td><b>Rk</b> (rock)</td></tr>
-<tr><td>Arcilla</td><td>Arc</td><td><b>Cl</b> (clay)</td></tr>
+<tr><td>Roca</td><td>R</td><td><b>R</b> (rock)</td></tr>
+<tr><td>Arcilla</td><td>Arc</td><td><b>Cy</b> (clay; «Cl» en cartas antiguas)</td></tr>
 </table></div>
+<p class="small">Ojo: en las cartas actuales «Co» es coral, no cascajo. El examen pregunta las inglesas.</p>
 <div class="tablewrap"><table>
 <tr><th>Luz</th><th>Español</th><th>Inglés</th></tr>
 <tr><td>Blanca · roja · verde</td><td>B · R · V</td><td>W · R · G</td></tr>
 <tr><td>Destellos</td><td>D</td><td>Fl</td></tr>
 <tr><td>Isofase</td><td>Iso</td><td>Iso</td></tr>
 <tr><td>Ocultaciones</td><td>Oc</td><td>Oc</td></tr>
-<tr><td>Centelleante (50–60 por minuto)</td><td>Ct</td><td>Q</td></tr>
-<tr><td>Centelleante rápido (100–120 por minuto)</td><td>Ct.R</td><td>VQ</td></tr>
-<tr><td>Grupo de…</td><td>Gp</td><td>Gp</td></tr>
+<tr><td>Centelleante (50–79 por minuto, normalmente 50 o 60)</td><td>Ct</td><td>Q</td></tr>
+<tr><td>Centelleante rápida (80–159, normalmente 100 o 120)</td><td>Rp</td><td>VQ</td></tr>
+<tr><td>Grupo de…</td><td>Gp (GpD(3))</td><td>número entre paréntesis: Fl(3), Oc(2)</td></tr>
 </table></div>
 <ul>
-<li>Los faros se ven con su característica: <span class="mono">Fl(3) 10s 23m 15M</span> = grupo de 3 destellos cada 10 s, a 23 m de altura, alcance 15 millas. Ejemplo del manual: <span class="mono">Fl(4) WR 20s 16M</span> = faro de sectores blanco y rojo, 4 destellos cada 20 s, alcance 16 millas.</li>
-<li><b>Derroteros</b>: describen la costa con detalle (con fotos y dibujos) y dan información para recaladas y aproximaciones a puertos, rías y ensenadas; hay que leerlos durante la navegación. <b>Guías náuticas</b>: Código Internacional de Señales, manual de primeros auxilios, reglamento de comunicaciones… <b>Libro de faros</b>: todos los faros, balizas, marcas y señales de niebla y acústicas, con número, posición, característica, elevación sobre el nivel medio, alcance y descripción; imprescindible para navegar de noche. <b>Anuario de mareas</b>: alturas de marea por lugar y día.</li>
+<li>Los faros se ven con su característica: <span class="mono">Fl(3) 10s 23m 15M</span> = grupo de 3 destellos cada 10 s, a 23 m de altura, alcance 15 millas. Otro: <span class="mono">Fl(3) WR 15s 18M</span> = faro de sectores blanco y rojo, 3 destellos cada 15 s, alcance 18 millas (el del sector blanco).</li>
+<li><b>Derroteros</b>: describen la costa (con fotos y dibujos), los fondos, los faros, los vientos reinantes y las corrientes de cada zona, y dan instrucciones para recalar en puertos y fondeaderos. Se consultan al preparar la travesía. <b>Guías náuticas</b>: Código Internacional de Señales, manual de primeros auxilios, reglamento de comunicaciones… <b>Libro de faros</b>: todos los faros, balizas, marcas y señales de niebla y acústicas, con número, posición, característica, elevación sobre el nivel medio, alcance y descripción; imprescindible para navegar de noche. <b>Anuario de mareas</b>: alturas de marea por lugar y día.</li>
 <li><b>Publicaciones náuticas</b>: <i>Libro de Faros y Señales de Niebla</i>, <i>Derrotero</i> (descripción de costas y puertos), <i>Avisos a los Navegantes</i> (correcciones semanales a cartas y libros), <i>Anuario de Mareas</i>, <i>Radioavisos</i>. El organismo responsable en España es el <b>Instituto Hidrográfico de la Marina</b> (Cádiz).</li>
 </ul>`],
 ["unidades","Milla, nudo, corredera, sonda y hora",`
 <ul>
 <li><span class="es">Milla náutica</span>: <b>1 minuto de arco de meridiano</b> (1′ de latitud) = <b>1.852 m</b>. Sale de dividir la longitud de un meridiano completo (≈ 40.000.000 m) entre los 21.600 minutos de sus 360°.</li>
 <li>Las distancias se miden con el <b>compás de puntas</b> y se llevan a la <b>escala de latitudes</b>, a la misma altura, <b>nunca a la de longitudes</b>: los paralelos son circunferencias menores. El único paralelo que valdría es el ecuador, que es círculo máximo.</li>
-<li><span class="es">Nudo</span>: unidad de velocidad, <b>una milla por hora</b>.</li>
-<li><span class="es">Corredera</span>: mide la velocidad y la distancia recorrida. <b>Coeficiente de corredera</b>: <span class="formula">K = Vv / Vc = Dv / Dc</span>. Multiplicado por lo que marca la corredera da lo verdadero; K = 1, corredera bien ajustada. Se calcula navegando a rumbo fijo una distancia conocida marcada por enfilaciones. Ejemplo: Dv 4,5 mn, Dc 3 mn → <b>K = 1,5</b>.</li>
+<li><span class="es">Nudo</span>: unidad de velocidad, <b>una milla por hora</b>. Nunca «nudos por hora»: el nudo ya es una velocidad (trampa habitual del examen).</li>
+<li><span class="es">Corredera</span>: mide la velocidad y la distancia recorrida. <b>Coeficiente de corredera</b>: <span class="formula">K = Vv / Vc = Dv / Dc</span>. Multiplicado por lo que marca la corredera da lo verdadero; K = 1, corredera bien ajustada. Se calcula navegando a rumbo fijo una distancia conocida marcada por enfilaciones. Ejemplo: Dv 6,0 mn, Dc 5,0 mn → <b>K = 1,2</b> (la corredera marca de menos).</li>
 <li><span class="es">Sonda</span> (ecosonda): un emisor de ultrasonidos en el casco mide el tiempo hasta el eco. Mide desde el transductor, no desde la flotación: a su lectura hay que <b>sumar la distancia del transductor a la flotación</b> para tener la profundidad total.</li>
 <li><span class="es">Hora del reloj de bitácora (Hrb)</span>: la hora de a bordo. En navegaciones largas coincide con la <b>hora legal (Hz)</b> del huso: <b>1 huso = 15° de longitud = 1 hora</b> (360°/24 h). En costera, la del PER, se usa la <b>hora oficial (Ho)</b>, la de tu reloj.</li>
 </ul>
 <div class="widget"><div class="eyebrow">Interactivo · coeficiente de corredera</div>
-<label class="small">Distancia verdadera (carta): <b id="kDvV"></b> mn</label><input type="range" id="kDv" min="10" max="100" value="45">
-<label class="small">Distancia de corredera: <b id="kDcV"></b> mn</label><input type="range" id="kDc" min="10" max="100" value="30">
+<label class="small">Distancia verdadera (carta): <b id="kDvV"></b> mn</label><input type="range" id="kDv" min="10" max="100" value="60">
+<label class="small">Distancia de corredera: <b id="kDcV"></b> mn</label><input type="range" id="kDc" min="10" max="100" value="50">
 <p id="kTxt" style="font-weight:600"></p></div>`],
 ["aguja","Magnetismo, aguja náutica y desvío",`
 <ul>
 <li>La Tierra se comporta como un gran imán (núcleo de hierro y níquel). Una aguja imantada libre apunta a los <b>polos magnéticos</b>, que no coinciden con los geográficos. <b>Campo magnético</b>: zona de influencia de un imán, con intensidad y dirección en cada punto.</li>
 <li><span class="es">Declinación magnética (dm)</span> o <b>variación (local)</b>: ángulo entre el meridiano geográfico (Nv) y el magnético (Nm). Nm a la <b>derecha</b> de Nv: NE, <b>+</b>; a la izquierda: NW, <b>−</b>. Cambia con el lugar y con los años: la carta da su valor, el año y la variación anual (E o W).</li>
-<li><b>Actualizarla</b>: variación anual × años transcurridos, con su signo, sumada a la dm de la carta. Se redondea a medio grado o grado entero (00′ o 30′). Ejemplo del manual: dm 4° 25′ NW en 2005, variación 7′ E al año; en 2014: 9 × 7′ = 1° 03′ E → −4° 25′ + 1° 03′ = −3° 22′ ≈ <b>3° 30′ NW</b>.</li>
+<li><b>Actualizarla</b>: variación anual × años transcurridos, con su signo, sumada a la dm de la carta. Se redondea a medio grado o grado entero (00′ o 30′). Ejemplo: dm 3° 40′ NW en 2016, variación 8′ E al año; en 2026: 10 × 8′ = 1° 20′ E → −3° 40′ + 1° 20′ = −2° 20′ ≈ <b>2° 30′ NW</b>.</li>
 </ul>
 <div class="widget"><div class="eyebrow">Interactivo · actualizar la dm</div>
 <div class="grid2"><div>
-<label class="small">dm de la carta: <b id="udV"></b></label><input type="range" id="ud" min="-600" max="600" step="5" value="-265">
-<label class="small">Variación anual: <b id="uvV"></b></label><input type="range" id="uv" min="-12" max="12" value="7">
+<label class="small">dm de la carta: <b id="udV"></b></label><input type="range" id="ud" min="-600" max="600" step="5" value="-220">
+<label class="small">Variación anual: <b id="uvV"></b></label><input type="range" id="uv" min="-12" max="12" value="8">
 </div><div>
-<label class="small">Año de la carta: <b id="uyV"></b></label><input type="range" id="uy" min="1990" max="2026" value="2005">
-<label class="small">Año en curso: <b id="unV"></b></label><input type="range" id="un" min="1990" max="2030" value="2014">
+<label class="small">Año de la carta: <b id="uyV"></b></label><input type="range" id="uy" min="1990" max="2026" value="2016">
+<label class="small">Año en curso: <b id="unV"></b></label><input type="range" id="un" min="1990" max="2030" value="2026">
 </div></div><div class="steps" id="uSteps"></div></div>
 <h3>La aguja náutica (compás)</h3>
 <ul>
 <li>Da el rumbo en todo momento; funciona porque los imanes se orientan paralelos a las líneas de fuerza del campo magnético terrestre.</li>
-<li><b>Rosa</b>: disco muy ligero con los 360° grabados y las agujas imantadas debajo. <b>Chapitel</b>: hendidura central, apoyada en el <b>estilo</b>, un eje vertical muy afilado que reduce el rozamiento y deja girar la rosa. <b>Mortero</b>: caja circular metálica con tapa de cristal, con las <b>líneas de fe</b> alineadas con la línea proa-popa. Va lleno de agua destilada con alcohol (o glicerol), que no se congela y amortigua, y descansa sobre una <b>suspensión cardan</b>. <b>Bitácora</b>: soporte de fibra, madera o metal no magnético, fijado normalmente en crujía.</li>
+<li>Sus partes: la <b>rosa</b>, un disco ligero graduado de 0° a 360° con los imanes pegados por debajo; el <b>chapitel</b>, el hueco central de la rosa, que gira sobre la punta del <b>estilo</b> con muy poco rozamiento; el <b>mortero</b>, la caja con tapa de cristal donde va todo, lleno de un líquido que amortigua los movimientos y no se congela, con la <b>línea de fe</b> marcando la proa; la <b>suspensión cardan</b>, que lo mantiene horizontal con los balances; y la <b>bitácora</b>, el soporte no magnético donde se monta.</li>
 <li><b>Propiedades</b>: <b>sensibilidad</b> a cualquier cambio de rumbo (precisión) y <b>estabilidad</b> frente a vibraciones, balances, escora y cabeceo.</li>
 <li><b>Instalación</b>: en el eje longitudinal si se puede (en barcos pequeños, donde se vea bien desde el gobierno) y lo más lejos posible del material magnético.</li>
 <li><b>Perturbaciones</b>: navajas, ceniceros de hierro, pulseras y hebillas, motores eléctricos, altavoces, radio, radar, sondas…</li>
@@ -127,16 +128,16 @@ sections:[
 <div class="steps" id="crSteps"></div></div></div></div>
 <div class="tablewrap"><table>
 <tr><th>Ángulo</th><th>Entre</th><th>Signo</th></tr>
-<tr><td><b>dm</b> declinación magnética</td><td>Nv y Nm. Viene en la rosa de la carta con un año y su variación anual</td><td>NE (+) · NW (−)</td></tr>
-<tr><td><b>Δ</b> desvío</td><td>Nm y Na. Depende del <b>rumbo</b> del barco: se lee en la tablilla con el Ra</td><td>E (+) · W (−)</td></tr>
+<tr><td><b>dm</b> declinación magnética</td><td>Nv y Nm. Viene en la rosa de la carta con un año y su variación anual</td><td>al E / NE (+) · al W / NW (−)</td></tr>
+<tr><td><b>Δ</b> desvío</td><td>Nm y Na. Depende del <b>rumbo</b> del barco: se lee en la tablilla con el Ra</td><td>al E / NE (+) · al W / NW (−)</td></tr>
 <tr><td><b>Ct</b> corrección total</td><td>Nv y Na. <span class="formula">Ct = dm + Δ</span></td><td>suma algebraica</td></tr>
 </table></div>
 <div class="key"><b>Fórmulas.</b> <span class="formula">Rv = Ra + Ct</span> · <span class="formula">Ra = Rv − Ct</span> · <span class="formula">Rm = Ra + Δ</span> · <span class="formula">Rv = Rm + dm</span>. De aguja a verdadero se <b>suma</b> la Ct; de verdadero a aguja se <b>resta</b>.</div>
 <ul>
 <li><b>Rumbo</b>: ángulo entre la línea popa-proa y el meridiano del lugar (el norte). Según el norte: <b>verdadero (Rv)</b>, <b>magnético (Rm)</b> o <b>de aguja (Ra)</b>. En la carta se trazan <b>Rv</b>; el timonel sigue <b>Ra</b>. La línea popa-proa no cambia: cambia el norte de referencia.</li>
-<li>Si el resultado sale <b>negativo</b>, súmale 360°; si pasa de <b>360°</b>, réstaselos. Ej.: Ra 003°, Ct −8° → −5° + 360° = <b>355°</b>. Ra 357°, Ct +8° → 365° − 360° = <b>005°</b>.</li>
-<li>Ejemplos del manual: Ra 228°, dm 3° NW, Δ 1° NE → Ct −2° → <b>Rv 226°</b>. Rv 342°, dm 5° NW, Δ 2° NW → Ct −7° → Ra = 342° − (−7°) = <b>349°</b>.</li>
-<li>Notación <b>circular</b>: de 000° a 360° en sentido horario. <b>Cuadrantal</b>: nunca pasa de 90°. Se escribe primero el punto cardinal desde el que se cuenta (<b>N o S</b>), luego los grados y por último hacia dónde va la proa (<b>E o W</b>). Ej.: 65° = N 65° E.</li>
+<li>Si el resultado sale <b>negativo</b>, súmale 360°; si pasa de <b>360°</b>, réstaselos. Ej.: Ra 004°, Ct −9° → −5° + 360° = <b>355°</b>. Ra 356°, Ct +7° → 363° − 360° = <b>003°</b>.</li>
+<li>Ejemplos: Ra 214°, dm 2° NW, Δ 3° NE → Ct +1° → <b>Rv 215°</b>. Rv 318°, dm 4° NW, Δ 3° NW → Ct −7° → Ra = 318° − (−7°) = <b>325°</b>.</li>
+<li>Notación <b>circular</b>: de 000° a 360° en sentido horario. <b>Cuadrantal</b>: nunca pasa de 90°. Se escribe primero el punto cardinal desde el que se cuenta (<b>N o S</b>), luego los grados y por último hacia dónde va la proa (<b>E o W</b>). Ej.: 065° = N 65° E.</li>
 <li>Para operar, los rumbos cuadrantales llevan signo: <b>+</b> en el 1.er (NE) y 3.er (SW) cuadrante, <b>−</b> en el 2.º (SE) y 4.º (NW).</li>
 </ul>
 <div class="tablewrap"><table>
@@ -149,7 +150,7 @@ sections:[
 <ul>
 <li><span class="es">Rosa de los vientos</span> (rosa náutica): el horizonte dividido en grados. Nació para nombrar de dónde viene el viento, pero sirve igual para los rumbos. <b>Cardinales</b>: N 0°/360°, E 90°, S 180°, W 270°. Partiendo los cuadrantes por la mitad salen los <b>octantes</b> de 45°: NE 45°, SE 135°, SW 225°, NW 315°.</li>
 <li>Partiendo otra vez (ángulos de <b>22° 30′</b>) salen NNE 22,5°, ENE 67,5°, ESE 112,5°, SSE 157,5°, SSW 202,5°, WSW 247,5°, WNW 292,5° y NNW 337,5°. Y partiendo una última vez, las <b>cuartas</b>: la rosa en <b>32</b> partes de <b>11° 15′</b> cada una.</li>
-<li>Para actualizar la dm: dm del año = dm de la carta + (años transcurridos × variación anual), con su signo.</li></ul>
+</ul>
 <div class="widget"><div class="eyebrow">Interactivo · circular ↔ cuadrantal</div>
 <div class="row"><input type="range" id="cqS" min="0" max="359" value="210" style="max-width:320px"><b id="cqV" class="mono"></b></div></div>`],
 ["demoras","Demoras, marcaciones y líneas de posición",`
@@ -163,20 +164,20 @@ sections:[
 <li><b>Marcación</b>: ángulo desde la <b>proa</b> hasta la visual, de 0° a 180° por estribor (+) o por babor (−). <span class="formula">Dv = Rv + M</span>.</li>
 <li><b>Demora opuesta</b> (la que trazas en la carta desde el faro): Dv ± 180°.</li>
 <li>Como con los rumbos, hay tres demoras según el norte: <b>verdadera (Dv)</b>, <b>magnética (Dm)</b> y <b>de aguja (Da)</b>. La visual al objeto es siempre la misma; solo cambia el norte desde el que se mide. En la práctica solo se usan Dv y Da.</li>
-<li>La Da se toma con el <b>compás de alidada</b>, una aguja magnética portátil (con lupa y luz fotoluminiscente para la noche). Como es una aguja, le afectan la dm y el desvío: hay que pasarla a Dv con la Ct antes de trazarla, porque todo lo que hay en la carta es «verdadero». Ejemplo del manual: Da 235°, dm 5° NW, Δ +4° → Ct −1° → <b>Dv 234°</b>.</li>
+<li>La Da se toma con la aguja del barco (o una alidada sobre ella). Hay que pasarla a Dv con la Ct antes de trazarla, porque todo lo que hay en la carta es «verdadero». Ojo: el desvío se busca en la tablilla con el <b>Ra del barco</b>, nunca con la demora. Ejemplo: Da 142°, dm 3° NW, Δ +5° → Ct +2° → <b>Dv 144°</b>.</li>
 <li>Las demoras siempre van de 0° a 360°: si el cálculo da negativo, súmale 360°; si pasa de 360°, réstaselos.</li>
 <li>Una demora te dice que estás <b>en algún punto de esa recta</b>; necesitas una segunda que la corte (o incluso tres simultáneas).</li>
 </ul>
-<div class="key"><b>Cuándo fiarte de una situación por demoras.</b> Buena visibilidad y mar razonable · tablilla de desvíos bien hecha · con dos demoras, que se corten con una abertura de entre <b>60° y 120°</b> (fuera de ese margen se agrandan los errores) · tomar <b>primero</b> la del faro cuya demora cambie <b>más despacio</b> (el más lejano o el más cercano a la proa o la popa) y enseguida la otra.</div>
+<div class="key"><b>Cuándo fiarte de una situación por demoras.</b> Buena visibilidad y mar razonable · tablilla de desvíos bien hecha · con dos demoras, que se corten con una abertura de entre <b>60° y 120°</b>, lo ideal unos <b>90°</b> (fuera de ese margen se agrandan los errores) · tomar <b>primero</b> la del faro cuya demora cambie <b>más despacio</b> (el más lejano o el más cercano a la proa o la popa) y enseguida la otra.</div>
 <ul>
-<li><span class="es">Enfilación</span>: recta que une dos marcas; estás en ella cuando las ves una detrás de otra (como las torres roja y verde de un puerto que se tapan). Más fiable cuanto más lejos estés de las marcas y más separadas estén entre sí. Su gran ventaja: el error de observación es <b>prácticamente nulo</b>.</li>
+<li><span class="es">Enfilación</span>: recta que une dos marcas; estás en ella cuando las ves una detrás de otra (como las torres roja y verde de un puerto que se tapan). Más precisa cuanto más separadas estén las dos marcas entre sí en comparación con tu distancia a la más cercana: si estás muy lejos o están muy juntas, un desplazamiento tuyo apenas las «abre». Conviene que la de atrás sea la más alta. Su gran ventaja: el error de observación es <b>prácticamente nulo</b>.</li>
 <li><span class="es">Oposición</span>: también una recta entre dos marcas, pero el barco está <b>entre</b> ellas. Mucho menos precisa. Como desde el barco las dos marcas tienen demoras que difieren 180°, hay que decir cuál se toma de referencia.</li>
 <li>Una enfilación u oposición se puede trazar <b>antes</b> de llegar a ella, uniendo las marcas con la regla, y medir su Dv con el transportador. Si al pasar por ella tomas la Da con la alidada, tienes las dos y sale la corrección total: <span class="formula">Ct = Dv − Da</span>.</li>
 <li><b>Distancias</b> (normalmente con radar): cada distancia es un arco de circunferencia con centro en el punto de la costa. Dos arcos se cortan en dos puntos: si ambos caen en el mar, elige el más cercano a tu situación de estima.</li>
-<li><span class="es">Veril</span> o línea isobática: une puntos de igual profundidad (en la carta, líneas azules o negras con la cifra intercalada). Una demora o enfilación cortada con el veril de la sonda que lees da una situación <b>estimada</b> de cierto rigor, pero no muy fiable.</li>
-<li><b>Líneas de seguridad</b>: la más fiable es la <b>enfilación</b>, pero hay pocas en la costa. Las <b>demoras</b> tienen errores de medición que el desvío puede aumentar. Las <b>sondas</b> pueden no coincidir con la carta por movimientos del fondo o cartas sin actualizar. Lo ideal: dos o tres demoras simultáneas.</li>
-<li><span class="es">Marcación</span>: ángulo desde la línea de <b>crujía</b> (proa) hasta el objeto. <b>Circular</b>: de 0° a 360° en sentido horario, siempre positiva. <b>Semicircular</b>: de 0° a 180° por cada banda, <b>+ por estribor</b> y <b>− por babor</b>. <span class="formula">D = R + M</span> · <span class="formula">Dv = Rv + M</span>.</li>
-<li>Ejemplo del manual: Ra 123°, dm 4° NW, Δ 8° NW → Ct −12° → Rv 111°. Pta. de Gracia 30° por babor → Dv = 111° − 30° = <b>81°</b>. Cabo Trafalgar 154° por babor → 111° − 154° = −43° + 360° = <b>317°</b>.</li>
+<li><span class="es">Veril</span> o línea isobática: une puntos de igual profundidad (en la carta, líneas azules o negras con la cifra intercalada). Una demora o enfilación cortada con el veril de la sonda que lees da una situación <b>observada aproximada</b>, útil pero poco fiable.</li>
+<li><b>Qué línea creer más</b>: una enfilación casi no tiene error, aunque no siempre hay una a mano; una demora arrastra el error de lectura y el de un desvío mal conocido; una sonda puede engañar si el fondo ha cambiado o la carta es vieja. Por eso se cruzan dos o tres demoras tomadas a la vez.</li>
+<li>La marcación también puede darse <b>circular</b>, de 0° a 360° desde la proa en sentido horario (siempre positiva): entonces Dv = Rv + M sin más.</li>
+<li>Ejemplo: Ra 097°, dm 2° NW, Δ 6° NW → Ct −8° → Rv 089°. Un faro 40° por babor → Dv = 089° − 40° = <b>049°</b>. Otro 120° por babor → 089° − 120° = −31° + 360° = <b>329°</b>.</li>
 </ul>
 <figure><svg viewBox="0 0 600 200" role="img" aria-label="Enfilación, oposición y demoras cruzadas"><rect width="600" height="200" fill="var(--water)" rx="10"/>
 <g><path d="M0 0 L190 0 L190 40 Q 120 60 0 50Z" fill="var(--land)"/><circle cx="90" cy="18" r="5" fill="var(--accent)"/><circle cx="110" cy="43" r="5" fill="var(--accent)"/><line x1="90" y1="18" x2="186" y2="138" stroke="var(--accent)" stroke-dasharray="6 4"/>${boatTop(166,113,22,219)}<text x="20" y="190" font-size="12" font-weight="700" fill="var(--ink)">Enfilación</text><text x="20" y="175" font-size="11" fill="var(--muted)">dos objetos en línea</text></g>
@@ -187,7 +188,7 @@ sections:[
 ["ayudas","Faros, luces y otras ayudas",`
 <ul>
 <li>Hay señales <b>diurnas, nocturnas y de niebla</b>; y, por su naturaleza, <b>visuales, sonoras, electromagnéticas o electrónicas</b>. Las luminosas son faros, <b>farolas</b> (en el extremo de los muelles), <b>buques faro</b> (frecuentes en latitudes del norte), marcas de la costa, balizas y boyas.</li>
-<li>Toda luz se describe por tres cosas: <span class="es">período</span>, el tiempo tras el que una luz no fija repite sus aspectos en el mismo orden; <span class="es">fase</span>, los aspectos que toma durante ese período (un destello, un grupo de tres…); y <span class="es">color</span>: blanco, verde, rojo y amarillo los más usados. Ejemplo del manual: el faro del <b>Cabo de La Nao</b> da un destello blanco cada 5 s: período 5 s, fase un destello, color blanco.</li>
+<li>Toda luz se describe por tres cosas: <span class="es">período</span>, el tiempo tras el que una luz no fija repite sus aspectos en el mismo orden; <span class="es">fase</span>, los aspectos que toma durante ese período (un destello, un grupo de tres…); y <span class="es">color</span>: blanco, verde, rojo y amarillo los más usados. Ejemplo: una luz que da un destello blanco cada 5 s tiene período 5 s, fase un destello y color blanco.</li>
 </ul>
 <div class="tablewrap"><table>
 <tr><th>Ritmo</th><th>Cómo es</th></tr>
@@ -195,26 +196,26 @@ sections:[
 <tr><td>Destellos (D · Fl)</td><td>la luz dura <b>menos</b> que la oscuridad; destellos normalmente iguales</td></tr>
 <tr><td>Ocultaciones (Oc)</td><td>la luz dura <b>más</b> que la oscuridad; ocultaciones normalmente iguales</td></tr>
 <tr><td>Isofase (Iso)</td><td>luz y oscuridad exactamente iguales</td></tr>
-<tr><td>Centelleante (Ct · Q)</td><td>50 a 60 destellos por minuto</td></tr>
-<tr><td>Centelleante rápido (Ct.R · VQ)</td><td>100 a 120 destellos por minuto</td></tr>
+<tr><td>Centelleante (Ct · Q)</td><td>50 a 79 por minuto (normalmente 50 o 60)</td></tr>
+<tr><td>Centelleante rápida (Rp · VQ)</td><td>80 a 159 por minuto (normalmente 100 o 120)</td></tr>
 </table></div>
 <ul>
-<li><span class="es">Faro de sectores</span>: da colores distintos en distintos arcos del horizonte para señalar bajos o peligros. Ejemplo: el faro de la <b>isla de Botafoch</b> (entrada de Ibiza) se ve <b>blanco</b> en aguas profundas y <b>rojo</b> si te acercas demasiado a la zona de islotes sin señalizar.</li>
+<li><span class="es">Faro de sectores</span>: da colores distintos en distintos arcos del horizonte para señalar bajos o peligros. Ejemplo típico: se ve <b>blanco</b> mientras vas por agua segura y <b>rojo</b> si te metes en el sector de un bajo.</li>
 <li><span class="es">Alcance geográfico</span>: la mayor distancia a la que se puede ver una luz por la <b>curvatura de la Tierra</b> y las alturas del foco y del observador. <span class="es">Alcance luminoso</span>: la distancia máxima a la que la luz se hace visible por su <b>potencia</b>, la <b>visibilidad</b> meteorológica, la duración de los destellos… Ves la luz hasta el menor de los dos.</li>
-<li><b>Identificar un faro</b>: prepara antes una lista de los faros, balizas y marcas de tu derrota. Al avistarlo, mide primero el <b>período</b> (cuánto tarda en repetirse) y cuenta la fase a grandes rasgos; luego afina. No te dejes llevar por lo que «debería» ser según la estima: así se cometen errores peligrosos. Antes del GPS, las luces eran imprescindibles para situarse de noche; conviene recordarlo por si falla.</li>
+<li><b>Identificar un faro</b>: lleva apuntados los de tu derrota con su característica. Cuando lo veas, cronometra el <b>período</b> y cuenta la fase; luego compáralo con tu lista. Fíate de lo que cronometras, no de lo que esperas ver: confundir dos faros es un error clásico. Y si el GPS falla, los faros siguen ahí.</li>
 <li><b>Boyas y balizas</b>: úsalas con precaución, porque el temporal puede desplazarlas o hacerlas desaparecer, salvo los <b>espeques</b>, clavados al fondo. <span class="es">Balizas fijas</span>: pilares o estacas de mampostería o metal en aguas poco profundas, para señalar canales o bajos. <span class="es">Boyas</span>: balizas flotantes, más bajas y de corto alcance; su luz suele ser de destellos.</li>
 <li>Todas están en el <b>Libro de Faros y Señales de Niebla</b> del Instituto Hidrográfico de la Marina. Los ritmos de las marcas de balizamiento están en el tema 5.</li>
 </ul>`],
 ["viento","Abatimiento y corriente",`
 <ul><li><b>Viento</b>: aire en movimiento. Su dirección se da siempre <b>de dónde viene</b>, no hacia dónde va: un viento NE nos «entra» del 045°.</li>
 <li><span class="es">Rumbo de superficie (Rs)</span>: el viento hace que el barco se deslice de lado hacia sotavento <b>sin cambiar la dirección de la proa</b>. El rumbo que traza de verdad sobre el agua ya no es el Rv: es el Rs.</li>
-<li><b>Abatimiento (Abt, en el manual «ab»)</b>: ángulo entre la proa (Rv) y el rumbo de superficie (Rs) por efecto del viento. Viento por <b>babor</b> → te desplaza a estribor → Abt <b>+</b>. Viento por <b>estribor</b> → Abt <b>−</b>. <span class="formula">Rs = Rv + Abt</span>.</li>
+<li><b>Abatimiento (Abt o «ab»)</b>: ángulo entre la proa (Rv) y el rumbo de superficie (Rs) por efecto del viento. Viento por <b>babor</b> → te desplaza a estribor → Abt <b>+</b>. Viento por <b>estribor</b> → Abt <b>−</b>. <span class="formula">Rs = Rv + Abt</span>.</li>
 <li>Con viento por la <b>proa (0°)</b> o por la <b>popa (180°)</b> no hay abatimiento: el viento solo frena o empuja.</li>
-<li>Con el mismo viento, cada barco abate distinto según su obra viva y su obra muerta. Las <b>lanchas de motor</b> de fondo plano, sin apéndices y con mucho francobordo abaten mucho con viento de través o por la amura, y cuesta atracarlas y desatracarlas (de ahí las hélices de proa). Los <b>veleros</b>, con quilla y pala de timón y menos obra muerta, lo aguantan mucho mejor.</li>
-<li><b>Contrarrestar el abatimiento</b>: cae hacia barlovento (la banda contraria a la que abates) los mismos grados que abates. El rumbo a seguir: <span class="formula">Rv = Rs − Abt</span>. Ejemplo del manual: quieres un Rs de 225° con viento del NW (315°) que te abate 5°. El viento entra por estribor → Abt −5° → Rv = 225° − (−5°) = <b>230°</b>.</li>
+<li>Con el mismo viento, cada barco abate distinto según su obra viva y su obra muerta. Mucho costado al viento y poca obra viva (una lancha planeadora) = mucho abatimiento; quilla profunda y poco francobordo (un velero) = poco.</li>
+<li><b>Contrarrestar el abatimiento</b>: cae hacia barlovento (la banda contraria a la que abates) los mismos grados que abates. El rumbo a seguir: <span class="formula">Rv = Rs − Abt</span>. Ejemplo: quieres un Rs de 040° con viento del SE (135°) que te abate 6°. El viento entra por estribor → Abt −6° → Rv = 040° − (−6°) = <b>046°</b>.</li>
 <li><b>Corriente</b>: movimiento del agua en una dirección. Se da por su rumbo (Rc, <b>hacia dónde va</b>, al revés que el viento) y su intensidad horaria (Ihc o Ic, en nudos). Afecta sobre todo a la velocidad y a la derrota.</li>
-<li>Causas: temperatura y densidad del agua (<b>oceánicas</b>), viento constante (<b>de impulsión</b> o superficie), diferencia de nivel (<b>de descarga</b>, como la general del Estrecho) y las <b>mareas</b> (las más frecuentes y complicadas). En el Estrecho, el Mediterráneo evapora más de lo que recibe y el agua atlántica entra hacia el <b>E</b>, con intensidad variable que en verano llega a <b>4 nudos</b>.</li>
-<li><span class="es">Deriva (D)</span>: ángulo entre el Rv y el <b>rumbo efectivo (Ref)</b>, la derrota real sobre el fondo. A diferencia del abatimiento, que depende de cada barco, la deriva afecta <b>igual a todos</b>.</li>
+<li>Causas: temperatura y densidad del agua (<b>oceánicas</b>), viento constante (<b>de impulsión</b> o superficie), diferencia de nivel (<b>de descarga</b>, como la general del Estrecho) y las <b>mareas</b> (las más frecuentes y complicadas). En el Estrecho, el Mediterráneo evapora más de lo que recibe y el agua atlántica entra hacia el <b>E</b>, de 1 a 2 nudos de media, y más cuando se le suma la corriente de marea.</li>
+<li><span class="es">Deriva</span>: ángulo entre el rumbo de superficie (Rs; sin viento, el Rv) y el <b>rumbo efectivo (Ref)</b>, la derrota real sobre el fondo. A diferencia del abatimiento, que depende de cada barco, la deriva afecta <b>igual a todos</b>.</li>
 <li><b>Triángulo de vectores</b>: <b>Rv con Vm</b> (velocidad de máquinas o del barco, Vb: la que marca la corredera sobre el agua) + <b>Rc con Ihc</b> = <b>Ref con Vef</b> (rumbo y velocidad efectivos o sobre el fondo, la única referencia inmóvil).</li>
 <li><b>Casos especiales</b>: si Rv y Rc son <b>iguales</b>, Ref = Rv y <span class="formula">Vef = Vm + Ihc</span>. Si son <b>opuestos</b> (con Vm &gt; Ihc), Ref = Rv y <span class="formula">Vef = Vm − Ihc</span>. Si Vm = Ihc, el barco no avanza nada sobre el fondo; si Ihc &gt; Vm, retrocede.</li></ul>
 <div class="widget"><div class="eyebrow">Interactivo · triángulo de velocidades</div>
@@ -229,18 +230,18 @@ sections:[
 <ul>
 <li><span class="es">Pleamar</span>: nivel máximo. <span class="es">Bajamar</span>: nivel mínimo. <span class="es">Amplitud</span> (carrera): diferencia entre ambas. <span class="es">Repunte</span> o estoa: momento de cambio, sin corriente de marea. <span class="es">Flujo</span>: la marea sube; <span class="es">reflujo</span>: baja.</li>
 <li>Mareas <b>vivas</b> (con luna nueva y llena): mayor amplitud. <b>Muertas</b> (cuartos): menor. En el Mediterráneo apenas hay marea; en el Estrecho y el Atlántico, mucha.</li>
-<li><span class="formula wrap">Sonda en el momento = sonda en la carta + altura de la marea</span>. La presión también cuenta: unos <b>1 cm por cada hPa</b> de diferencia con 1013. Presión baja, más agua.</li>
-<li>Las mareas son el movimiento oscilatorio, diario y periódico del nivel del mar por la atracción de la <b>Luna</b> y el <b>Sol</b>. <span class="es">Nivel medio</span>: el promedio entre pleamar y bajamar. Marea <span class="es">creciente</span> (entrante, flujo): de bajamar a pleamar; <span class="es">vaciante</span> (saliente, reflujo): de pleamar a bajamar. Entre pleamar y bajamar pasan unas <b>6 h 15 min</b> (duración de la creciente o de la vaciante), aunque varía.</li>
-<li><b>Por qué manda la Luna</b>: la atracción depende de la masa y de la distancia. La Luna tiene casi 27 millones de veces menos masa que el Sol, pero está unas 389 veces más cerca, y su efecto sobre las mareas es unas <b>2,17 veces</b> el del Sol. Los demás astros no cuentan.</li>
-<li><span class="es">Cero hidrográfico</span> (LAT, <i>Lowest Astronomical Tide</i>): la bajamar más baja que puede predecirse en condiciones meteorológicas medias. También se llama <b>bajamar escorada</b> o <b>Datum</b>. Es la referencia de las sondas de la carta, así que el agua real casi siempre es la de la carta o más. Para calcularlo, la Organización Hidrográfica Internacional usa una predicción de 19 años.</li>
+<li><span class="formula wrap">Sonda en el momento = sonda en la carta + altura de la marea</span>. La presión también cuenta: alrededor de <b>1 cm por cada hPa</b> de diferencia con 1013. Presión baja, más agua.</li>
+<li>Las mareas son el movimiento oscilatorio, diario y periódico del nivel del mar por la atracción de la <b>Luna</b> y el <b>Sol</b>. <span class="es">Nivel medio</span>: el promedio entre pleamar y bajamar. Marea <span class="es">creciente</span> (entrante, flujo): de bajamar a pleamar; <span class="es">vaciante</span> (saliente, reflujo): de pleamar a bajamar. Entre pleamar y bajamar pasan unas <b>6 h 12 min</b> (la mitad de 12 h 25 min), aunque varía.</li>
+<li><b>Por qué manda la Luna</b>: la atracción depende de la masa y de la distancia. El Sol es muchísimo más masivo, pero la Luna está unas 390 veces más cerca, y la fuerza de marea depende del cubo de la distancia: el efecto de la Luna es algo más del <b>doble</b> que el del Sol. Los demás astros no cuentan.</li>
+<li><span class="es">Cero hidrográfico</span> (LAT, <i>Lowest Astronomical Tide</i>): la bajamar más baja que puede predecirse en condiciones meteorológicas medias. En textos antiguos, <b>bajamar escorada</b>; también <b>Datum</b>. Es la referencia de las sondas de la carta, así que el agua real casi siempre es la de la carta o más. Para calcularlo, la Organización Hidrográfica Internacional usa una predicción de 19 años.</li>
 <li><span class="es">Altura de la marea</span>: lo que sube el agua sobre el Datum en un momento dado. <span class="es">Amplitud</span>: diferencia, en metros, entre la bajamar y la pleamar más próximas. <span class="es">Duración</span>: tiempo entre una bajamar y la pleamar (o al revés).</li>
-<li><span class="es">Anuario de Mareas</span> (Instituto Hidrográfico de la Marina, cada año): hora y altura de cada pleamar y bajamar de todos los días para los puertos de la península, Canarias, Ceuta y algunos de África occidental, Lisboa, Gibraltar y la Antártida. Las horas van en <b>GMT</b> (huso 0): para la hora del reloj suma el adelanto vigente, <b>+1 en invierno y +2 en verano</b>. Las alturas, en metros al centímetro y sobre el Datum: se suman a la sonda de la carta.</li>
-<li><b>Lo que el Anuario no prevé</b>: con presión <b>alta</b>, las alturas son <b>menores</b>; con presión <b>baja</b>, mayores. Su tabla de corrección va de <b>−0,25 m a 1038 mb</b> a <b>+0,50 m a 963 mb</b>. El viento también influye: <b>de mar</b> sube la altura y adelanta la pleamar; <b>de tierra</b> la baja y la retrasa. Para el viento no hay tablas.</li>
+<li><span class="es">Anuario de Mareas</span> (Instituto Hidrográfico de la Marina, cada año): hora y altura de cada pleamar y bajamar de cada día en los puertos principales. Las horas van en <b>UTC</b> (tiempo universal, el antiguo GMT): en la Península y Baleares suma <b>1 h en invierno y 2 h en verano</b>; en Canarias, 0 y 1. Las alturas, en metros al centímetro y sobre el Datum: se suman a la sonda de la carta.</li>
+<li><b>Lo que el Anuario no prevé</b>: con presión <b>alta</b>, las alturas son <b>menores</b>; con presión <b>baja</b>, mayores. Con 1038 hPa el agua queda unos 25 cm más baja; con 963 hPa, unos 50 cm más alta. El viento también influye: <b>de mar</b> sube la altura y adelanta la pleamar; <b>de tierra</b> la baja y la retrasa. Para el viento no hay tablas.</li>
 </ul>
 <div class="widget"><div class="eyebrow">Interactivo · sonda con el Anuario y la presión</div>
-<label class="small">Sonda de la carta: <b id="mzCV"></b></label><input type="range" id="mzC" min="0" max="150" value="62">
-<label class="small">Altura de marea del Anuario: <b id="mzAV"></b></label><input type="range" id="mzA" min="0" max="400" value="231">
-<label class="small">Presión: <b id="mzPV"></b></label><input type="range" id="mzP" min="963" max="1038" value="1003">
+<label class="small">Sonda de la carta: <b id="mzCV"></b></label><input type="range" id="mzC" min="0" max="150" value="45">
+<label class="small">Altura de marea del Anuario: <b id="mzAV"></b></label><input type="range" id="mzA" min="0" max="400" value="180">
+<label class="small">Presión: <b id="mzPV"></b></label><input type="range" id="mzP" min="963" max="1038" value="1008">
 <div class="steps" id="mzSteps"></div></div>
 <ul>
 <li><b>Regla de los doceavos</b>: en las 6 horas entre bajamar y pleamar, sube 1/12, 2/12, 3/12, 3/12, 2/12 y 1/12 de la amplitud. Lo más rápido, en las horas centrales.</li>
@@ -250,7 +251,7 @@ sections:[
 <tr><th>Abrev.</th><th>Significado</th><th>Abrev.</th><th>Significado</th></tr>
 <tr><td>Abt (ab)</td><td>Abatimiento</td><td>Ic · Ihc</td><td>Intensidad (horaria) de la corriente</td></tr>
 <tr><td>Br · Er</td><td>Babor · Estribor</td><td>K</td><td>Coeficiente de corredera</td></tr>
-<tr><td>D</td><td>Deriva</td><td>l · le · lv</td><td>Latitud · estimada · verdadera</td></tr>
+<tr><td>—</td><td>Deriva (sin abreviatura fija)</td><td>l · le · lv</td><td>Latitud · estimada · verdadera</td></tr>
 <tr><td>Da · Dm · Dv</td><td>Demora de aguja · magnética · verdadera</td><td>L · Le · Lv</td><td>Longitud · estimada · verdadera</td></tr>
 <tr><td>dm</td><td>Declinación magnética</td><td>M</td><td>Marcación</td></tr>
 <tr><td>Δ</td><td>Desvío</td><td>Ra · Rm · Rv</td><td>Rumbo de aguja · magnético · verdadero</td></tr>
@@ -283,7 +284,7 @@ init(root){
   {const D=$("#ud",root),V=$("#uv",root),Y=$("#uy",root),N=$("#un",root);
    const f=m=>{const a=Math.abs(m),g=Math.floor(a/60),mi=Math.round(a-g*60);return `${g}° ${String(mi).padStart(2,"0")}′ ${m<0?"NW":"NE"}`};
    const up=()=>{const d=+D.value,v=+V.value,y=+Y.value,n=+N.value;$("#udV",root).textContent=f(d);$("#uvV",root).textContent=`${Math.abs(v)}′ ${v<0?"W":"E"}`;$("#uyV",root).textContent=y;$("#unV",root).textContent=n;
-     const yrs=n-y,inc=yrs*v,res=d+inc,rd=Math.round(res/30)*30;
+     const yrs=n-y,inc=yrs*v,res=d+inc,rd=Math.sign(res)*Math.round(Math.abs(res)/30)*30;
      $("#uSteps",root).innerHTML=`<div>1. Años: ${n} − ${y} = <b>${yrs}</b></div><div>2. Cambio: ${yrs} × ${Math.abs(v)}′ ${v<0?"W":"E"} = ${inc<0?"−":"+"}${Math.abs(inc)}′</div><div>3. dm ${n}: ${d<0?"−":"+"}${Math.abs(d)}′ ${inc<0?"−":"+"} ${Math.abs(inc)}′ = ${res<0?"−":"+"}${Math.abs(res)}′ = ${f(res)}</div><div>4. Redondeo a medio grado: <b>${f(rd)}</b></div>`};
    [D,V,Y,N].forEach(x=>x.addEventListener("input",up));up();}
 

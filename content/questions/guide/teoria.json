@@ -13,7 +13,7 @@
     "q": "La milla náutica equivale a…",
     "options": ["1000 m", "1609 m", "1852 m", "1 minuto de longitud"],
     "answer": 2,
-    "explanation": "1 minuto de latitud."
+    "explanation": "La milla es 1′ de arco de meridiano (de latitud), 1.852 m. El minuto de longitud solo vale una milla en el ecuador; 1.609 m es la milla terrestre."
   },
   {
     "id": "g-0099",
@@ -21,7 +21,7 @@
     "q": "En una carta Mercator, las escalas de latitud están…",
     "options": ["Arriba y abajo", "A la derecha y a la izquierda", "Solo arriba", "En la rosa"],
     "answer": 1,
-    "explanation": "Las distancias también se miden ahí."
+    "explanation": "Las distancias se miden en la escala de latitudes (laterales), porque 1′ de latitud = 1 milla en cualquier punto; la de longitudes, arriba y abajo, no sirve para medir distancias."
   },
   {
     "id": "g-0100",
@@ -29,7 +29,7 @@
     "q": "El ángulo entre la línea proa-popa y la visual a un objeto es la…",
     "options": ["Demora", "Marcación", "Declinación", "Acimut"],
     "answer": 1,
-    "explanation": "La demora se mide desde el norte."
+    "explanation": "La marcación se mide desde la proa (crujía); la demora, desde el norte."
   },
   {
     "id": "g-0101",
@@ -146,14 +146,9 @@
     "id": "g-0249",
     "topic": "teoria",
     "q": "Las sondas de la carta están referidas al…",
-    "options": [
-      "Nivel medio del mar",
-      "Cero hidrográfico (bajamar escorada)",
-      "Nivel de pleamar",
-      "Nivel del puerto"
-    ],
+    "options": ["Nivel medio del mar", "Cero hidrográfico", "Nivel de pleamar", "Nivel del puerto"],
     "answer": 1,
-    "explanation": "El nivel más bajo esperable."
+    "explanation": "El cero hidrográfico es el nivel más bajo esperable (hoy la LAT, bajamar mínima astronómica): por eso el agua real casi siempre es la de la carta o más."
   },
   {
     "id": "g-0250",
@@ -342,9 +337,9 @@
     "id": "g-0429",
     "topic": "teoria",
     "q": "Una presión de 993 hPa hace que el nivel del mar sea, respecto a 1013 hPa…",
-    "options": ["20 cm más bajo", "20 cm más alto", "Igual", "2 m más alto"],
+    "options": ["20 cm más bajo", "20 cm más alto", "Igual", "2 cm más alto"],
     "answer": 1,
-    "explanation": "≈1 cm por hPa; presión baja, más agua."
+    "explanation": "Alrededor de 1 cm por hPa: 1013 − 993 = 20 hPa por debajo, así que unos 20 cm más alto. Presión baja, más agua."
   },
   {
     "id": "g-0966",
@@ -530,10 +525,10 @@
   {
     "id": "g-0983",
     "topic": "teoria",
-    "q": "Las abreviaturas de las cartas, por decisión de la OMI, se expresan en…",
-    "options": ["Español", "Inglés", "Francés", "Latín"],
+    "q": "Las abreviaturas de las cartas, según las normas internacionales de la OHI, se expresan en…",
+    "options": ["Español", "Inglés", "Francés", "Español e inglés, según el país"],
     "answer": 1,
-    "explanation": "Idioma internacional del mar."
+    "explanation": "La Organización Hidrográfica Internacional normaliza los símbolos y abreviaturas, en inglés: por eso el examen pregunta «M», «S», «St»…"
   },
   {
     "id": "g-0984",
@@ -562,31 +557,31 @@
   {
     "id": "g-0987",
     "topic": "teoria",
-    "q": "En una carta, «Cl» significa fondo de…",
+    "q": "En una carta, «Cy» significa fondo de…",
     "options": ["Conchuela", "Arcilla", "Cascajo", "Coral"],
     "answer": 1,
-    "explanation": "Clay."
+    "explanation": "Clay, arcilla. En cartas antiguas aparece «Cl». Ojo: «Co» es coral."
   },
   {
     "id": "g-0988",
     "topic": "teoria",
-    "q": "En inglés, el centelleo rápido se abrevia…",
+    "q": "En inglés, la luz centelleante se abrevia…",
     "options": ["Fl", "Oc", "Q", "Iso"],
     "answer": 2,
-    "explanation": "Quick flashing."
+    "explanation": "Q (quick): centelleante, 50–79 por minuto (normalmente 50 o 60). La centelleante rápida es VQ."
   },
   {
     "id": "g-0989",
     "topic": "teoria",
-    "q": "«Fl(4) WR 20s 16M» describe un faro…",
+    "q": "«Fl(3) WR 15s 18M» describe un faro…",
     "options": [
       "Fijo blanco y rojo",
-      "De sectores blanco y rojo, con 4 destellos cada 20 s y alcance de 16 millas",
-      "De 4 ocultaciones",
-      "De 16 destellos"
+      "De sectores blanco y rojo, con 3 destellos cada 15 s y alcance de 18 millas",
+      "De 3 ocultaciones",
+      "De 18 destellos"
     ],
     "answer": 1,
-    "explanation": "Ejemplo del manual."
+    "explanation": "Fl(3) = grupo de 3 destellos; WR = sectores blanco (W) y rojo (R); 15s = período; 18M = alcance en millas."
   },
   {
     "id": "g-0990",
@@ -599,18 +594,18 @@
   {
     "id": "g-0991",
     "topic": "teoria",
-    "q": "El Código Internacional de Señales es una…",
-    "options": ["Carta náutica", "Guía náutica", "Derrotero", "Ley"],
+    "q": "En la clasificación de publicaciones náuticas, el Código Internacional de Señales se incluye entre las…",
+    "options": ["Cartas náuticas", "Guías náuticas", "Derroteros", "Avisos a los navegantes"],
     "answer": 1,
-    "explanation": "Junto al manual de primeros auxilios y el reglamento de comunicaciones."
+    "explanation": "Es una guía náutica, como el manual de primeros auxilios: no describe costas (derrotero), no es una carta ni corrige cartas (avisos)."
   },
   {
     "id": "g-0992",
     "topic": "teoria",
-    "q": "Una milla náutica equivale a…",
-    "options": ["1.000 m", "1.609 m", "1.852 m", "1.952 m"],
-    "answer": 2,
-    "explanation": "40.000.000 m / 21.600 minutos."
+    "q": "Un minuto de arco medido sobre el ecuador equivale a…",
+    "options": ["1.825 m", "1.852 m", "1.582 m", "1.258 m"],
+    "answer": 1,
+    "explanation": "1.852 m: en el ecuador el minuto de longitud vale lo mismo que el de latitud. Las otras cifras son las trampas del examen (gva-0949)."
   },
   {
     "id": "g-0993",
@@ -625,21 +620,21 @@
     "topic": "teoria",
     "q": "¿Por qué no se miden distancias en la escala de longitudes?",
     "options": [
-      "Porque está arriba",
+      "Porque está más lejos de la zona de trabajo",
       "Porque los paralelos son circunferencias menores",
       "Porque es más pequeña",
-      "Porque está en inglés"
+      "Porque mide en grados y no en minutos"
     ],
     "answer": 1,
-    "explanation": "Solo en el ecuador valdría."
+    "explanation": "1′ de longitud solo vale una milla en el ecuador; en cualquier otra latitud vale menos. 1′ de latitud vale siempre una milla."
   },
   {
     "id": "g-0995",
     "topic": "teoria",
-    "q": "Si la distancia verdadera es 4,5 millas y la corredera marca 3, el coeficiente es…",
-    "options": ["0,67", "1,5", "7,5", "1,35"],
+    "q": "Si la distancia verdadera es 6,0 millas y la corredera marca 5,0, el coeficiente es…",
+    "options": ["0,83", "1,2", "11", "1,1"],
     "answer": 1,
-    "explanation": "K = Dv / Dc."
+    "explanation": "K = Dv / Dc = 6,0 / 5,0 = 1,2. Mayor que 1: la corredera marca de menos."
   },
   {
     "id": "g-0996",
@@ -702,10 +697,10 @@
   {
     "id": "g-1002",
     "topic": "teoria",
-    "q": "Una dm de 4° 25′ NW en 2005 con variación anual de 7′ E, en 2014 vale aproximadamente…",
-    "options": ["5° 30′ NW", "3° 30′ NW", "4° 25′ NW", "1° 03′ E"],
+    "q": "Una dm de 3° 40′ NW en 2016 con variación anual de 8′ E, en 2026 vale aproximadamente…",
+    "options": ["5° 00′ NW", "2° 30′ NW", "3° 40′ NW", "1° 20′ E"],
     "answer": 1,
-    "explanation": "−4° 25′ + 1° 03′ = −3° 22′ ≈ 3° 30′ NW."
+    "explanation": "10 años × 8′ E = 1° 20′ E. −3° 40′ + 1° 20′ = −2° 20′ ≈ 2° 30′ NW (se redondea a medio grado). Sumarla al revés daría 5° 00′ NW."
   },
   {
     "id": "g-1003",
@@ -759,9 +754,14 @@
     "id": "g-1009",
     "topic": "teoria",
     "q": "Las propiedades fundamentales de una aguja náutica son…",
-    "options": ["Peso y color", "Sensibilidad y estabilidad", "Brillo y tamaño", "Precio y marca"],
+    "options": [
+      "Sensibilidad y velocidad de giro",
+      "Sensibilidad y estabilidad",
+      "Estabilidad y alcance",
+      "Precisión y desvío nulo"
+    ],
     "answer": 1,
-    "explanation": "Precisión ante cambios de rumbo y estabilidad ante balances."
+    "explanation": "Sensibilidad para marcar cualquier cambio de rumbo y estabilidad frente a balances y vibraciones. El desvío nunca es nulo por sí solo."
   },
   {
     "id": "g-1010",
@@ -787,34 +787,34 @@
   {
     "id": "g-1012",
     "topic": "teoria",
-    "q": "Calcula el Rv con Ra = 228°, dm = 3° NW y Δ = 1° NE.",
-    "options": ["230°", "226°", "232°", "224°"],
+    "q": "Calcula el Rv con Ra = 214°, dm = 2° NW y Δ = 3° NE.",
+    "options": ["213°", "215°", "219°", "209°"],
     "answer": 1,
-    "explanation": "Ct = −3° + 1° = −2°; Rv = 228° − 2°."
+    "explanation": "Ct = −2° + 3° = +1°; Rv = Ra + Ct = 214° + 1° = 215°."
   },
   {
     "id": "g-1013",
     "topic": "teoria",
-    "q": "Calcula el Ra con Rv = 342°, dm = 5° NW y Δ = 2° NW.",
-    "options": ["335°", "349°", "347°", "337°"],
+    "q": "Calcula el Ra con Rv = 318°, dm = 4° NW y Δ = 3° NW.",
+    "options": ["311°", "325°", "317°", "319°"],
     "answer": 1,
-    "explanation": "Ct = −7°; Ra = 342° + 7°."
+    "explanation": "Ct = −4° − 3° = −7°; Ra = Rv − Ct = 318° + 7° = 325°."
   },
   {
     "id": "g-1014",
     "topic": "teoria",
-    "q": "Navegas a Ra 003° con Ct = −8°. El Rv es…",
-    "options": ["−5°", "355°", "011°", "005°"],
+    "q": "Navegas a Ra 004° con Ct = −9°. El Rv es…",
+    "options": ["005°", "355°", "013°", "345°"],
     "answer": 1,
-    "explanation": "Si sale negativo, se suman 360°."
+    "explanation": "004° − 9° = −5°; si sale negativo, se suman 360°: 355°."
   },
   {
     "id": "g-1015",
     "topic": "teoria",
-    "q": "Navegas a Ra 357° con Ct = +8°. El Rv es…",
-    "options": ["365°", "005°", "349°", "355°"],
+    "q": "Navegas a Ra 356° con Ct = +7°. El Rv es…",
+    "options": ["363°", "003°", "349°", "357°"],
     "answer": 1,
-    "explanation": "Si pasa de 360°, se restan 360°."
+    "explanation": "356° + 7° = 363°; si pasa de 360°, se restan 360°: 003°."
   },
   {
     "id": "g-1021",
@@ -925,10 +925,10 @@
   {
     "id": "g-1033",
     "topic": "teoria",
-    "q": "Calcula la Dv con Da 235°, dm 5° NW y Δ +4°.",
-    "options": ["236°", "234°", "244°", "226°"],
+    "q": "Calcula la Dv con Da 142°, dm 3° NW y Δ +5°.",
+    "options": ["140°", "144°", "150°", "134°"],
     "answer": 1,
-    "explanation": "Ct = −5° + 4° = −1°."
+    "explanation": "Ct = −3° + 5° = +2°; Dv = Da + Ct = 144°."
   },
   {
     "id": "g-1034",
@@ -952,12 +952,12 @@
     "q": "Una situación por demoras es fiable cuando, entre otras cosas…",
     "options": [
       "La tablilla de desvíos está bien hecha",
-      "Hay niebla",
-      "La mar es gruesa",
+      "Las dos demoras se cortan casi paralelas",
+      "Las demoras se toman con varios minutos de diferencia",
       "Solo hay una demora"
     ],
     "answer": 0,
-    "explanation": "Y con buena visibilidad y mar razonable."
+    "explanation": "Además: buena visibilidad, mar razonable, que se corten con unos 60–120° (mejor 90°) y que se tomen a la vez."
   },
   {
     "id": "g-1037",
@@ -973,7 +973,7 @@
     "q": "Comparada con la enfilación, la oposición es…",
     "options": ["Más precisa", "Mucho menos precisa", "Igual de precisa", "No es línea de posición"],
     "answer": 1,
-    "explanation": "El manual la considera mucho menos precisa."
+    "explanation": "Las dos marcas quedan una por la proa y otra por la popa: no las ves a la vez «en línea», así que tienes que apuntar a una y luego a la otra, con mucho más error que en una enfilación, donde basta ver que una tapa a la otra."
   },
   {
     "id": "g-1039",
@@ -994,7 +994,7 @@
     "q": "Desde una oposición, las demoras a las dos marcas se diferencian…",
     "options": ["90°", "180°", "0°", "45°"],
     "answer": 1,
-    "explanation": "Hay que decir cuál se toma como referencia."
+    "explanation": "En una oposición estás entre las dos marcas: una te queda en un sentido y la otra en el contrario, así que sus demoras difieren 180°."
   },
   {
     "id": "g-1041",
@@ -1052,12 +1052,12 @@
     "q": "La situación por una demora y un veril es…",
     "options": [
       "Muy fiable",
-      "Una situación estimada de cierto rigor, poco fiable",
+      "Una situación observada aproximada, poco fiable",
       "Imposible",
       "Siempre exacta"
     ],
     "answer": 1,
-    "explanation": "Útil a falta de otras referencias."
+    "explanation": "Útil a falta de otras referencias, pero el fondo puede haber cambiado y los veriles son líneas largas: el corte es poco preciso."
   },
   {
     "id": "g-1047",
@@ -1096,18 +1096,18 @@
   {
     "id": "g-1050",
     "topic": "teoria",
-    "q": "Navegando a Rv 111°, marcas un faro 30° por babor. Su Dv es…",
-    "options": ["141°", "081°", "030°", "261°"],
+    "q": "Navegando a Rv 089°, marcas un faro 40° por babor. Su Dv es…",
+    "options": ["129°", "049°", "040°", "229°"],
     "answer": 1,
-    "explanation": "Dv = Rv + M = 111° − 30°."
+    "explanation": "Por babor la marcación es negativa: Dv = Rv + M = 089° − 40° = 049°."
   },
   {
     "id": "g-1051",
     "topic": "teoria",
-    "q": "Navegando a Rv 111°, marcas un faro 154° por babor. Su Dv es…",
-    "options": ["265°", "317°", "043°", "223°"],
+    "q": "Navegando a Rv 089°, marcas un faro 120° por babor. Su Dv es…",
+    "options": ["209°", "329°", "031°", "149°"],
     "answer": 1,
-    "explanation": "111° − 154° = −43° + 360°."
+    "explanation": "089° − 120° = −31°; + 360° = 329°."
   },
   {
     "id": "g-1052",
@@ -1141,10 +1141,10 @@
   {
     "id": "g-1055",
     "topic": "teoria",
-    "q": "El faro del Cabo de La Nao da un destello blanco cada 5 s. Su fase es…",
+    "q": "Una luz da un destello blanco cada 5 s. Su fase es…",
     "options": ["5 segundos", "Un destello", "Blanca", "Fija"],
     "answer": 1,
-    "explanation": "Período 5 s; color blanco."
+    "explanation": "Período = 5 s, color = blanco, fase = un destello."
   },
   {
     "id": "g-1056",
@@ -1183,7 +1183,7 @@
       "Marcar la marea"
     ],
     "answer": 1,
-    "explanation": "Como el de Botafoch en Ibiza."
+    "explanation": "Cada sector de color cubre un arco del horizonte: blanco por agua segura, rojo o verde sobre un bajo o peligro."
   },
   {
     "id": "g-1059",
@@ -1198,13 +1198,13 @@
     "topic": "teoria",
     "q": "Las boyas hay que usarlas con precaución porque…",
     "options": [
-      "Brillan poco",
+      "Su luz es siempre fija",
       "Pueden desplazarse o desaparecer con los temporales",
-      "Cambian de color",
-      "Son caras"
+      "Cambian de color con la marea",
+      "Solo se ven de día"
     ],
     "answer": 1,
-    "explanation": "Salvo los espeques, clavados al fondo."
+    "explanation": "Una boya está fondeada y puede garrear o perderse; los espeques, en cambio, son fijos."
   },
   {
     "id": "g-1061",
@@ -1246,15 +1246,15 @@
     "q": "La Luna influye más que el Sol en las mareas porque…",
     "options": ["Tiene más masa", "Está mucho más cerca de la Tierra", "Brilla menos", "Gira más rápido"],
     "answer": 1,
-    "explanation": "Masa casi 27 millones de veces menor, pero 389 veces más cerca."
+    "explanation": "La fuerza de marea depende de la masa y, sobre todo, del cubo de la distancia: la Luna está unas 390 veces más cerca que el Sol, y su efecto es algo más del doble."
   },
   {
     "id": "g-1065",
     "topic": "teoria",
     "q": "El tiempo entre una pleamar y la bajamar siguiente es de unas…",
-    "options": ["12 h", "6 h 15 min", "3 h", "24 h"],
+    "options": ["12 h", "6 h 12 min", "3 h", "24 h"],
     "answer": 1,
-    "explanation": "Duración de la vaciante."
+    "explanation": "La mitad del ciclo semidiurno de unas 12 h 25 min: es la duración de la vaciante (o de la creciente)."
   },
   {
     "id": "g-1066",
@@ -1294,9 +1294,9 @@
     "id": "g-1069",
     "topic": "teoria",
     "q": "Las horas del Anuario de Mareas están en…",
-    "options": ["Hora oficial", "GMT (huso 0)", "Hora solar", "Hora de verano"],
+    "options": ["Hora oficial", "UTC (huso 0)", "Hora solar", "Hora de verano"],
     "answer": 1,
-    "explanation": "Para la hora del reloj, sumar el adelanto vigente (+1 o +2)."
+    "explanation": "UTC, el antiguo GMT. En la Península y Baleares suma 1 h en invierno y 2 h en verano; en Canarias, 0 y 1."
   },
   {
     "id": "g-1070",
@@ -1317,10 +1317,10 @@
   {
     "id": "g-1072",
     "topic": "teoria",
-    "q": "La tabla de corrección por presión del Anuario va aproximadamente de…",
-    "options": ["−0,25 m a 1038 mb a +0,50 m a 963 mb", "+1 m a −1 m", "0 a 10 cm", "−0,50 m a +0,25 m"],
+    "q": "Con una presión de 1038 hPa, el nivel del mar respecto al previsto en el Anuario queda aproximadamente…",
+    "options": ["25 cm más bajo", "25 cm más alto", "Igual", "2,5 m más bajo"],
     "answer": 0,
-    "explanation": "La corrección por presión es de aproximadamente un centímetro por milibar de diferencia respecto a 1013 mb, con signo contrario: la presión alta hace bajar el nivel del mar y la baja lo hace subir. A 1038 mb (+25) el nivel baja ≈ 0,25 m; a 963 mb (−50) sube ≈ 0,50 m."
+    "explanation": "Alrededor de 1 cm por hPa de diferencia con 1013, con signo contrario: 1038 − 1013 = 25 hPa por encima, así que unos 25 cm más bajo."
   },
   {
     "id": "g-1073",
@@ -1346,10 +1346,10 @@
   {
     "id": "g-1083",
     "topic": "teoria",
-    "q": "La dirección de una corriente indica…",
-    "options": ["De dónde viene", "Hacia dónde va", "Su intensidad", "Su temperatura"],
+    "q": "Un barco navega a «10 nudos». ¿Qué expresión es correcta?",
+    "options": ["10 nudos por hora", "10 millas por hora", "10 millas por minuto", "10 nudos/milla"],
     "answer": 1,
-    "explanation": "Al revés que el viento."
+    "explanation": "El nudo ya es una velocidad (una milla por hora): «nudos por hora» es la trampa habitual del examen."
   },
   {
     "id": "g-1084",
@@ -1427,10 +1427,10 @@
   {
     "id": "g-1090",
     "topic": "teoria",
-    "q": "Quieres un Rs de 225° con viento del NW que te abate 5°. Debes navegar a Rv…",
-    "options": ["220°", "230°", "225°", "235°"],
+    "q": "Quieres un Rs de 040° con viento del SE (135°) que te abate 6°. Debes navegar a Rv…",
+    "options": ["034°", "046°", "040°", "052°"],
     "answer": 1,
-    "explanation": "Con rumbo 225° (SW), el viento del NW (315°) entra por el través de estribor y te empuja hacia babor: abatimiento −5°. Rv = Rs − Abt = 225° − (−5°) = 230°, es decir, metes la proa 5° hacia barlovento."
+    "explanation": "Con rumbo 040°, el viento del SE entra por el través de estribor y te empuja a babor: Abt −6°. Rv = Rs − Abt = 040° − (−6°) = 046°: metes la proa 6° hacia barlovento."
   },
   {
     "id": "g-1091",
@@ -1454,7 +1454,7 @@
     "q": "Las corrientes provocadas por un viento constante se llaman…",
     "options": ["De descarga", "De impulsión o de superficie", "De marea", "Oceánicas"],
     "answer": 1,
-    "explanation": "Un viento que sopla de forma persistente arrastra la capa superficial del agua y crea corrientes de impulsión (o de arrastre, de superficie). Las de descarga las causa el agua de un río que desemboca, y las de marea, la marea."
+    "explanation": "Un viento persistente arrastra la capa superficial del agua y crea corrientes de impulsión (o de superficie). Las de descarga se deben a una diferencia de nivel entre dos mares, como la del Estrecho, o al caudal de un río; las de marea, a la marea."
   },
   {
     "id": "g-1094",
