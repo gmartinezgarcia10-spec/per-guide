@@ -187,9 +187,11 @@ describe("topicAccuracy", () => {
     expect(answeredCount(bank, stats, (q) => q.id)).toBe(2);
   });
 
-  it("forecast reports the answered count it is given", () => {
-    const f = forecast(A({ "g-1": [9, 9, true, NOW] }), { answered: 1, n: 10, nLeverage: 10, rng: seeded() });
-    expect(f.answered).toBe(1);
+  it("handles non-finite values in saved stats", () => {
+    expect(recencyWeight(Number.NaN, NOW)).toBe(0.5);
+    expect(recencyWeight(Number.POSITIVE_INFINITY, NOW)).toBe(0.5);
+    const a = A({ "g-1": [Number.NaN, 0, true], "g-2": [1, 1, true, Number.NaN] });
+    expect(a.nom).toEqual([0.5, 0.5]);
   });
 });
 

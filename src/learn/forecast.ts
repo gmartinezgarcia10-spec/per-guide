@@ -140,7 +140,10 @@ export interface ForecastOptions {
   n?: number;
   /** Simulated exams per topic for the leverage ranking. */
   nLeverage?: number;
-  /** Distinct questions answered, for display; defaults to the (weighted) total in A. */
+  /**
+   * Distinct questions answered, for display (use `answeredCount`). Without it, the weighted total in A
+   * is used, which is fractional and isn't a count of questions when A comes from `topicAccuracy`.
+   */
   answered?: number;
 }
 

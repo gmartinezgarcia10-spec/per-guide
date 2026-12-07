@@ -2,8 +2,9 @@ import { readFileSync } from "node:fs";
 import { expect, NOW, test } from "./fixtures";
 
 // Pass forecast (src/learn/forecast.ts): Beta posterior per topic + Monte Carlo over 4,000 exams.
-// The clock and Math.random are fixed, so the numbers are exact. They were recorded from the
-// pre-P2 app (forecast inline in app.js) and must not change when the code moves.
+// The clock and Math.random are fixed, so the numbers are exact. They were first recorded from the
+// pre-P2 app and re-recorded once for P2b (decision 0006: each question counts once, weighted by
+// recency). Change them only for an intended model change.
 
 type Q = { id: string; topic: string };
 const load = (kind: string, topic: string) =>
