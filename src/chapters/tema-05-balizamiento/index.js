@@ -6,10 +6,10 @@ const {$,$$,CH,buoy,r,shuffle}=PER;
 /* rhythm: list of [ms on, ms off]; color */
 const RH={
  "Q":{ex:"Ct B",c:"#fff",seq:[[300,700]],txt:"Centelleante continua: 60 destellos/min"},
- "VQ":{ex:"CtR B",c:"#fff",seq:[[200,300]],txt:"Centelleante rápida: 120 destellos/min"},
- "Q(3) 10s":{ex:"Ct(3) B 10s",c:"#fff",seq:[[300,700],[300,700],[300,7700]],txt:"3 centelleos cada 10 s"},
- "Q(6)+LFl 15s":{ex:"Ct(6)+DL B 15s",c:"#fff",seq:[[300,700],[300,700],[300,700],[300,700],[300,700],[300,700],[2000,7000]],txt:"6 centelleos + 1 destello largo cada 15 s"},
- "Q(9) 15s":{ex:"Ct(9) B 15s",c:"#fff",seq:[[300,700],[300,700],[300,700],[300,700],[300,700],[300,700],[300,700],[300,700],[300,6700]],txt:"9 centelleos cada 15 s"},
+ "VQ":{ex:"Rp B",c:"#fff",seq:[[200,300]],txt:"Centelleante rápida: 120 destellos/min"},
+ "Q(3) 10s":{ex:"GpCt(3) B 10s",c:"#fff",seq:[[300,700],[300,700],[300,7700]],txt:"3 centelleos cada 10 s"},
+ "Q(6)+LFl 15s":{ex:"GpCt(6)+DL B 15s",c:"#fff",seq:[[300,700],[300,700],[300,700],[300,700],[300,700],[300,700],[2000,7000]],txt:"6 centelleos + 1 destello largo cada 15 s"},
+ "Q(9) 15s":{ex:"GpCt(9) B 15s",c:"#fff",seq:[[300,700],[300,700],[300,700],[300,700],[300,700],[300,700],[300,700],[300,700],[300,6700]],txt:"9 centelleos cada 15 s"},
  "Fl(2) 5s":{ex:"GpD(2) B 5s",c:"#fff",seq:[[400,600],[400,3600]],txt:"Grupo de 2 destellos cada 5 s"},
  "Iso 4s":{ex:"Iso B 4s",c:"#fff",seq:[[2000,2000]],txt:"Isofase: luz y oscuridad de igual duración"},
  "LFl 10s":{ex:"DL B 10s",c:"#fff",seq:[[2000,8000]],txt:"Destello largo (≥2 s) cada 10 s"},
@@ -93,7 +93,7 @@ sections:[
 <li><b>Babor</b>: roja, castillete, espeque o <b>cilíndrica</b>, tope cilindro rojo. <b>Estribor</b>: verde, castillete, espeque o <b>cónica</b>, tope cono verde. Luz de su color con <b>cualquier ritmo excepto el 2+1</b>, reservado a la bifurcación.</li>
 <li><b>Numeración</b>: desde la mar; <b>pares las rojas</b> e <b>impares las verdes</b>.</li>
 <li>Las luces pueden ser <b>sincronizadas</b> (destellan a la vez) o <b>secuenciales</b> (una tras otra).</li>
-<li><b>Bifurcación</b>: el color dominante y el tope dicen por dónde se deja; la franja central de otro color avisa de que hay bifurcación; de noche, la luz <b>2+1</b>. Canal principal a <b>estribor</b> → marca roja con franja verde, cilíndrica, tope cilindro rojo, luz roja Fl(2+1), se deja por <b>babor</b>. Canal principal a <b>babor</b> → verde con franja roja, cónica, tope cono verde, luz verde Fl(2+1), se deja por <b>estribor</b>.</li>
+<li><b>Bifurcación</b>: el color dominante y el tope dicen por dónde se deja; la franja central de otro color avisa de que hay bifurcación; de noche, la luz <b>2+1</b>. Canal principal a <b>estribor</b> → marca roja con franja verde, cilíndrica, tope cilindro rojo, luz roja GpD(2+1), se deja por <b>babor</b>. Canal principal a <b>babor</b> → verde con franja roja, cónica, tope cono verde, luz verde GpD(2+1), se deja por <b>estribor</b>.</li>
 </ul>
 <h3>Cardinales: uso y periodos</h3>
 <ul>
@@ -119,7 +119,7 @@ sections:[
 <li>Ya en el río, luces <b>rojas a babor y verdes a estribor</b>: estás entrando, así que las dejas así. Las rojas llevan número par y las verdes impar, contando desde la mar.</li>
 <li>En mitad del cauce, una luz blanca <b>GpD(2)</b>: un <b>peligro aislado</b> sobre una roca con agua alrededor. Pásala por el lado que quieras, con margen.</li>
 <li>Una luz <b>verde GpD(2+1)</b>: <b>bifurcación</b> con el canal principal a <b>babor</b>. Si sigues el canal principal, la dejas por estribor como cualquier verde.</li>
-<li>De vuelta, saliendo hacia la mar, todo se invierte: las rojas te quedan a estribor y las verdes a babor. Si por la amura ves una luz blanca <b>Ct(6)+DL</b>, es una <b>cardinal Sur</b>: el agua buena está al sur de ella.</li>
+<li>De vuelta, saliendo hacia la mar, todo se invierte: las rojas te quedan a estribor y las verdes a babor. Si por la amura ves una luz blanca <b>GpCt(6)+DL</b> (seis centelleos y un destello largo), es una <b>cardinal Sur</b>: el agua buena está al sur de ella.</li>
 </ol>`],
 ["marcas","Las marcas: forma, color, tope y luz",`
 <p>Toca cada marca para ver su luz encendida con su ritmo real.</p>
@@ -142,11 +142,12 @@ Ejemplo: al 270° con dos conos hacia abajo (cardinal Sur), pasas por el sur, as
 <div class="info" id="cardInfo">Toca una cardinal del dibujo.</div></div></div>`],
 ["luces","Luces: ritmos, fase y periodo",`
 <div class="widget"><div class="eyebrow">Interactivo · reproduce cada ritmo</div>
-<div class="grid3" id="rhGrid">${Object.keys(RH).map(k=>`<button class="mark" data-rh="${k}" aria-pressed="false" style="display:flex;gap:10px;align-items:center;text-align:left"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" style="height:40px;margin:0"><rect width="40" height="40" rx="8" fill="var(--night)"/><circle cx="20" cy="20" r="9" fill="${RH[k].c}" opacity=".08" class="lamp"/></svg><span><b class="mono" style="font-family:var(--mono);font-size:13px">${k}</b><span class="mono small"> · examen: ${RH[k].ex}</span><span class="small">${RH[k].txt}</span></span></button>`).join("")}</div></div>
+<div class="grid3" id="rhGrid">${Object.keys(RH).map(k=>`<button class="mark" data-rh="${k}" aria-pressed="false" style="display:flex;gap:10px;align-items:center;text-align:left"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" style="height:40px;margin:0"><rect width="40" height="40" rx="8" fill="var(--night)"/><circle cx="20" cy="20" r="9" fill="${RH[k].c}" opacity=".08" class="lamp"/></svg><span><b class="mono" style="font-family:var(--mono);font-size:13px">${k}</b><span class="mono small"> · carta: ${RH[k].ex}</span><span class="small">${RH[k].txt}</span></span></button>`).join("")}</div></div>
 <ul>
 <li><span class="es">Fase</span>: cada uno de los aspectos de la luz (luz u oscuridad) dentro de la secuencia. <span class="es">Periodo</span>: duración de un ciclo completo hasta que se repite. <span class="es">Característica</span>: el conjunto de ritmo, color y periodo que identifica a una luz, como <span class="mono">Fl(3) W 10s</span>.</li>
 <li><b>Fl</b> destello (luz más corta que la oscuridad). <b>LFl</b> destello largo (≥ 2 s). <b>Oc</b> ocultación (luz más larga que la oscuridad). <b>Iso</b> isofase (iguales). <b>Q</b> centelleante, 50–79/min (normalmente 50 o 60). <b>VQ</b> centelleante rápida, 80–159/min (normalmente 100 o 120). <b>Al</b> alternativa (cambia de color). <b>Mo</b> Morse. <b>F</b> fija.</li>
-<li><b>Así lo escribe el examen</b> (cartas y libros de faros españoles): <span class="es">F</span> fija, <span class="es">D</span> destello, <span class="es">GpD(n)</span> grupo de destellos, <span class="es">DL</span> destello largo, <span class="es">Oc</span> ocultación, <span class="es">Iso</span> isofase, <span class="es">Ct</span> centelleante, <span class="es">CtR</span> centelleante rápida, <span class="es">Mo</span> Morse, <span class="es">Alt</span> alternativa. Colores: B blanca, R roja, V verde, Am amarilla, Az azul. El examen escribe «GpD(2+1)», no «Fl(2+1)».</li>
+<li><b>Así se escribe en las cartas y el Libro de Faros españoles</b>: <span class="es">F</span> fija, <span class="es">D</span> destello, <span class="es">GpD(n)</span> grupo de destellos, <span class="es">DL</span> destello largo, <span class="es">Oc</span> ocultación, <span class="es">Iso</span> isofase, <span class="es">Ct</span> centelleante, <span class="es">GpCt(n)</span> grupo de centelleos, <span class="es">Rp</span> centelleante rápida, <span class="es">Mo</span> Morse, <span class="es">Alt</span> alternativa. Colores: B blanca, R roja, V verde, Am amarilla, Az azul.</li>
+<li><b>Y así el examen</b>: solo usa abreviaturas para los destellos («GpD(2)», «Gp D (2+1)», nunca «Fl(2+1)»). Los centelleos los describe con palabras: «tres centelleos», «nueve centelleos rápidos», «seis centelleos y un destello largo».</li>
 <li>Los <b>faros</b> se identifican por su característica y aparecen en el <i>Libro de Faros y Señales de Niebla</i> y en la carta, con su alcance en millas. Algunos tienen <b>sectores</b> de distinto color que marcan peligros o canales.</li>
 </ul>`],
 ["juego","¿Qué marca es?",`
@@ -155,7 +156,7 @@ Ejemplo: al 270° con dos conos hacia abajo (cardinal Sur), pasas por el sur, as
 ],
 init(root){
   let stopSel=null;
-  const pick=i=>{const m=MARKS[i];$$("#markGrid .mark",root).forEach(x=>x.setAttribute("aria-pressed",+x.dataset.i===i));if(stopSel)stopSel();stopSel=lampRunner($("#selLamp",root),m[4]);$("#selName",root).textContent=m[0];$("#selCode",root).textContent=`${m[4]} · examen: ${RH[m[4]].ex}`;$("#selTxt",root).textContent=RH[m[4]].txt;$("#selPass",root).textContent=m[5]};
+  const pick=i=>{const m=MARKS[i];$$("#markGrid .mark",root).forEach(x=>x.setAttribute("aria-pressed",+x.dataset.i===i));if(stopSel)stopSel();stopSel=lampRunner($("#selLamp",root),m[4]);$("#selName",root).textContent=m[0];$("#selCode",root).textContent=`${m[4]} · carta: ${RH[m[4]].ex}`;$("#selTxt",root).textContent=RH[m[4]].txt;$("#selPass",root).textContent=m[5]};
   $$("#markGrid .mark",root).forEach(el=>{el.addEventListener("click",()=>pick(+el.dataset.i));el.addEventListener("keydown",e=>{if(e.key==="Enter")pick(+el.dataset.i)})});
   const stops={};
   $$("#rhGrid [data-rh]",root).forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.rh;if(stops[k]){stops[k]();delete stops[k];b.setAttribute("aria-pressed","false");return}stops[k]=lampRunner($(".lamp",b),k);b.setAttribute("aria-pressed","true")}));
@@ -174,7 +175,7 @@ init(root){
     const opts=shuffle([m[0],...shuffle([...new Set(pool)]).slice(0,3)]);
     $("#bzFb",root).textContent="";
     $("#bzOpts",root).innerHTML=opts.map(o=>`<button class="opt" data-o="${o}">${o}</button>`).join("");
-    $$("#bzOpts .opt",root).forEach(b=>b.addEventListener("click",()=>{n++;const ok=b.dataset.o===m[0];if(ok)sc++;$$("#bzOpts .opt",root).forEach(x=>{x.disabled=true;if(x.dataset.o===m[0])x.classList.add("right")});if(!ok)b.classList.add("wrong");$("#bzFb",root).innerHTML=(ok?"<span class='pass'>✓</span> ":"<span class='fail'>✗</span> ")+m[3]+` Luz: <span class="mono">${m[4]}</span> (examen: <span class="mono">${RH[m[4]].ex}</span>).`;$("#bzSc",root).textContent=`${sc}/${n}`},{once:true}))};
+    $$("#bzOpts .opt",root).forEach(b=>b.addEventListener("click",()=>{n++;const ok=b.dataset.o===m[0];if(ok)sc++;$$("#bzOpts .opt",root).forEach(x=>{x.disabled=true;if(x.dataset.o===m[0])x.classList.add("right")});if(!ok)b.classList.add("wrong");$("#bzFb",root).innerHTML=(ok?"<span class='pass'>✓</span> ":"<span class='fail'>✗</span> ")+m[3]+` Luz: <span class="mono">${m[4]}</span> (carta: <span class="mono">${RH[m[4]].ex}</span>).`;$("#bzSc",root).textContent=`${sc}/${n}`},{once:true}))};
   $("#bzNext",root).addEventListener("click",game);$("#bzNight",root).addEventListener("change",game);game();
   this._cleanup=()=>{if(stopSel)stopSel();if(stopG)stopG();Object.values(stops).forEach(f=>f());cancelAnimationFrame(anim)};
 }};

@@ -229,7 +229,7 @@
       "Un destello cada 10 s"
     ],
     "answer": 1,
-    "explanation": "VQ (centelleante rápida, CtR): 80–159 por minuto, normalmente 100 o 120. Q (centelleante, Ct): 50–79, normalmente 50 o 60."
+    "explanation": "VQ (centelleante rápida, Rp en las cartas españolas): 80–159 por minuto, normalmente 100 o 120. Q (centelleante, Ct): 50–79, normalmente 50 o 60."
   },
   {
     "id": "g-0175",
@@ -295,7 +295,7 @@
     "q": "En la región A, la luz de una marca lateral de estribor es…",
     "options": ["Roja", "Verde", "Blanca", "Amarilla"],
     "answer": 1,
-    "explanation": "Verde, cualquier ritmo excepto Fl(2+1)."
+    "explanation": "Verde, cualquier ritmo excepto GpD(2+1) (Fl(2+1)), reservado a las bifurcaciones."
   },
   {
     "id": "g-0334",
@@ -482,7 +482,7 @@
     "q": "El ritmo que NO puede usar una marca lateral normal es…",
     "options": ["Fl", "Oc", "Fl(2+1)", "Q"],
     "answer": 2,
-    "explanation": "El 2+1 está reservado para la bifurcación."
+    "explanation": "El 2+1 (GpD(2+1) en el examen) está reservado para la bifurcación."
   },
   {
     "id": "g-0679",
@@ -537,7 +537,7 @@
       "Por la proa, sin dejarla a ninguna banda"
     ],
     "answer": 1,
-    "explanation": "Verde con cono verde manda: se deja por estribor como cualquier verde. La franja roja avisa de la bifurcación (canal principal a babor); de noche, luz verde Fl(2+1)."
+    "explanation": "Verde con cono verde manda: se deja por estribor como cualquier verde. La franja roja avisa de la bifurcación (canal principal a babor); de noche, luz verde GpD(2+1)."
   },
   {
     "id": "g-0684",
@@ -726,7 +726,7 @@
     "q": "Si un peligro nuevo se balizara con una marca lateral o cardinal luminosa, su luz sería…",
     "options": ["Fl(2+1)", "Q o VQ", "LFl 10 s", "Iso"],
     "answer": 1,
-    "explanation": "Centelleante o centelleante rápida (Q o VQ; Ct o CtR en el examen), del color que le toque a la marca, para llamar la atención."
+    "explanation": "Centelleante o centelleante rápida (Q o VQ; Ct o Rp en las cartas españolas), del color que le toque a la marca, para llamar la atención."
   },
   {
     "id": "g-0702",
@@ -786,7 +786,7 @@
   {
     "id": "g-1107",
     "topic": "baliz",
-    "q": "De noche, al rumbo 000°, ves por la proa una luz blanca Ct(9) 15s. ¿Hacia dónde caes?",
+    "q": "De noche, al rumbo 000°, ves por la proa una luz blanca de nueve centelleos (GpCt(9) 15s). ¿Hacia dónde caes?",
     "options": ["A estribor", "A babor", "Mantienes el rumbo", "Paras máquinas"],
     "answer": 1,
     "explanation": "9 centelleos = cardinal Oeste (las 9 del reloj): se pasa por su oeste. Al 000° el oeste queda a babor."
