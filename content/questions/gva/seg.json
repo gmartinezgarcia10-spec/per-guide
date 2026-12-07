@@ -51,7 +51,7 @@
       "Que el bote de humo se apagara en cuanto toque el agua, pero la bengala aun aguantara activa 80 segundos más."
     ],
     "answer": 2,
-    "explanation": "La fumígena flota y sigue echando humo; la bengala de mano se apaga o se hunde.",
+    "explanation": "La fumígena flota y sigue humeando; la bengala de mano no flota y se hunde.",
     "gva": {
       "index": 9,
       "sittings": ["2019-11"]
@@ -228,7 +228,7 @@
     "q": "Al arnés se le une un cabo que recibe el nombre de:",
     "options": ["Sisga.", "Línea de vida.", "Rabiza.", "Chicote"],
     "answer": 1,
-    "explanation": "Línea de vida: el cabo que une el arnés al barco.",
+    "explanation": "Línea de vida: el cabo que une el arnés al barco. Ojo: también se llama línea de vida al cabo que va de proa a popa por cubierta.",
     "gva": {
       "index": 143,
       "sittings": ["2021-06"]
@@ -366,7 +366,7 @@
     "q": "El instrumento utilizado para hacer señales durante el día en ausencia de niebla con el fin de que nos localicen, se denomina:",
     "options": ["Bote de humo", "Bocina", "Sextante", "Heliógrafo"],
     "answer": 3,
-    "explanation": "Heliógrafo: espejo de señales que refleja el sol.",
+    "explanation": "Heliógrafo: espejo de señales que refleja el sol. El bote de humo es una señal pirotécnica; el heliógrafo es el espejo de señales.",
     "gva": {
       "index": 233,
       "sittings": ["2022-12", "2024-11"]
@@ -664,7 +664,7 @@
       "Maniobra de Anderson"
     ],
     "answer": 1,
-    "explanation": "Si no sabes cuándo cayó, Boutakow: te devuelve por tu propia estela.",
+    "explanation": "Si no sabes cuándo cayó, Boutakow: te devuelve por tu propia estela. Si no se sabe cuándo cayó, se vuelve por la estela con Boutakow; la espiral cuadrada es para buscar cuando se ha perdido de vista.",
     "gva": {
       "index": 455,
       "sittings": ["2023-07"]
@@ -845,7 +845,7 @@
       "Todas las respuestas son correctas"
     ],
     "answer": 3,
-    "explanation": "Para volver con temporal: velocidad adecuada y capear o correr según convenga. La clave da «todas».",
+    "explanation": "Con temporal de vuelta a puerto puede convenir reducir la velocidad, capear o correr según la mar y el rumbo: por eso la clave da todas como válidas.",
     "gva": {
       "index": 591,
       "sittings": ["2024-04"]

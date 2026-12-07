@@ -51,14 +51,14 @@ sections:[
 <div class="panel"><h4>Material</h4><p>Chalecos para todos, bengalas en vigor, extintores con el manómetro en verde, achique, luces, VHF.</p></div>
 <div class="panel"><h4>Plan</h4><p>Dejar dicho en tierra a dónde vas, con quién y cuándo piensas volver.</p></div>
 </div>
-<p>Con la náutica de recreo muy estacional y largos periodos sin usar el barco, conviene una <b>lista de comprobación</b> el primer día y buena parte de ella antes de cada salida. Muchas de las asistencias de Salvamento cada verano se evitarían así.</p>
+<p>Con la náutica de recreo muy estacional y largos periodos sin usar el barco, conviene repasar una <b>lista de comprobación</b> completa el primer día de la temporada y lo esencial antes de cada salida: la mayoría de las llamadas a Salvamento en verano son por averías y descuidos que se ven en el pantalán.</p>
 <div class="tablewrap"><table>
 <tr><th>Qué</th><th>Qué comprobar</th></tr>
 <tr><td class="es">Meteorología</td><td><b>Prioridad absoluta</b>, mejor ya en casa: parte y previsión de la zona por la que vas a navegar.</td></tr>
 <tr><td class="es">Sistema de gobierno</td><td>Poleas y guardines no se ven desde la bañera: revisarlos (se rompen alambres tras mucho uso con ola o en portantes). Es una avería muy frecuente. Saber dónde está la <b>caña de emergencia</b>, que se acopla directamente a la mecha, y que la tapa roscada de la mecha en cubierta esté engrasada para abrirla rápido.</td></tr>
 <tr><td class="es">Aceite</td><td>Comprobar el nivel y rellenar si hace falta; el nivel máximo es la cantidad adecuada.</td></tr>
 <tr><td class="es">Filtro decantador</td><td>Separa el agua del gasoil <b>por gravedad</b> (el agua, más densa, va al fondo) y retiene impurezas. El agua es el peor enemigo del motor. Su tubo de cristal muestra el nivel de agua; se purga por un grifo de fondo del vaso.</td></tr>
-<tr><td class="es">Refrigeración</td><td>Líquido refrigerante en el circuito cerrado. <b>Grifo de fondo de toma de agua de mar abierto</b>: truco, al cerrarlo deja la llave de arranque colgada de su maneta. En náutica profesional se cierran todos los grifos de fondo al atracar con el motor parado.</td></tr>
+<tr><td class="es">Refrigeración</td><td>Líquido refrigerante en el circuito cerrado. <b>Grifo de fondo de toma de agua de mar abierto</b> antes de arrancar (comprueba que sale agua por el escape). Si lo cierras en puerto, deja algo que te obligue a recordarlo al volver, por ejemplo una nota junto al arranque.</td></tr>
 <tr><td class="es">Correa del alternador</td><td>Tensión correcta: floja, resbala y no carga las baterías; muy apretada, gasta los rodamientos.</td></tr>
 <tr><td class="es">Combustible</td><td>Cada día, suficiente para el plan. Quedarse sin combustible a la deriva es de las asistencias más frecuentes.</td></tr>
 <tr><td class="es">Gases explosivos</td><td>Buena ventilación de sentinas y sala de máquinas (extractores). Bombonas de butano en compartimentos de la bañera aislados; revisar conductos y abrazaderas. Disolventes, pinturas y gasolina del auxiliar, en zonas ventiladas.</td></tr>
@@ -71,15 +71,15 @@ sections:[
 </table></div>
 <p class="small muted">El patrón es el responsable absoluto del barco y de las personas. La seguridad tiene dos objetivos: evitar el accidente (barco y equipo en buen estado, revisar el material, meteorología antes y al menos una vez al día navegando, buena vigilancia) y, si ocurre, reducir sus consecuencias.</p>`],
 ["material","Material de seguridad por zonas (RD 339/2021)",`
-<p>El <b>RD 339/2021</b> (en vigor desde el 1 de julio de 2021) regula el equipo de seguridad y de prevención de la contaminación según la <b>zona de navegación</b>. Se aplica a los barcos de recreo matriculados en España y también a los de cualquier bandera que naveguen por aguas españolas si sus propietarios o usuarios residen en España (para evitar abanderamientos de conveniencia). Con el PER puedes ir hasta 12 mn: zona 4 como máximo (zonas 2 y 3 con la habilitación a Baleares).</p>
+<p>El <b>RD 339/2021</b> (en vigor desde el 1 de julio de 2021) regula el equipo de seguridad y de prevención de la contaminación según la <b>zona de navegación</b>. Se aplica a los barcos de recreo matriculados en España y también a los de cualquier bandera que naveguen por aguas españolas si sus propietarios o usuarios residen en España (para evitar abanderamientos de conveniencia). Con el PER: hasta 12 mn de la costa (zona 4) y navegación entre islas de Baleares y de Canarias. Con las prácticas de las atribuciones complementarias, también entre la Península y Baleares (y hasta 24 m de eslora); para esa travesía el barco necesita el equipo de la zona 2 o 3.</p>
 <div class="tablewrap"><table>
-<tr><th>Categoría de diseño (CE)</th><th>Viento máx.</th><th>Ola máx.</th><th>Zonas</th><th>Título</th></tr>
-<tr><td class="es">A · oceánica</td><td>más de fuerza 8</td><td>más de 4 m</td><td>1 (sin límite)</td><td>Capitán de yate</td></tr>
-<tr><td class="es">B · alta mar</td><td>hasta fuerza 8</td><td>hasta 4 m</td><td>2 (60 mn) · 3 (25 mn)</td><td>Patrón de yate (150 mn)</td></tr>
-<tr><td class="es">C · aguas costeras</td><td>hasta fuerza 6</td><td>hasta 2 m</td><td>4 (12 mn) · 5 (5 mn de un abrigo) · 6 (2 mn)</td><td>PER · PNB · licencia de navegación</td></tr>
-<tr><td class="es">D · aguas protegidas</td><td>hasta fuerza 3</td><td>hasta 0,3 m</td><td>7 (puertos, rías, bahías)</td><td>—</td></tr>
+<tr><th>Categoría de diseño (CE)</th><th>Viento máx.</th><th>Ola máx.</th><th>Zona más alejada</th></tr>
+<tr><td class="es">A · oceánica</td><td>más de fuerza 8</td><td>más de 4 m</td><td>1 (sin límite)</td></tr>
+<tr><td class="es">B · alta mar</td><td>hasta fuerza 8</td><td>hasta 4 m</td><td>2 (60 mn)</td></tr>
+<tr><td class="es">C · aguas costeras</td><td>hasta fuerza 6</td><td>hasta 2 m</td><td>4 (12 mn)</td></tr>
+<tr><td class="es">D · aguas protegidas</td><td>hasta fuerza 4</td><td>hasta 0,3 m (ocasionalmente 0,5 m)</td><td>7 (puertos, rías, bahías)</td></tr>
 </table></div>
-<p class="small">La categoría de diseño (Directiva 2013/53/UE) dice qué viento y ola aguanta el barco por cómo está construido; el RD la vincula a las zonas. Un barco sin marcado CE navega en la zona que le corresponda por su equipo, pero nunca con viento u ola por encima de su categoría. El propietario o patrón responde de que el barco pueda hacerse a la mar sin peligro, de no llevar más personas de las autorizadas y de que el equipo esté certificado (RD 701/2016 de equipos marinos: homologación <b>SOLAS</b> o <b>CE</b>; la norma <b>ISO</b> también sirve para homologar algunos equipos).</p>
+<p class="small">La categoría de diseño (Directiva 2013/53/UE) dice qué viento y ola aguanta el barco por cómo está construido; el RD la vincula a las zonas: cada categoría autoriza su zona más alejada y todas las más cercanas (una C puede ir a las zonas 4 a 7). La categoría no tiene que ver con el título del patrón. Un barco sin marcado CE navega en la zona que tenga asignada en su certificado, pero nunca con viento u ola por encima de su categoría. El propietario o patrón responde de que el barco pueda hacerse a la mar sin peligro, de no llevar más personas de las autorizadas y de que el equipo esté certificado (RD 701/2016 de equipos marinos: homologación <b>SOLAS</b> o <b>CE</b>; la norma <b>ISO</b> también sirve para homologar algunos equipos).</p>
 <div class="widget"><div class="eyebrow">Interactivo · elige la zona</div>
 <div class="seg" id="zoneBtns"></div>
 <div class="grid2" style="margin-top:10px;align-items:center"><svg viewBox="0 0 300 180" id="zoneSvg" role="img" aria-label="Distancia de la zona a la costa"></svg><div id="zoneInfo"></div></div></div>
@@ -88,9 +88,9 @@ sections:[
 ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>${z.co||"—"}</td><td>${z.fu||"—"}</td><td>${z.ch}</td></tr>`).join("")}
 </table></div>
 <div class="grid3">
-<div class="panel"><h4>Bengala de mano</h4><p>Luz roja ≈ 1 min. Se ve a unas 4 mn de día y 8 de noche. Se enciende <b>por sotavento</b>, con el brazo extendido y sin mirarla.</p></div>
+<div class="panel"><h4>Bengala de mano</h4><p>Luz roja durante <b>al menos 60 s</b>. Se ve a unas 4 mn de día y 8 de noche. No flota: no se tira al agua. Se enciende <b>por sotavento</b>, con el brazo extendido y sin mirarla.</p></div>
 <div class="panel"><h4>Cohete con paracaídas</h4><p>Sube ≈ 300 m y cae despacio ≈ 40 s. Visible a ≈ 16 mn de noche. Vertical, o a unos 45° si hay nubes bajas.</p></div>
-<div class="panel"><h4>Señal fumígena</h4><p>Humo naranja ≈ 3 min. <b>Solo de día</b>. Se lanza al agua por sotavento.</p></div>
+<div class="panel"><h4>Señal fumígena</h4><p>Humo naranja durante <b>al menos 3 min</b>. <b>Solo de día</b>. Flota: se lanza al agua por sotavento.</p></div>
 <div class="panel"><h4>Chalecos</h4><p>Uno por persona, con silbato y bandas reflectantes. Los automáticos se inflan al contacto con el agua: revisa la pastilla y la botella.</p></div>
 <div class="panel"><h4>Aro salvavidas</h4><p>Con luz y rabiza flotante. Se lanza a barlovento del náufrago para que el viento se lo acerque.</p></div>
 <div class="panel"><h4>Radiobaliza (RLS)</h4><p>Emite en 406 MHz por satélite (Cospas-Sarsat) la identidad y la posición. Las de zafa hidrostática se activan solas al hundirse.</p></div>
@@ -102,29 +102,29 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 <tr><th>Zona</th><th>Chalecos (100 % de las personas)</th><th>Equivale a</th></tr>
 <tr><td>1</td><td><b>275 N</b> + un chaleco adicional</td><td>28,05 kgf</td></tr>
 <tr><td>2–3 (Baleares) · 4 (PER)</td><td><b>150 N</b></td><td>15,3 kgf</td></tr>
-<tr><td>5–6 (PNB)</td><td><b>100 N</b></td><td>10,2 kgf</td></tr>
+<tr><td>5–7</td><td><b>100 N</b></td><td>10,2 kgf</td></tr>
 </table></div>
 <ul>
 <li>Cada chaleco lleva <b>luz</b>; en zonas 4 a 7, si solo se navega de día, se puede prescindir de ella. Homologados (SOLAS o CE, aprobados por la DGMM).</li>
 <li>Los <b>menores</b>, chaleco de su talla, mejor con cinchas por las piernas.</li>
-<li>Deben poner boca arriba a una persona inconsciente en <b>5–10 segundos</b> y mantener la cabeza fuera del agua. La tripulación debe poder ponérselo sola en <b>menos de 1 minuto</b> (SOLAS). Estiba accesible y conocida por todos.</li>
+<li>Deben poner boca arriba a una persona inconsciente en <b>no más de 5 segundos</b> y mantener la cabeza fuera del agua. La tripulación debe poder ponérselo sola en <b>menos de 1 minuto</b> (SOLAS). Estiba accesible y conocida por todos.</li>
 <li>Los <b>hinchables</b> se revisan según el fabricante, en estaciones de servicio autorizadas.</li>
 <li>1 newton ≈ 0,102 kilogramos-fuerza (kilopondio).</li>
 </ul>
 <h3>Arnés de seguridad</h3>
-<p>No es obligatorio, pero es tan importante como el chaleco: el chaleco te mantiene a flote; el arnés evita que caigas al agua o que quedes separado del barco. Cinchas con una hebilla a la que va un cabo con mosquetones (los hay dobles, corto y largo, o integrados en el chaleco o el traje de agua). Se engancha a <b>puntos muy fuertes</b> o a <b>líneas de vida</b> de proa a popa por ambas bandas. Riesgo: ahogarse arrastrado si caes; se evita usando el tramo corto y no estando solo en cubierta. Nunca salir de la bañera solo, o sin avisar al compañero de guardia. Se estiba junto a los chalecos y se pone de noche o con mal tiempo.</p>
+<p>No es obligatorio, pero es tan importante como el chaleco: el chaleco te mantiene a flote; el arnés evita que caigas al agua o que quedes separado del barco. Cinchas con una hebilla a la que va un cabo con mosquetones (los hay dobles, corto y largo, o integrados en el chaleco o el traje de agua). Se engancha a <b>puntos muy fuertes</b> o a <b>líneas de vida</b> de proa a popa por ambas bandas. En el examen también se llama <span class="es">línea de vida</span> al cabo con mosquetón que une el arnés al barco. Riesgo: ahogarse arrastrado si caes; se evita usando el tramo corto y no estando solo en cubierta. Nunca salir de la bañera solo, o sin avisar al compañero de guardia. Se estiba junto a los chalecos y se pone de noche o con mal tiempo.</p>
 <h3>Aros salvavidas</h3>
 <ul>
-<li>Aro o herradura de polietileno <b>naranja</b>, con <b>luz</b> y <b>rabiza</b> flotante de polipropileno de al menos <b>30 m</b> (flota, sirve de asidero y no se enreda en la hélice). Conviene una bobina para que salga sin enredos.</li>
+<li>Aro o herradura de polietileno <b>naranja</b>, con <b>luz</b>, el <b>nombre y la matrícula</b> del barco pintados, y <b>rabiza</b> flotante de polipropileno de al menos <b>30 m</b> (flota, sirve de asidero y no se enreda en la hélice). Conviene una bobina para que salga sin enredos.</li>
 <li>Estibado a <b>popa</b>, con desestiba rápida. La luz es autoadrizable por el peso de las pilas: de noche es la principal guía para el rescate.</li>
 <li>Zonas 1 a 4: un aro con luz y rabiza; en zona 1, además, otro aro sin luz ni rabiza. Zonas 5–6: no obligatorio.</li>
 <li>Útiles: pértiga IOR extensible con bandera, y un respondedor de radar (<b>SART</b>) en el aro, que localiza náufragos y balsas.</li>
 </ul>
 <h3>Balsa salvavidas</h3>
-<p>Obligatoria en <b>zonas 1, 2 y 3</b>, para todas las personas autorizadas a bordo; sus datos figuran en el certificado de navegabilidad. Revisión según el fabricante (barcos sin fines lucrativos, lista 7.ª) o cada <b>24 meses</b> como máximo (uso comercial, lista 6.ª); la primera, siempre en una estación autorizada.</p>
+<p>Obligatoria en <b>zonas 1, 2 y 3</b>, con capacidad para el total de las personas a bordo; sus datos figuran en el certificado de navegabilidad. Revisión según el fabricante (barcos sin fines lucrativos, lista 7.ª) o cada <b>24 meses</b> como máximo (uso comercial, lista 6.ª); la primera, siempre en una estación autorizada.</p>
 <div class="grid2">
-<div class="panel"><h4>Equipo</h4><ul><li>Luz de litio (≈12 h)</li><li>Doble cámara de flotación y doble fondo aislante</li><li>Bolsas estabilizadoras (evitan el vuelco)</li><li>Ancla flotante</li><li>Escalera y rampa de acceso</li><li>Disparo: tú haces el 10 % y el gas el 90 %; puede dispararla un niño</li><li>Temperatura de hinchado adecuada a la zona</li></ul></div>
-<div class="panel"><h4>Prestaciones</h4><ul><li>Rampa que aguanta 100 kg; escala con el peldaño inferior a ≥0,40 m bajo la flotación</li><li>Una persona puede adrizarla volcada</li><li>Remolcable a 3 nudos con carga completa</li><li>30 días a la intemperie</li><li>Toldo automático; dos entradas si es de más de 8 personas</li><li>Recoge agua de lluvia; soporte para respondedor de radar a 1 m</li><li>Si falla una cámara, el resto mantiene a flote a todos (75 kg por persona)</li><li>Se hincha en ≤1 min a 18–20 °C</li><li>Capacidad mínima: 4 personas (ISO) o 6 (SOLAS)</li></ul></div>
+<div class="panel"><h4>Qué la hace segura</h4><ul><li>Dos cámaras de flotación independientes: si una se pincha, la otra sigue manteniendo a flote a todos.</li><li>Bolsas estabilizadoras debajo, que se llenan de agua y evitan que el viento la vuelque.</li><li>Fondo aislante doble contra el frío del agua.</li><li>Toldo que se monta solo, con luz exterior para que te encuentren de noche.</li><li>Ancla flotante para frenar la deriva y mantenerla cerca del lugar del naufragio.</li></ul></div>
+<div class="panel"><h4>Lo que debe aguantar</h4><ul><li>Hincharse en un minuto o menos con temperatura templada (con frío tarda más: elige la adecuada a tu zona).</li><li>Que una sola persona la adrice si sale volcada.</li><li>Ser remolcada llena a unos 3 nudos.</li><li>Una rampa y una escala para subir desde el agua sin ayuda.</li><li>Capacidad mínima: 4 personas (ISO) o 6 (SOLAS).</li></ul></div>
 </div>`],
 ["balsauso","Balsa: estiba, lanzamiento y adrizado",`
 <ul>
@@ -141,19 +141,15 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 <li>Cortar la tira de unión con el <b>cuchillo</b> antes de que el barco se hunda, recoger a quien esté en el agua y alejarse.</li>
 </ol>
 <p><span class="es">Adrizado</span>: si se abre invertida, una sola persona puede darle la vuelta. Se sube por <b>sotavento</b> con los pies sobre la <b>botella de inflado</b> (el punto más pesado), agarrada a las cinchas de adrizado, de cara al viento, y se deja caer hacia atrás; el resto ayuda desde barlovento.</p>
-<div class="tablewrap"><table>
-<tr><th>Zona</th><th>Balsa (100 % de las personas)</th><th>Paquete de emergencia</th></tr>
-<tr><td>1</td><td>SOLAS o equivalente</td><td><b>SOLAS A</b>: más de 60 mn, socorro en más de 24 h. Con comida (10.000 kJ por persona), agua (1,5 L por persona) y kit de pesca.</td></tr>
-<tr><td>2–3</td><td>SOLAS, equivalente o ISO 9650</td><td><b>SOLAS B</b>: menos de 60 mn, socorro en menos de 24 h. <b>Sin agua, comida ni kit de pesca.</b></td></tr>
-<tr><td>4–6</td><td>No obligatoria</td><td>—</td></tr>
-</table></div>
-<p class="small">El kit incluye, entre otras cosas: manual, tabla de señales de salvamento, botiquín, pastillas y bolsas para el mareo, bote de humo, bengalas, cohetes, ayuda térmica, reflector de radar, linterna estanca, remos flotantes, espejo de señales, kit de reparación, achicador, cuchillo, esponja, silbato, inflador, ancla de capa y anilla de rescate con cabo.</p>`],
+<p><b>Qué balsa</b>: el RD 339/2021 solo exige, en zonas 1–3, una balsa <b>ISO 9650</b> o equivalente homologada por la DGMM, para todas las personas a bordo. El <b>paquete de emergencia</b> se elige según el tiempo que puedas tardar en ser rescatado: para <b>más de 24 h</b>, con agua y raciones (lo que se llamaba «SOLAS A»); para <b>menos de 24 h</b>, sin ellas («SOLAS B»). La antigua tabla que asignaba A o B por zonas era de la Orden FOM/1144/2003, ya derogada.</p>
+<p class="small">Dentro, lo básico para aguantar y hacerse ver: señales pirotécnicas, espejo de señales, linterna, silbato, achicador y esponjas, kit de reparación e inflador, cuchillo de punta roma, aro con cabo para recoger a alguien, remos, botiquín, pastillas para el mareo y las instrucciones de supervivencia.</p>`],
 ["equipo","Pirotecnia, material náutico, extintores y achique",`
 <h3>Señales pirotécnicas</h3>
 <ul>
-<li>Solo en emergencia. Siempre hacia <b>sotavento</b>, con el brazo por fuera del barco y nunca hacia una persona. Caducadas no sirven. Estiba en lugar seco, accesible y lejos del calor. Homologadas según el <b>RD 809/1999</b>. Conviene haber simulado su uso.</li>
+<li>Solo en emergencia. Siempre hacia <b>sotavento</b>, con el brazo por fuera del barco y nunca hacia una persona. Caducadas no sirven. Estiba en lugar seco, accesible y lejos del calor. Homologadas conforme al <b>RD 701/2016</b> de equipos marinos (marca del timón). Conviene haber simulado su uso. Si una no se enciende, mantenla sujeta y apuntando lejos un rato, por si tiene retardo.</li>
 <li>No dispararlas precipitadamente: primero asegúrate de que te pueden ver y decide entre cohete y bengala según distancia y condiciones.</li>
 <li><b>Cohete con paracaídas</b>: de noche se ve a 8–16 mn, sube unos 300 m y dura unos 40 s. <b>Bengala de mano</b>: unas 8 mn de noche y 4 de día, dura 60 s. <b>Fumígena flotante</b>: solo de día; se lanza al agua, humo naranja al menos <b>3 minutos</b>, sin llama, y sigue humeando tras 10 s sumergida a 10 cm.</li>
+<li>De día con sol, además, el <b>espejo de señales</b> (en el examen, <span class="es">heliógrafo</span>) para hacerse ver por reflejo.</li>
 </ul>
 <p><b>Luces</b>: en zonas 4–7 y navegando solo de día, con eslora total &lt;12 m se admiten luces no homologadas visibles a 1 mn; con eslora &lt;7 m se puede llevar en su lugar una linterna de luz blanca.</p>
 <h3>Material náutico por zonas</h3>
@@ -163,15 +159,17 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 <tr><td class="es">Compás de marcaciones</td><td>1–2</td><td></td></tr>
 <tr><td class="es">Sextante, cronómetro, diario de navegación</td><td>1</td><td></td></tr>
 <tr><td class="es">Cartas y accesorios</td><td>1–4</td><td>Cartas y portulanos, regla, compás de puntas; derrotero, libro de faros y anuario de mareas (en aguas atlánticas)</td></tr>
-<tr><td class="es">Manuales náuticos</td><td>1</td><td>Manual SMM, nomenclátor de costeras, Código internacional de señales, libro de radioseñales</td></tr>
+<tr><td class="es">Publicaciones náuticas</td><td>1–4</td><td>Manual SMM, nomenclátor de costeras, Código internacional de señales, libro de radioseñales</td></tr>
 <tr><td class="es">Tabla de señales de salvamento</td><td>1–7</td><td></td></tr>
 <tr><td class="es">Bocina de niebla</td><td>1–7</td><td>Manual o de gas (con recambio); ≥20 m de eslora, también campana de ≥200 mm</td></tr>
 <tr><td class="es">Prismáticos</td><td>1–4</td><td></td></tr>
-<tr><td class="es">Barómetro · pabellón nacional · linterna estanca</td><td>1–2</td><td></td></tr>
-<tr><td class="es">Código de banderas</td><td>1–7</td><td></td></tr>
+<tr><td class="es">Barómetro</td><td>1–2</td><td></td></tr>
+<tr><td class="es">Pabellón nacional · linterna estanca con pilas de respeto</td><td>1–7</td><td></td></tr>
+<tr><td class="es">Juego de banderas (mín. C y N)</td><td>1–2</td><td></td></tr>
+<tr><td class="es">Tabla de banderas de señales</td><td>1–7</td><td></td></tr>
 <tr><td class="es">Reflector de radar</td><td>1–7</td><td>En cascos no metálicos</td></tr>
-<tr><td class="es">Baldes contra incendios</td><td>2 en zonas 1–3 · 1 en 4–6</td><td>3 en zonas 1–2 si eslora &gt;20 m</td></tr>
 </table></div>
+<p class="small">Excepción: los barcos de categoría A o B con puesto de gobierno cerrado llevan compás, cartas, publicaciones y prismáticos también en las zonas 5 a 7 (RD 339/2021, art. 12).</p>
 <p><b>Material de armamento</b> (todas las zonas): <b>caña de emergencia</b> (veleros y barcos con intraborda), al menos <b>dos estachas</b> de amarre, <b>bichero</b>, remo con dispositivo de boga o un par de zaguales si mide menos de 8 m (no obligatorio pero muy recomendable), inflador y kit de pinchazos en neumáticas y semirrígidas. <b>Botiquín</b> tipo «balsas de salvamento» en zonas 1–4 (RD 258/1999), con su <b>Guía sanitaria</b>.</p>
 <h3>Combustibles</h3>
 <div class="tablewrap"><table>
@@ -182,24 +180,24 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 </table></div>
 <h3>Extintores</h3>
 <ul>
-<li>Al alcance de la mano, lejos de posibles focos, y toda la tripulación sabe dónde están y cómo se usan. Los de <b>polvo seco</b> son polivalentes (todo menos metales). Con instalación eléctrica de más de 50 V, uno apto para fuego eléctrico (CO₂ o polvo). Con motores de GLP, uno apto para gases.</li>
-<li>Homologados por la DGMM o con la <b>marca del timón</b> (RD 809/1999). Al menos 2 kg de agente. <b>Revisión anual</b> por empresa autorizada (con tarjeta), <b>retimbrado a los 5, 10 y 15 años</b> y vida útil de <b>20 años</b>.</li>
-<li>No obligatorio en fuerabordas de menos de 20 kW (27,2 CV) en zonas 6 y 7.</li>
-<li><b>Uso</b>: quitar el seguro al llegar al fuego; extintor <b>vertical</b>; apuntar a la <b>base de las llamas</b>, de abajo arriba, sin acercarse a menos de unos 3 m. Dura alrededor de <b>1 minuto</b>: dosificarlo.</li>
+<li>Al alcance de la mano, lejos de posibles focos, y toda la tripulación sabe dónde están y cómo se usan. El de <b>polvo ABC</b> (polivalente) sirve para casi todo salvo metales; el polvo convencional, no. Con instalación eléctrica de más de 50 V, uno apto para fuego eléctrico (CO₂ o polvo). Con motores de GLP, uno apto para gases.</li>
+<li>Certificados conforme al <b>RD 701/2016</b> de equipos marinos (<b>marca del timón</b>). Al menos uno al alcance del puesto de gobierno principal. <b>Revisión anual</b> por empresa autorizada (con tarjeta), <b>retimbrado a los 5, 10 y 15 años</b> y vida útil de <b>20 años</b>.</li>
+<li>Fueraborda de hasta 25 kW (34 CV): no se exige extintor por potencia, en ninguna zona. Con sistema fijo de extinción en el motor basta un 34B cerca del compartimento.</li>
+<li><b>Uso</b>: quitar el seguro al llegar al fuego; extintor <b>vertical</b>; apuntar a la <b>base de las llamas</b>, de abajo arriba, sin acercarse a menos de unos 3 m. Un extintor portátil se vacía en <b>muy pocos segundos</b> (unos 10–15 s): dosifícalo con descargas cortas.</li>
 </ul>
 <div class="grid2">
 <div class="panel"><h4>Según eslora</h4><ul><li>Cabina cerrada y &lt;10 m: 1 de 34B</li><li>10–15 m: 1 de 34B</li><li>15–20 m: 2 de 34B</li><li>20–24 m: 3 de 34B</li></ul></div>
-<div class="panel"><h4>Según potencia</h4><ul><li>≤25 kW (36 CV): 1 de 34B (no en fueraborda)</li><li>25–220 kW: 1 de 34B</li><li>&gt;220 kW: capacidad total B = 0,3 × kW (250 kW → 75B → 3 de 34B)</li><li>1 kW = 1,36 CV. 21B ≈ 2 kg de polvo; 34B ≈ 3 kg de polvo o 5 kg de CO₂; 55B ≈ 4 kg de polvo</li></ul></div>
+<div class="panel"><h4>Según potencia</h4><ul><li>≤25 kW (34 CV): 1 de 34B (no en fueraborda)</li><li>25–220 kW: 1 de 34B</li><li>&gt;220 kW: capacidad total B = 0,3 × kW (250 kW → 75B → 3 de 34B)</li><li>1 kW = 1,36 CV. La eficacia (34B, 55B…) viene en la etiqueta del extintor: mírala ahí, no por los kilos.</li></ul></div>
 </div>
 <p class="small">Barcos con marcado CE: lo que diga el manual del fabricante (que pueden pedirte). Sin marcado CE o con uso comercial: como mínimo las tablas. Sin CE y con motores de gasolina o GLP: <b>sistema fijo</b> de extinción en el compartimento del motor. Con instalación de gas en el interior: <b>detector de gases</b> con alarma luminosa y sonora. Compartimentos de gasolina sin CE: ventilación según norma; si el arranque es eléctrico, <b>forzada</b>, con una placa junto al arranque que recuerde <b>ventilar 4 minutos</b>. Los depósitos de gasolina no forman parte del casco y van protegidos del fuego.</p>
 <h3>Achique</h3>
 <div class="tablewrap"><table>
 <tr><th>Zona</th><th>Bomba del motor u otra fuente</th><th>Bomba manual o eléctrica</th><th>Baldes</th></tr>
-<tr><td>1, 2, 3</td><td>1</td><td>1</td><td>2 (&gt;5 L)</td></tr>
-<tr><td>4, 5, 6</td><td>—</td><td>1</td><td>1 (&gt;5 L)</td></tr>
+<tr><td>1, 2, 3</td><td>1</td><td>1</td><td>2 (≥5 L)</td></tr>
+<tr><td>4, 5, 6</td><td>—</td><td>1</td><td>1 (≥5 L)</td></tr>
 <tr><td>7</td><td>—</td><td>1</td><td>— (≤6 m con cámaras: un achicador de 2 L)</td></tr>
 </table></div>
-<p class="small">Veleros en zonas 1–6: al menos una bomba <b>manual y fija</b>, manejable desde la bañera con todo cerrado. Capacidad mínima (a ≥10 kPa): ≤6 m, 10 L/min; 6–12 m, 15 L/min; ≥12 m, 30 L/min; las manuales, con 45 emboladas por minuto. <b>Sanciones</b> (RD 339/2021): según eslora (hasta 7,5 m, 7,5–12 m, más de 12 m), desde 100 € por cada chaleco sin luz hasta 3.000 € por no llevar sistema fijo de extinción, detección de gases o ventilación.</p>`],
+<p class="small">Los <b>baldes</b> sirven para achicar y para apagar fuegos: el examen los llama «baldes contra incendios» (2 en zonas 1–3, 1 en zonas 4–6). Veleros en zonas 1–6: al menos una bomba <b>manual y fija</b>, manejable desde la bañera con todo cerrado. Capacidad mínima (a ≥10 kPa): ≤6 m, 10 L/min; 6–12 m, 15 L/min; ≥12 m, 30 L/min; las manuales, con 45 emboladas por minuto. <b>Sanciones</b> (RD 339/2021, art. 25): van por cada elemento que falte y crecen con la eslora. Por ejemplo, 200–250 € por cada chaleco que falte y 100–150 € por cada luz de chaleco; sin detector de gases, 300–400 €; sin sistema fijo de extinción o sin ventilación, de 500–600 € (hasta 7,5 m) a 2.500–3.000 € (12 m o más).</p>`],
 ["maltiempo","Mal tiempo y tormentas",`
 <figure><svg viewBox="0 0 600 190" role="img" aria-label="Capear y correr el temporal">
 <defs><marker id="wv" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--sea)"/></marker></defs>
@@ -219,11 +217,11 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 </g></svg></figure>
 <ul>
 <li>Si el parte anuncia mal tiempo, la mejor decisión es <b>no salir</b>.</li>
-<li><span class="es">Capear</span>: aguantar el temporal amurado a la mar, por la proa ligeramente abierta (1–2 cuartas). A motor, con poca pero suficiente máquina para gobernar: los pantocazos son más suaves y se embarca menos agua. A vela, con la <b>mayor de capa</b>, amurado al viento y la ola, abatiendo sin avanzar; un velero solo capea si mar y viento le impiden avanzar con seguridad hacia donde quiere.</li>
+<li><span class="es">Capear</span>: aguantar el temporal recibiendo la mar <b>por la amura</b> (la proa abierta 1–2 cuartas). A motor, con poca pero suficiente máquina para gobernar: los pantocazos son más suaves y se embarca menos agua. A vela, con la <b>mayor de capa</b>, amurado al viento y la ola, abatiendo sin avanzar; un velero solo capea si mar y viento le impiden avanzar con seguridad hacia donde quiere.</li>
 <li><span class="es">Correr el temporal</span>: cuando ya no se puede mantener la proa a la mar, navegar de <b>aleta o popa</b>, avanzando con el oleaje y el viento. Hay riesgo de que el barco <b>se atraviese</b>: evitar las <b>guiñadas</b> y, si hace falta, largar cabos por la popa para frenarlo.</li>
 <li><b>Nunca atravesarse a la mar</b>: es la máxima exposición. Olas de temporal de 4 m o más rompiendo en el costado pueden volcar el barco. Para dar la vuelta y poner la popa al temporal, hacerlo lo más rápido posible y aprovechando una <b>recalmada</b>.</li>
-<li><span class="es">Ancla de capa</span>: saco de lona troncocónico con un aro de refuerzo (flotador arriba y lastre abajo para que quede vertical y sumergido), cuatro <b>pernadas</b> que acaban en una gaza para el cabo y una abertura en el vértice por donde sale el agua. Frena el barco con la proa o la popa a la mar y evita que se atraviese.</li>
-<li><span class="es">Estiba y trinca a son de mar</span>: <b>estiba</b> es colocar ordenadamente enseres y víveres. Con mal tiempo, buscando la máxima estabilidad transversal y longitudinal, todo bien <b>trincado</b> (atado) y sin dejar cosas «empachadas» (que haya que mover otras para sacarlas). «A son de mar» = estibar, trincar y <b>arranchar</b> (limpiar y ordenar) con criterio.</li>
+<li><span class="es">Ancla de capa</span> (o flotante): un cono de lona que se arrastra sumergido, abierto por los dos extremos para que el agua pase y frene. Largada por la proa o por la popa, mantiene el barco alineado con la mar y evita que se atraviese.</li>
+<li><span class="es">Estiba y trinca a son de mar</span>: <b>estiba</b> es colocar ordenadamente enseres y víveres. Con mal tiempo, buscando la máxima estabilidad transversal y longitudinal, todo bien <b>trincado</b> (atado) y sin dejar cosas «empachadas» (que haya que mover otras para sacarlas). <b>Arranchar</b> es ordenar y recoger; «arranchar a son de mar», como lo pregunta el examen, es <b>estibar y trincar</b> todo lo que se pueda mover.</li>
 <li><b>Aberturas</b>: cerrar herméticamente portillos, escotillas y lumbreras (las de la sala de máquinas, según el tiempo, porque ventilan gases). Manguerotes con la boca a sotavento o directamente tapados (<b>censurados</b>). <b>Grifos de fondo cerrados</b> salvo los que estén trabajando (refrigeración del motor): aseos, fregaderos y achiques, cerrados.</li>
 <li><span class="es">Derrota</span>: ruta para ir de un lugar a otro. Trazarla antes de zarpar, analizando peligros y distancia a la costa, dándoles resguardo y teniendo en cuenta corriente y viento.</li>
 <li><b>Costa a sotavento</b>: evitarla. Si una avería te deja a la deriva hacia ella, orienta el barco para abatir menos (con bichero, remos, aletas…), fondea aunque el ancla no toque fondo para aproarte y frenar el abatimiento esperando que agarre, y pide auxilio por radio antes de que sea tarde.</li>
@@ -234,18 +232,19 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 <p>La <b>visibilidad reducida</b> la causan niebla, lluvia, granizo o tormentas de arena. La <b>noche no</b> es visibilidad reducida, aunque es un agravante porque no se ven los perfiles de la costa. Con niebla la humedad es total, la procedencia de los sonidos se distorsiona y, sin radar, la tensión es máxima: es el <b>enemigo número uno</b> del marino.</p>
 <div class="grid2">
 <div class="panel"><h4>Con niebla</h4><ul><li>El mayor peligro es el <b>abordaje</b>, y el barco de recreo tiene las de perder.</li><li>Luces de navegación, señales fónicas reglamentarias, radar si lo hay.</li><li>Extremar la vigilancia y <b>reducir la velocidad</b>.</li><li>Al verla venir, asegurar la situación y trazar una derrota lejos de la costa y los peligros.</li><li>Suele pegarse a la costa y altera el color de las luces y la dirección de los sonidos.</li></ul></div>
-<div class="panel"><h4>De noche</h4><ul><li>Vigilancia de los 360° del horizonte cada <b>≈5 minutos</b>: un mercante a 15 nudos visto a unas 5 mn puede estar encima en unos 15 minutos.</li><li>Guardia con <b>arnés</b>; no salir de la bañera sin estar atado y sin otro tripulante presente.</li><li>No dormirse; maniobra clara (cabos ordenados y sin cocas).</li><li>Navegación precisa, sabiendo siempre dónde estás.</li><li>Si un buque en rumbo de colisión no cambia su rumbo, llamarle por el <b>canal 16</b>.</li></ul></div>
+<div class="panel"><h4>De noche</h4><ul><li>Vigilancia de los 360° del horizonte cada <b>≈5 minutos</b>: un mercante a 15 nudos visto a unas 5 mn puede estar encima en unos 20 minutos, y antes si tú también vas hacia él.</li><li>Guardia con <b>arnés</b>; no salir de la bañera sin estar atado y sin otro tripulante presente.</li><li>No dormirse; maniobra clara (cabos ordenados y sin cocas).</li><li>Navegación precisa, sabiendo siempre dónde estás.</li><li>Si un buque en rumbo de colisión no cambia su rumbo, llamarle por el <b>canal 16</b>.</li></ul></div>
 </div>
-<p><span class="es">Reflector de radar</span>: en lo más alto posible, da buen eco en los radares de otros barcos. Según el manual, obligatorio en barcos de casco <b>no metálico</b> en zonas 1 a 4, y muy aconsejable en todos. El clásico son tres láminas metálicas perpendiculares (ocho triedros); hoy los hay cilíndricos, igual de eficaces.</p>
+<p><span class="es">Reflector de radar</span>: en lo más alto posible, da buen eco en los radares de otros barcos. Obligatorio en <b>todas las zonas (1 a 7)</b> si el casco no es metálico (madera, fibra), según el RD 339/2021. El clásico son tres láminas metálicas perpendiculares (ocho triedros); hoy los hay cilíndricos, igual de eficaces.</p>
 <p><b>Tráfico marítimo</b>: se concentra en recaladas, entradas de puertos, canales, estrechos y cabos. Mantenerse lejos de las rutas, evitar los <b>dispositivos de separación de tráfico</b> usando la zona de navegación costera, vigilar los 360° y cumplir el RIPA sabiendo que tienes las de perder.</p>
 <h3>Aguas someras</h3>
-<p>Aguas poco profundas en las que puedes varar sin querer. Técnicamente, cuando la profundidad es <b>menor que la mitad de la longitud de la ola</b>. El barco «se sienta» (asentamiento), gobierna peor y aumenta su calado efectivo.</p>
+<p>Aguas <b>poco profundas, en las que podemos varar</b>; a menudo se ve el fondo. (En oceanografía se dice que son someras cuando la profundidad es menor que la mitad de la longitud de la ola.) El barco «se sienta» (asentamiento), gobierna peor y aumenta su calado efectivo.</p>
 <ol>
 <li>Reducir la velocidad, más cuanto menos fondo.</li>
 <li>Estudiar la carta y localizar bajos y piedras que velan.</li>
 <li>Sonda encendida y un tripulante «cantando» las profundidades.</li>
 <li>Marcar en la carta un <b>veril de seguridad</b> que no se cruce, y demoras de seguridad.</li>
 <li>Tener lista la maniobra de fondeo.</li>
+<li>Situarse en la carta con más frecuencia y conocer la tendencia de la marea (si sube o baja).</li>
 <li>Un vigía en lo más alto (el palo en un velero) buscando bajos, rompientes o cambios de color del agua.</li>
 </ol>`],
 ["mob","Hombre al agua",`
@@ -264,11 +263,11 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 <li><b>Dar la voz</b> «¡hombre al agua por estribor/babor!», lanzar el <b>aro</b>, poner a alguien de <b>vigía</b> señalándolo sin perderlo de vista y pulsar <b>MOB</b> en el GPS.</li>
 <li>Meter el timón <b>a la banda por la que cayó</b>: así la popa y la hélice se separan del náufrago.</li>
 <li><b>Anderson</b>: mantener el timón a esa banda y describir un giro de unos <b>270°</b> hasta tenerlo por la proa. Es la más rápida; se usa cuando se le ve.</li>
-<li><b>Boutakow</b> (o Williamson): timón a la banda de caída hasta caer <b>unos 60–70°</b>, después todo a la banda contraria hasta llegar al <b>rumbo opuesto</b>. Se vuelve por la propia estela: sirve de noche o con mala visibilidad.</li>
+<li><b>Boutakow</b> (o Williamson): timón a la banda de caída hasta caer <b>unos 70°</b>, después todo a la banda contraria hasta llegar al <b>rumbo opuesto</b>. Se vuelve por la propia estela: sirve de noche, con mala visibilidad o si no sabes cuándo cayó. En el examen, Boutakow y Williamson aparecen a veces como opciones distintas.</li>
 <li>Si le ves, <b>para el barco</b> enseguida (un barco de recreo maniobra bien) y acércate con poca arrancada, recibiendo el viento por la amura y quedando <b>a barlovento</b> del náufrago: el barco no se aleja y le protege con el casco. Luego te dejas caer hasta él. Valora si con mucha mar la aproximación por barlovento es peligrosa.</li>
-<li>Si no se puede maniobrar enseguida, anota <b>posición y hora</b>. Si no se le recupera casi sobre la marcha: <b>alerta LSD en el canal 70</b> con el código <b>110 «Man over board»</b> o llamada de urgencia <b>PAN PAN</b>.</li>
+<li>Si no se puede maniobrar enseguida, anota <b>posición y hora</b>. Si no se le recupera casi sobre la marcha: <b>alerta LSD en el canal 70</b> con el código <b>110 «Man overboard»</b> o llamada de urgencia <b>PAN PAN</b>.</li>
 <li>La tecla <b>MOB</b> del GNSS memoriza posición, fecha y hora; volviendo a pulsarla da rumbo y distancia a ese punto. El <b>respondedor de radar</b> lanzado en los primeros segundos es de los apoyos más fiables.</li>
-<li>Si no se le ve, a partir de la posición inicial: <b>espiral cuadrada</b> (cuadrados concéntricos desde el datum; precisa, para áreas pequeñas) o <b>exploración por sectores</b> (tramos iguales de ≈1 mn, giros de <b>120° a estribor</b>; al acabar, se gira el primer sector <b>30°</b> a estribor y se repite; cuando se sabe más o menos dónde está).</li>
+<li>Si no se le ve, a partir de la posición inicial: <b>espiral cuadrada</b> (desde el datum, tramos cada vez más largos virando <b>90° a estribor</b>; precisa, para áreas pequeñas) o <b>exploración por sectores</b> (tramos iguales de ≈1 mn, giros de <b>120° a estribor</b>; al acabar, se gira el primer sector <b>30°</b> a estribor y se repite; cuando se sabe más o menos dónde está).</li>
 <li><b>Recogida</b>: con mucha mar, largar cabos para que se agarre; escala en la banda o la de baño. Si está inconsciente, se tira otro tripulante bien equipado. En un velero, un aparejo de poleas en una driza es lo mejor para izarlo.</li>
 </ol>
 <h3>Hipotermia y reanimación</h3>
@@ -280,15 +279,15 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 <li>Influyen la temperatura del agua, el viento, la corpulencia, la edad y la obesidad. <b>Moverse en el agua hace perder calor.</b></li>
 <li>Hipotermia por debajo de <b>35 °C</b>: cansancio, falta de coordinación, aturdimiento, habla torpe, desorientación. Bajo <b>31 °C</b>, pérdida de conocimiento, pupilas dilatadas, pulso débil e irregular. Bajo <b>30 °C</b>, difícil saber si está vivo.</li>
 <li>Con ≤34 °C y síntomas: comprobar pulso y pupilas, respiración artificial y, sin pulso, masaje cardíaco.</li>
-<li><b>Si respira</b>: abrigarlo, ponerlo a resguardo y en <b>posición lateral</b>, calor (botellas de agua, toallas calientes) en <b>cuello, ingles y axilas</b>, bebidas calientes sin alcohol, y vigilarlo.</li>
-<li><b>Si no respira</b> ni da signos de vida: avisar al <b>Radiomédico</b> (913 103 475), a Salvamento (900 202 202) o al 112, e iniciar <b>RCP</b>: <b>30 compresiones y 2 insuflaciones</b>, a <b>100 compresiones por minuto</b>, manos entrelazadas en el centro del pecho y brazos rectos. Si eres el único o dudas, solo masaje. Para el boca a boca: cabeza hacia atrás, tapar la nariz, sujetar la mandíbula. Hasta que llegue ayuda o haya signos de vida, unos 30–40 min (más si hay hipotermia).</li>
+<li><b>Si respira</b>: abrigarlo, ponerlo a resguardo y en <b>posición lateral</b>, calor (botellas de agua, toallas calientes) en <b>cuello, ingles y axilas</b>, y, si está consciente, <b>bebidas calientes y azucaradas</b>, nunca alcohol. Vigilarlo.</li>
+<li><b>Si no respira</b> ni da signos de vida: avisar al <b>Radiomédico</b> (913 103 475), a Salvamento (900 202 202) o al 112, e iniciar <b>RCP</b>: <b>30 compresiones y 2 insuflaciones</b>, a <b>100–120 compresiones por minuto</b>, hundiendo el pecho 5–6 cm, manos entrelazadas en el centro del pecho y brazos rectos. Si eres el único o dudas, solo masaje. Para el boca a boca: cabeza hacia atrás, tapar la nariz, sujetar la mandíbula. <b>No interrumpir</b> hasta que se recupere o llegue ayuda; si sois varios, relevaos para no agotaros.</li>
 </ul>
 <div class="note"><b>Ojo.</b> El manual habla de calentar al náufrago «friccionándole». Las pautas actuales de primeros auxilios desaconsejan frotar las extremidades de una persona con hipotermia: mejor quitarle la ropa mojada y calentar el tronco poco a poco.</div>`],
 ["remolque","Remolque y auxilio",`
 <p><span class="es">Remolque</span>: la línea de cabo que une remolcador y remolcado. Se pide por cualquier avería de gobierno o máquina que impida seguir el rumbo.</p>
 <ul>
 <li><b>Cabo</b>: fibra sintética; las amarras van bien por su elasticidad, que absorbe los <b>estrechonazos</b> (tirones), el principal problema. También ayudan un ramal de cadena bajo el agua, un remolque muy largo o un ancla en el centro del remolque. Mena y puntos de fijación, con resistencia adecuada.</li>
-<li><b>Longitud</b>: según la mar, para que los dos barcos estén <b>a la vez en la cresta o en el seno</b> de la ola.</li>
+<li><b>Longitud</b>: cuanto <b>peor la mar, más largo</b>, para que los dos barcos estén a la vez en la cresta o en el seno de la ola.</li>
 <li><b>Aproximación</b>: el que da la guía, sea remolcador o remolcado, se pone <b>a barlovento</b> para que el viento acerque el cabo. Si cuesta, se ata una boya al extremo y se describe un semicírculo a barlovento del remolcado largando cabo.</li>
 <li><b>Fijación</b>: en puntos muy fuertes de <b>proa del remolcado</b> (cornamusas), guiado por los guía-cabos para que tire desde la crujía. El remolcador lo fija a <b>popa</b>, con un aparejo que salve las hélices si son exteriores, tirando por su eje longitudinal.</li>
 <li><b>Inicio y fin</b>: templar a muy baja velocidad y subir revoluciones poco a poco; al parar, igual de progresivo, para que no quede seno flojo que se enrede en la hélice ni se aborde al remolcado.</li>

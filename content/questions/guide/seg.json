@@ -2,18 +2,23 @@
   {
     "id": "g-0017",
     "topic": "seg",
-    "q": "Para romper el sincronismo de los balances es preciso variar…",
-    "options": ["El rumbo o la velocidad", "El reparto de pesos", "El asiento", "La potencia de la radio"],
+    "q": "Para romper el sincronismo de los balances (transversal) lo más eficaz es…",
+    "options": [
+      "Cambiar el rumbo",
+      "Cambiar el rumbo o la velocidad",
+      "Cambiar el reparto de pesos",
+      "Reducir la velocidad"
+    ],
     "answer": 0,
-    "explanation": "Así cambia el período de encuentro con la ola."
+    "explanation": "El balance depende de cómo te llega la ola por el costado: cambiando el rumbo cambias el periodo de encuentro. La velocidad es para la cabezada. Así lo puntúa el examen (gva-0321)."
   },
   {
     "id": "g-0018",
     "topic": "seg",
     "q": "La maniobra de poner popa a la mar hasta que pase el temporal se denomina…",
-    "options": ["Capear", "Correr el temporal", "Pairear", "Sotaventar"],
+    "options": ["Capear", "Correr el temporal", "Pairear", "Fondear"],
     "answer": 1,
-    "explanation": "Capear es proa a la mar."
+    "explanation": "Correr el temporal: la mar por la aleta o la popa. Capear es con la mar por la amura."
   },
   {
     "id": "g-0019",
@@ -86,7 +91,7 @@
       "Iguale la eslora del remolcado"
     ],
     "answer": 1,
-    "explanation": "Larga y con catenaria, en fase con la ola."
+    "explanation": "Cuanto peor la mar, más largo: así los dos barcos suben y bajan a la vez y se evitan los estrechonazos."
   },
   {
     "id": "g-0025",
@@ -131,10 +136,10 @@
   {
     "id": "g-0142",
     "topic": "seg",
-    "q": "La maniobra de recibir el temporal por la proa con poca máquina se llama…",
+    "q": "La maniobra de recibir la mar por la amura con poca máquina, aguantando el temporal, se llama…",
     "options": ["Correr el temporal", "Capear", "Fondear", "Pairear"],
     "answer": 1,
-    "explanation": "Capear: proa a la mar, 1–2 cuartas abierta."
+    "explanation": "Capear: la mar por la amura (proa abierta 1–2 cuartas) y la máquina justa para gobernar. Correr el temporal es con la mar por la aleta o la popa."
   },
   {
     "id": "g-0143",
@@ -179,20 +184,20 @@
     "q": "La maniobra de hombre al agua que permite volver por la propia estela, útil de noche, es la…",
     "options": ["Anderson", "Boutakow (Williamson)", "Ciaboga", "Capear"],
     "answer": 1,
-    "explanation": "Se vuelve al rumbo opuesto sobre la estela."
+    "explanation": "Se vuelve al rumbo opuesto sobre la propia estela. Ojo: en algunos exámenes Boutakow y Williamson aparecen como opciones distintas."
   },
   {
     "id": "g-0148",
     "topic": "seg",
-    "q": "Al recoger al náufrago con el barco, conviene tenerlo…",
+    "q": "Para recoger a un náufrago que se ve, el barco se aproxima…",
     "options": [
-      "Por barlovento, con motor avante",
-      "Por sotavento, con el motor en punto muerto",
-      "Por la popa",
-      "Por la proa a toda máquina"
+      "Por barlovento del náufrago, con poca arrancada y el motor en punto muerto al llegar",
+      "Por sotavento del náufrago, con máquina avante",
+      "Por la popa del náufrago, dando atrás",
+      "Con la mar de través y a toda máquina"
     ],
-    "answer": 1,
-    "explanation": "Socaire y nada de hélice cerca."
+    "answer": 0,
+    "explanation": "El barco queda a barlovento: le da socaire con el casco y el viento lo acerca hacia él. Nunca la hélice girando cerca del náufrago. Así lo pregunta el examen (gva-0919)."
   },
   {
     "id": "g-0149",
@@ -271,7 +276,7 @@
       "Se navega a vela"
     ],
     "answer": 0,
-    "explanation": "Se rompe cambiando rumbo o velocidad."
+    "explanation": "El sincronismo transversal (balance) se rompe cambiando el rumbo; el longitudinal (cabezada), cambiando la velocidad."
   },
   {
     "id": "g-0304",
@@ -318,26 +323,26 @@
   {
     "id": "g-0308",
     "topic": "seg",
-    "q": "El número de bengalas de mano exigido en zona 4 es…",
+    "q": "¿Cuántos cohetes con paracaídas exige la zona 4?",
     "options": ["0", "3", "6", "12"],
     "answer": 1,
-    "explanation": "3 bengalas y 3 cohetes."
+    "explanation": "Zona 4: 3 bengalas de mano y 3 cohetes con paracaídas, sin fumígenas."
   },
   {
     "id": "g-0309",
     "topic": "seg",
     "q": "El cohete con paracaídas se ve de noche aproximadamente a…",
-    "options": ["2 mn", "8 mn", "16 mn", "40 mn"],
+    "options": ["2 mn", "4 mn", "16 mn", "40 mn"],
     "answer": 2,
-    "explanation": "Sube unos 300 m."
+    "explanation": "Sube unos 300 m y cae despacio con su paracaídas: de noche se ve a 8–16 mn según la visibilidad."
   },
   {
     "id": "g-0310",
     "topic": "seg",
-    "q": "La bengala de mano dura aproximadamente…",
+    "q": "La bengala de mano debe dar luz roja durante al menos…",
     "options": ["10 s", "1 minuto", "10 minutos", "1 hora"],
     "answer": 1,
-    "explanation": "Luz roja intensa."
+    "explanation": "Al menos 60 segundos. No flota: no se tira al agua, a diferencia de la fumígena."
   },
   {
     "id": "g-0311",
@@ -468,7 +473,7 @@
     "q": "La estabilidad estática inicial es la que se estudia para escoras…",
     "options": ["Menores de 10°", "Entre 10° y 30°", "Mayores de 45°", "De cualquier valor"],
     "answer": 0,
-    "explanation": "Más de 10°: grandes inclinaciones."
+    "explanation": "Hasta unos 10° la escora es pequeña y se estudia con el metacentro fijo: es la estabilidad inicial. Con más escora se habla de grandes inclinaciones."
   },
   {
     "id": "g-0527",
@@ -542,9 +547,9 @@
     "id": "g-0533",
     "topic": "seg",
     "q": "El nivel de carga de las baterías se controla con el…",
-    "options": ["Amperímetro de la hélice", "Voltímetro", "Barómetro", "Manómetro"],
+    "options": ["Amperímetro del alternador", "Voltímetro", "Barómetro", "Manómetro"],
     "answer": 1,
-    "explanation": "Voltímetro."
+    "explanation": "El voltímetro mide la tensión de la batería, que indica su carga; el amperímetro mide la corriente que entra o sale."
   },
   {
     "id": "g-0534",
@@ -575,15 +580,10 @@
   {
     "id": "g-0536",
     "topic": "seg",
-    "q": "La cantidad de agua dulce recomendada es…",
-    "options": [
-      "1 litro por persona y día",
-      "3 litros por persona y día de navegación",
-      "5 litros por barco",
-      "10 litros por persona"
-    ],
+    "q": "La reserva de agua dulce recomendada por persona y día de navegación es…",
+    "options": ["1 litro", "3 litros", "5 litros", "10 litros"],
     "answer": 1,
-    "explanation": "Una media de 3 L por persona y día previsto."
+    "explanation": "Una media de 3 L por persona y día previsto, para beber y algo de cocina."
   },
   {
     "id": "g-0537",
@@ -597,9 +597,9 @@
     "id": "g-0538",
     "topic": "seg",
     "q": "«Arranchar» significa…",
-    "options": ["Fondear", "Limpiar y ordenar", "Atar", "Achicar"],
+    "options": ["Fondear", "Ordenar y recoger", "Fondear con dos anclas", "Achicar"],
     "answer": 1,
-    "explanation": "Estibar, trincar y arranchar a son de mar."
+    "explanation": "Arranchar es ordenar y recoger. «Arranchar a son de mar», como lo pregunta el examen, es estibar y trincar todo lo que se pueda mover."
   },
   {
     "id": "g-0539",
@@ -727,7 +727,7 @@
     "q": "De noche, la vigilancia de los 360° debe hacerse cada…",
     "options": ["Hora", "5 minutos aproximadamente", "30 minutos", "Cuarto de guardia"],
     "answer": 1,
-    "explanation": "15 minutos pueden bastar para un abordaje."
+    "explanation": "Cada 5 minutos aproximadamente: un mercante a 15 nudos visto a 5 mn puede estar encima en unos 20 minutos, menos si tú también vas hacia él."
   },
   {
     "id": "g-0550",
@@ -800,18 +800,18 @@
   {
     "id": "g-0556",
     "topic": "seg",
-    "q": "En zona 4 (PER), la flotabilidad mínima de los chalecos es…",
-    "options": ["100 N", "150 N", "275 N", "50 N"],
+    "q": "Un chaleco de 150 N es el mínimo exigido en las zonas…",
+    "options": ["1 a 4", "2 a 4", "5 a 7", "Solo la 1"],
     "answer": 1,
-    "explanation": "Zona 1: 275 N; zonas 2–4: 150 N; zonas 5–6: 100 N."
+    "explanation": "Zona 1: 275 N; zonas 2–4: 150 N; zonas 5–7: 100 N."
   },
   {
     "id": "g-0557",
     "topic": "seg",
-    "q": "En zona 1 hay que llevar, además de un chaleco por persona…",
-    "options": ["Un chaleco adicional", "Dos aros con luz", "Una segunda balsa", "Nada más"],
+    "q": "Además de los chalecos de 275 N para todos, en zona 1 hay que llevar…",
+    "options": ["Un chaleco adicional", "Un tercer aro con luz", "Una segunda balsa", "Nada más"],
     "answer": 0,
-    "explanation": "Y de 275 N."
+    "explanation": "Un chaleco de más, también de 275 N."
   },
   {
     "id": "g-0558",
@@ -825,9 +825,9 @@
     "id": "g-0559",
     "topic": "seg",
     "q": "Un chaleco debe poner boca arriba a una persona inconsciente en…",
-    "options": ["1 minuto", "5–10 segundos", "30 segundos", "2 minutos"],
+    "options": ["1 minuto", "No más de 5 segundos", "30 segundos", "2 minutos"],
     "answer": 1,
-    "explanation": "Y la tripulación debe ponérselo en menos de 1 minuto."
+    "explanation": "Según SOLAS, en no más de 5 s; y la tripulación debe poder ponérselo en menos de 1 minuto."
   },
   {
     "id": "g-0560",
@@ -848,7 +848,7 @@
       "Solo se usa en puerto"
     ],
     "answer": 1,
-    "explanation": "Se engancha a puntos fuertes o líneas de vida."
+    "explanation": "Se engancha a puntos fuertes o a las líneas de vida de cubierta. En el examen también se llama línea de vida al cabo que une el arnés al barco."
   },
   {
     "id": "g-0562",
@@ -890,10 +890,10 @@
   {
     "id": "g-0566",
     "topic": "seg",
-    "q": "La balsa salvavidas es obligatoria en…",
-    "options": ["Todas las zonas", "Zonas 1, 2 y 3", "Solo zona 1", "Zonas 4 a 7"],
-    "answer": 1,
-    "explanation": "Para todas las personas autorizadas a bordo."
+    "q": "La balsa salvavidas NO es obligatoria en la zona…",
+    "options": ["1", "2", "3", "4"],
+    "answer": 3,
+    "explanation": "Solo se exige en zonas 1, 2 y 3, con capacidad para el total de las personas a bordo."
   },
   {
     "id": "g-0567",
@@ -1030,15 +1030,20 @@
     "q": "El paquete de emergencia SOLAS B se distingue del SOLAS A en que no lleva…",
     "options": ["Bengalas", "Agua, comida ni kit de pesca", "Botiquín", "Cuchillo"],
     "answer": 1,
-    "explanation": "SOLAS B: menos de 60 mn, ayuda en menos de 24 h."
+    "explanation": "El paquete «SOLAS B» es para rescates previstos en menos de 24 h y no lleva agua, raciones ni kit de pesca; el «SOLAS A», para más de 24 h, sí."
   },
   {
     "id": "g-0581",
     "topic": "seg",
-    "q": "El paquete SOLAS A es obligatorio en la zona…",
-    "options": ["1", "2", "3", "4"],
+    "q": "Un paquete de emergencia con agua y raciones («SOLAS A») se elige cuando…",
+    "options": [
+      "El rescate puede tardar más de 24 h",
+      "Se navega de día",
+      "El barco mide menos de 7 m",
+      "Siempre en la zona 4"
+    ],
     "answer": 0,
-    "explanation": "Más de 60 mn: socorro en más de 24 h."
+    "explanation": "El RD 339/2021 no asigna el paquete por zonas: se elige según el tiempo previsto hasta el rescate. La antigua tabla por zonas era de la Orden FOM/1144/2003."
   },
   {
     "id": "g-0582",
@@ -1057,9 +1062,14 @@
     "id": "g-0583",
     "topic": "seg",
     "q": "La homologación de las señales pirotécnicas se rige por el…",
-    "options": ["RD 339/2021", "RD 809/1999", "RD 875/2014", "RD 258/1999"],
+    "options": [
+      "RD 339/2021",
+      "RD 701/2016 (equipos marinos, marca del timón)",
+      "RD 875/2014",
+      "RD 258/1999"
+    ],
     "answer": 1,
-    "explanation": "Real Decreto 809/1999, de 14 de mayo."
+    "explanation": "Los equipos marinos, pirotecnia incluida, se certifican conforme al RD 701/2016, que sustituyó al RD 809/1999. El RD 339/2021 dice qué llevar; el 701/2016, cómo se homologa."
   },
   {
     "id": "g-0584",
@@ -1099,7 +1109,7 @@
     "q": "Navegando solo de día en zona 5, un barco de menos de 7 m puede sustituir las luces de navegación por…",
     "options": ["Nada", "Una linterna eléctrica de luz blanca", "Una bengala", "Un reflector de radar"],
     "answer": 1,
-    "explanation": "Con menos de 12 m se admiten luces no homologadas visibles a 1 mn."
+    "explanation": "En zonas 4–7 y solo de día: con menos de 12 m se admiten luces no homologadas visibles a 1 mn, y con menos de 7 m basta una linterna eléctrica de luz blanca."
   },
   {
     "id": "g-0589",
@@ -1123,7 +1133,7 @@
     "q": "En zona 4, el número de baldes contra incendios es…",
     "options": ["0", "1", "2", "3"],
     "answer": 1,
-    "explanation": "Zonas 1–3: 2; zonas 4–6: 1."
+    "explanation": "RD 339/2021, art. 20 (achique): un balde de al menos 5 L en zonas 4–6, dos en zonas 1–3. El examen los llama «baldes contra incendios»."
   },
   {
     "id": "g-0592",
@@ -1137,9 +1147,9 @@
     "id": "g-0593",
     "topic": "seg",
     "q": "Las embarcaciones de recreo que naveguen en zonas 1 a 4 llevarán un botiquín del tipo…",
-    "options": ["A", "Balsas de salvamento", "C", "De primeros auxilios básico"],
+    "options": ["Tipo B", "Tipo «Balsas de salvamento»", "Tipo C", "Ninguno"],
     "answer": 1,
-    "explanation": "RD 258/1999, con su Guía sanitaria."
+    "explanation": "RD 258/1999: el botiquín tipo balsas de salvamento, con su Guía sanitaria, en zonas 1–4."
   },
   {
     "id": "g-0594",
@@ -1160,7 +1170,7 @@
   {
     "id": "g-0596",
     "topic": "seg",
-    "q": "Los extintores de polvo seco sirven para…",
+    "q": "Los extintores de polvo ABC (polivalente) sirven para…",
     "options": [
       "Solo fuegos eléctricos",
       "Casi todos los fuegos, salvo los de metales",
@@ -1168,7 +1178,7 @@
       "Solo gases"
     ],
     "answer": 1,
-    "explanation": "Son polivalentes."
+    "explanation": "El polvo ABC vale para sólidos, líquidos y gases; no para metales. El polvo convencional (BC) no apaga bien los sólidos."
   },
   {
     "id": "g-0597",
@@ -1202,10 +1212,10 @@
   {
     "id": "g-0600",
     "topic": "seg",
-    "q": "Un extintor portátil funciona aproximadamente…",
-    "options": ["10 segundos", "1 minuto", "5 minutos", "15 minutos"],
-    "answer": 1,
-    "explanation": "Hay que dosificarlo."
+    "q": "Un extintor portátil de los que se llevan a bordo se vacía en…",
+    "options": ["Unos 10–15 segundos", "1 minuto", "5 minutos", "15 minutos"],
+    "answer": 0,
+    "explanation": "Muy pocos segundos: por eso se dosifica con descargas cortas a la base de las llamas."
   },
   {
     "id": "g-0601",
@@ -1229,7 +1239,7 @@
     "q": "1 kW equivale a…",
     "options": ["0,74 CV", "1,36 CV", "10 CV", "1 CV"],
     "answer": 1,
-    "explanation": "Por eso 20 kW ≈ 27,2 CV."
+    "explanation": "Por eso 25 kW ≈ 34 CV, el límite por debajo del cual un fueraborda no exige extintor por potencia."
   },
   {
     "id": "g-0604",
@@ -1297,10 +1307,10 @@
   {
     "id": "g-0610",
     "topic": "seg",
-    "q": "Las sanciones del RD 339/2021 van desde 100 € por cada…",
-    "options": ["Bengala caducada", "Chaleco sin luz", "Extintor sin revisar", "Ancla de menos"],
-    "answer": 1,
-    "explanation": "Hasta 3.000 € por faltar sistemas fijos, detección o ventilación."
+    "q": "Según el RD 339/2021, ¿cuánto se sanciona por cada chaleco salvavidas que falte a bordo?",
+    "options": ["De 200 a 250 €", "De 20 a 50 €", "De 2.500 a 3.000 €", "No se sanciona"],
+    "answer": 0,
+    "explanation": "Art. 25: 200–250 € por cada chaleco que falte (y 100–150 € por cada luz de chaleco). Las sanciones más altas, 2.500–3.000 €, son por faltar el sistema fijo de extinción o la ventilación en barcos de 12 m o más."
   },
   {
     "id": "g-0611",
@@ -1314,9 +1324,9 @@
     "id": "g-0612",
     "topic": "seg",
     "q": "Si un tripulante cae al agua y no puede recuperarse casi sobre la marcha, se hace una alerta LSD por el canal 70 con el código…",
-    "options": ["16", "110 «Man over board»", "Mayday", "70"],
+    "options": ["100 (Incendio)", "110 (Man overboard)", "101 (Inundación)", "106 (A la deriva)"],
     "answer": 1,
-    "explanation": "O una llamada de urgencia PAN PAN."
+    "explanation": "La naturaleza del socorro «hombre al agua» en LSD es la 110. O una llamada de urgencia PAN PAN."
   },
   {
     "id": "g-0613",
@@ -1334,15 +1344,15 @@
   {
     "id": "g-0614",
     "topic": "seg",
-    "q": "Al acercarse a un náufrago que se ve, según el manual conviene situarse…",
+    "q": "Al acercarse a un náufrago que se ve, conviene que el barco reciba el viento…",
     "options": [
-      "A sotavento de él",
-      "A barlovento de él, recibiendo el viento por la amura",
-      "Por la popa",
-      "Con la mar de través"
+      "Por la popa, para llegar antes",
+      "Por la amura, quedando a barlovento del náufrago",
+      "Por el través, para frenar",
+      "Da igual, si se va despacio"
     ],
     "answer": 1,
-    "explanation": "El barco no se aleja y le protege; luego se deja caer hacia él."
+    "explanation": "Con el viento por la amura y a barlovento del náufrago, el barco no se aleja de él y le protege; luego se deja caer hasta él."
   },
   {
     "id": "g-0615",
@@ -1366,7 +1376,7 @@
     "q": "La búsqueda en espiral cuadrada está especialmente indicada para…",
     "options": ["Áreas grandes", "Áreas de búsqueda reducidas", "Navegar de noche sin GPS", "Remolques"],
     "answer": 1,
-    "explanation": "Cuadrados concéntricos desde el datum."
+    "explanation": "Desde el datum, tramos cada vez más largos virando 90° a estribor: cubre bien una zona pequeña cuando se sabe más o menos dónde está."
   },
   {
     "id": "g-0618",
@@ -1384,10 +1394,10 @@
   {
     "id": "g-0619",
     "topic": "seg",
-    "q": "Con el agua entre 10 y 15 °C, el tiempo de supervivencia es de…",
+    "q": "Según la tabla del manual, con el agua entre 10 y 15 °C la supervivencia aproximada es de…",
     "options": ["Menos de 45 min", "Menos de 3 h", "Menos de 7 h", "Indefinido"],
     "answer": 2,
-    "explanation": "Moverse en el agua hace perder calor."
+    "explanation": "Unas horas (menos de 7 h en la tabla; otras fuentes dan unas 6 h). Moverse en el agua hace perder calor."
   },
   {
     "id": "g-0620",
@@ -1421,7 +1431,7 @@
       "Solo insuflaciones"
     ],
     "answer": 1,
-    "explanation": "A un ritmo de 100 compresiones por minuto."
+    "explanation": "A un ritmo de 100–120 compresiones por minuto, hundiendo el pecho 5–6 cm, sin interrumpir hasta que se recupere o llegue ayuda."
   },
   {
     "id": "g-0623",
