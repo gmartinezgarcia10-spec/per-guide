@@ -85,7 +85,7 @@ export const KEYWORDS: Record<number, string[]> = {
     "reservas marinas",
   ],
   5: [
-    "seis tipos",
+    "cinco tipos",
     "sincronizadas",
     "pares las rojas",
     "agujas del reloj",
@@ -95,7 +95,7 @@ export const KEYWORDS: Record<number, string[]> = {
     "mejor paso bajo un puente",
     "acuicultura",
     "0,5 s",
-    "racón «d»",
+    "racón",
     "duplica",
     "simulacro",
   ],

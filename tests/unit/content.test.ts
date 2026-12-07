@@ -11,9 +11,9 @@ describe("content/questions", () => {
     expect(report.issues.filter((i) => i.level === "error")).toEqual([]);
   });
 
-  it("has 1,105 guide and 956 real GVA questions", () => {
+  it("has 1,110 guide and 956 real GVA questions", () => {
     const { guide, gva } = orderBank(report.questions);
-    expect([guide.length, gva.length]).toEqual([1105, 956]);
+    expect([guide.length, gva.length]).toEqual([1110, 956]);
   });
 
   it("converts back to exactly the pre-split bank (tests/baseline/bank.jsonl)", () => {

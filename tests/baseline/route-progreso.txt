@@ -6,11 +6,11 @@ Todo lo que respondes en los tests de cada tema y en los simulacros cuenta aquí
 ⚠︎ Guardado solo en este navegador.
 
 DOMINADAS
-0 / 2061
+0 / 2066
 0 % del banco
 VISTAS
-0 / 2061
-2061 sin ver todavía
+0 / 2066
+2066 sin ver todavía
 ACIERTOS
 —
 0 respuestas en total
@@ -42,7 +42,7 @@ TEMA	VISTAS	DOMINADAS	ACIERTOS
 4. Legislación	0/120	
 0
 	—	Practicar →
-5. Balizamiento mín 3	0/179	
+5. Balizamiento mín 3	0/184	
 0
 	—	Practicar →
 6. Reglamento (RIPA) mín 5	0/375	
@@ -65,7 +65,7 @@ TEMA	VISTAS	DOMINADAS	ACIERTOS
 	—	Practicar →
 Toca repasar hoy (0)
 Repasar mis fallos (0)
-Preguntas que no he visto (2061)
+Preguntas que no he visto (2066)
 Actividad reciente
 
 Tus últimas 25 respuestas y cuándo vuelve a tocarte cada una.

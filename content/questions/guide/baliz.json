@@ -10,10 +10,10 @@
   {
     "id": "g-0035",
     "topic": "baliz",
-    "q": "Al salir del puerto, una boya con luz roja se debe dejar por…",
-    "options": ["Babor", "Estribor", "Cualquier costado", "Babor si somos de vela"],
+    "q": "En la región A, al salir del puerto, una boya con luz roja se debe dejar por…",
+    "options": ["Babor", "Estribor", "Cualquier costado", "Por babor solo si es de noche"],
     "answer": 1,
-    "explanation": "Saliendo todo se invierte."
+    "explanation": "Saliendo todo se invierte: la roja, que entrando va a babor, saliendo queda a estribor. Da igual el ritmo o la hora."
   },
   {
     "id": "g-0036",
@@ -23,10 +23,10 @@
       "Un cilindro rojo",
       "Un cono verde con el vértice hacia arriba",
       "Un cono verde con el vértice hacia abajo",
-      "Dos esferas negras"
+      "Un cono rojo con el vértice hacia arriba"
     ],
     "answer": 1,
-    "explanation": "Cono verde, vértice arriba."
+    "explanation": "Estribor = verde y cono con el vértice arriba. El cono hacia abajo no existe en las laterales, y el cilindro rojo es el de babor."
   },
   {
     "id": "g-0037",
@@ -47,7 +47,7 @@
     "q": "La luz de una marca cardinal Este es…",
     "options": ["Q(6)+LFl cada 15 s", "Q(3) cada 10 s", "Q(9) cada 15 s", "Q continua"],
     "answer": 1,
-    "explanation": "E = 3 destellos, como las 3 del reloj."
+    "explanation": "E = 3 centelleos (Q(3) 10 s o VQ(3) 5 s), como las 3 del reloj. La Q(6)+LFl es la Sur y la Q(9), la Oeste."
   },
   {
     "id": "g-0039",
@@ -74,9 +74,9 @@
     "id": "g-0041",
     "topic": "baliz",
     "q": "La luz de las marcas de aguas navegables es de color…",
-    "options": ["Blanco", "Verde", "Amarillo", "Rojo"],
+    "options": ["Blanco", "Roja y blanca alternativas", "Amarillo", "Rojo"],
     "answer": 0,
-    "explanation": "Blanca: Iso, Oc, LFl 10 s o Mo(A)."
+    "explanation": "Blanca, como todas las marcas que no son laterales, especiales ni peligro nuevo: Iso, Oc, LFl 10 s o Mo(A). El rojo y blanco es la pintura de la boya, no la luz."
   },
   {
     "id": "g-0042",
@@ -97,7 +97,7 @@
   {
     "id": "g-0044",
     "topic": "baliz",
-    "q": "El peligro nuevo se balizará con…",
+    "q": "La boya de emergencia que se usa para balizar un peligro nuevo lleva…",
     "options": [
       "Franjas verticales azules y amarillas y luz alternativa azul/amarilla",
       "Una boya roja y blanca",
@@ -105,7 +105,7 @@
       "Luz blanca Fl(2)"
     ],
     "answer": 0,
-    "explanation": "Además se duplica una de las marcas."
+    "explanation": "Boya de emergencia: franjas verticales azules y amarillas, cruz amarilla vertical y luz alternativa azul/amarilla. Si el riesgo es especialmente alto, se duplica al menos una de las marcas."
   },
   {
     "id": "g-0045",
@@ -135,9 +135,9 @@
     "id": "g-0165",
     "topic": "baliz",
     "q": "La luz de una cardinal Oeste es…",
-    "options": ["Q(9) 15 s", "Q(6)+LFl 15 s", "Q(3) 10 s", "Fl(2)"],
+    "options": ["Q(9) 15 s", "Q(6)+LFl 15 s", "Q(3) 10 s", "VQ(3) 5 s"],
     "answer": 0,
-    "explanation": "Las 9 del reloj."
+    "explanation": "Oeste = 9 centelleos (Q(9) 15 s o VQ(9) 10 s), como las 9 del reloj. Q(6)+LFl es la Sur y VQ(3), la Este."
   },
   {
     "id": "g-0166",
@@ -164,9 +164,9 @@
     "id": "g-0168",
     "topic": "baliz",
     "q": "La marca de tope de una marca de aguas navegables es…",
-    "options": ["Una esfera roja", "Dos esferas negras", "Un cilindro rojo", "Ninguna"],
+    "options": ["Una esfera roja", "Dos esferas negras", "Un cilindro rojo", "Dos esferas rojas"],
     "answer": 0,
-    "explanation": "Una esfera roja; franjas verticales rojas y blancas."
+    "explanation": "Una sola esfera roja, a juego con sus franjas verticales rojas y blancas. Dos esferas (negras) son del peligro aislado."
   },
   {
     "id": "g-0169",
@@ -182,12 +182,12 @@
     "q": "El color de la luz de una marca especial es…",
     "options": ["Blanco", "Rojo", "Amarillo", "Azul"],
     "answer": 2,
-    "explanation": "Amarilla, cualquier ritmo distinto a los de las blancas."
+    "explanation": "Amarilla, como la boya. La blanca es de cardinales, peligro aislado y aguas navegables; roja y verde, de laterales; azul (alternando con amarilla), del peligro nuevo."
   },
   {
     "id": "g-0171",
     "topic": "baliz",
-    "q": "Una luz de destellos en la que la duración de la luz es menor que la de la oscuridad es de…",
+    "q": "Una luz rítmica en la que la duración de la luz es menor que la de la oscuridad es de…",
     "options": ["Ocultaciones", "Destellos", "Isofase", "Fija"],
     "answer": 1,
     "explanation": "Fl. Oc es al revés."
@@ -203,23 +203,33 @@
       "Es fija"
     ],
     "answer": 1,
-    "explanation": "Iso."
+    "explanation": "Isofase: luz y oscuridad duran lo mismo. Si la luz dura más que la oscuridad es de ocultaciones (Oc); si no se apaga nunca, fija (F)."
   },
   {
     "id": "g-0173",
     "topic": "baliz",
     "q": "El periodo de una luz es…",
-    "options": ["Su alcance", "El tiempo de un ciclo completo", "El color", "La altura del foco"],
+    "options": [
+      "Su alcance",
+      "El tiempo de un ciclo completo",
+      "El tiempo entre un destello y el siguiente, dentro de un grupo",
+      "La altura del foco"
+    ],
     "answer": 1,
-    "explanation": "Lo que tarda en repetirse."
+    "explanation": "El periodo es lo que tarda la luz en completar su ciclo y empezar a repetirlo igual (en segundos en la característica: GpD(3) 10 s). El intervalo entre destellos de un mismo grupo es solo una parte del ciclo."
   },
   {
     "id": "g-0174",
     "topic": "baliz",
     "q": "Una luz centelleante rápida (VQ) emite…",
-    "options": ["50–60 destellos/min", "100–120 destellos/min", "30 destellos/min", "Un destello cada 10 s"],
+    "options": [
+      "50 o 60 centelleos por minuto",
+      "100 o 120 centelleos por minuto",
+      "30 centelleos por minuto",
+      "Un destello cada 10 s"
+    ],
     "answer": 1,
-    "explanation": "Q: 50–60; VQ: 100–120."
+    "explanation": "VQ (centelleante rápida, Rp en las cartas españolas): 80–159 por minuto, normalmente 100 o 120. Q (centelleante, Ct): 50–79, normalmente 50 o 60."
   },
   {
     "id": "g-0175",
@@ -237,15 +247,15 @@
   {
     "id": "g-0176",
     "topic": "baliz",
-    "q": "Una marca roja con una franja horizontal verde (región A) indica…",
+    "q": "De noche, entrando en la región A, ves una luz roja GpD(2+1). ¿Qué indica?",
     "options": ["Canal principal a babor", "Canal principal a estribor", "Peligro aislado", "Peligro nuevo"],
     "answer": 1,
-    "explanation": "Es una lateral de babor modificada: el canal preferido sigue a estribor."
+    "explanation": "El 2+1 es exclusivo de las bifurcaciones. En rojo es una lateral de babor modificada (roja con franja verde): la dejas por babor y el canal principal sigue a estribor."
   },
   {
     "id": "g-0177",
     "topic": "baliz",
-    "q": "Una marca cardinal Este tiene franjas…",
+    "q": "Una marca cardinal Este está pintada…",
     "options": [
       "Negro sobre amarillo",
       "Amarillo sobre negro",
@@ -259,9 +269,9 @@
     "id": "g-0178",
     "topic": "baliz",
     "q": "La luz de una marca de aguas navegables puede ser…",
-    "options": ["Q(3)", "Iso, Oc, LFl 10 s o Mo(A)", "Fl(2) roja", "Q(6)+LFl"],
+    "options": ["Q(3)", "Iso, Oc, LFl 10 s o Mo(A)", "Fl(2) blanca", "Q(6)+LFl"],
     "answer": 1,
-    "explanation": "Siempre blanca, con ritmos «tranquilos»."
+    "explanation": "La de aguas navegables es siempre blanca con ritmos «tranquilos»: isofase, ocultaciones, un destello largo cada 10 s o Morse A. Fl(2) blanca es la de peligro aislado, y Q(3) o Q(6)+LFl, de cardinales."
   },
   {
     "id": "g-0179",
@@ -282,15 +292,15 @@
   {
     "id": "g-0333",
     "topic": "baliz",
-    "q": "La luz de una marca lateral de estribor es…",
+    "q": "En la región A, la luz de una marca lateral de estribor es…",
     "options": ["Roja", "Verde", "Blanca", "Amarilla"],
     "answer": 1,
-    "explanation": "Verde, cualquier ritmo excepto Fl(2+1)."
+    "explanation": "Verde, cualquier ritmo excepto GpD(2+1) (Fl(2+1)), reservado a las bifurcaciones."
   },
   {
     "id": "g-0334",
     "topic": "baliz",
-    "q": "La marca de tope de una marca lateral de babor es…",
+    "q": "En la región A, la marca de tope de una marca lateral de babor es…",
     "options": ["Un cono", "Un cilindro rojo", "Una esfera", "Un aspa"],
     "answer": 1,
     "explanation": "Cilindro rojo."
@@ -369,10 +379,15 @@
   {
     "id": "g-0342",
     "topic": "baliz",
-    "q": "La luz de una marca de peligro aislado es de color…",
-    "options": ["Rojo", "Blanco", "Verde", "Amarillo"],
+    "q": "¿Qué ritmo tiene la luz de una marca de peligro aislado?",
+    "options": [
+      "Grupo de 3 destellos, Fl(3)",
+      "Grupo de 2 destellos, Fl(2)",
+      "Centelleante, Q",
+      "Destello largo cada 10 s, LFl 10s"
+    ],
     "answer": 1,
-    "explanation": "Fl(2) blanca."
+    "explanation": "Dos destellos (GpD(2) en el examen), como sus dos esferas negras del tope. LFl 10 s es de aguas navegables y Q, de cardinal Norte."
   },
   {
     "id": "g-0343",
@@ -385,7 +400,7 @@
       "El norte de un peligro"
     ],
     "answer": 1,
-    "explanation": "Consulta la carta."
+    "explanation": "Las especiales marcan zonas o instalaciones con un uso concreto (baño, cables, emisarios, ejercicios, acuicultura); la carta dice cuál. No señalan canales ni peligros."
   },
   {
     "id": "g-0344",
@@ -434,8 +449,8 @@
     "topic": "baliz",
     "q": "¿Cuántos tipos de marcas establece el sistema IALA/AISM?",
     "options": ["4", "5", "6", "8"],
-    "answer": 2,
-    "explanation": "Laterales, cardinales, peligro aislado, aguas navegables, especiales y peligro nuevo."
+    "answer": 1,
+    "explanation": "El examen GVA cuenta 5: laterales, cardinales, peligro aislado, aguas navegables y especiales (gva-0104). La recomendación vigente de la AISM (R1001, 2022) ya suma un sexto, la boya de emergencia para naufragios, pero en el examen la respuesta es 5."
   },
   {
     "id": "g-0675",
@@ -451,7 +466,7 @@
     "q": "De noche, una marca se identifica por…",
     "options": ["Su forma", "El color y el ritmo de su luz", "Su tope", "Su número"],
     "answer": 1,
-    "explanation": "De día, por la forma y el color de la marca y del tope."
+    "explanation": "De noche solo se ve la luz, así que se identifica por su color y su ritmo. La forma, el tope y el número solo sirven de día."
   },
   {
     "id": "g-0677",
@@ -467,7 +482,7 @@
     "q": "El ritmo que NO puede usar una marca lateral normal es…",
     "options": ["Fl", "Oc", "Fl(2+1)", "Q"],
     "answer": 2,
-    "explanation": "El 2+1 está reservado para la bifurcación."
+    "explanation": "El 2+1 (GpD(2+1) en el examen) está reservado para la bifurcación."
   },
   {
     "id": "g-0679",
@@ -493,7 +508,7 @@
   {
     "id": "g-0681",
     "topic": "baliz",
-    "q": "Si no hay otra indicación, el sentido convencional del balizamiento sigue las costas…",
+    "q": "Cuando una autoridad fija el sentido del balizamiento alrededor de una costa y nada más lo indica, en principio lo hace…",
     "options": [
       "En sentido contrario a las agujas del reloj",
       "En el sentido de las agujas del reloj",
@@ -501,49 +516,49 @@
       "De este a oeste"
     ],
     "answer": 1,
-    "explanation": "Y en general, el del barco que viene de alta mar hacia puerto."
+    "explanation": "Siguiendo la costa en el sentido de las agujas del reloj. Cerca de un puerto o río, el sentido es el del barco que entra viniendo de la mar."
   },
   {
     "id": "g-0682",
     "topic": "baliz",
-    "q": "Una marca roja con una franja verde horizontal indica…",
-    "options": [
-      "Canal principal a babor",
-      "Canal principal a estribor",
-      "Peligro aislado",
-      "Aguas navegables"
-    ],
-    "answer": 1,
-    "explanation": "Se deja por babor (entrando) y su luz es roja Fl(2+1)."
+    "q": "¿Cómo es de noche la luz de una marca de canal principal a estribor (región A)?",
+    "options": ["Roja GpD(2+1)", "Verde GpD(2+1)", "Blanca GpD(2)", "Amarilla"],
+    "answer": 0,
+    "explanation": "Es una lateral de babor modificada (roja con franja verde), así que su luz es roja, con el ritmo propio de las bifurcaciones: GpD(2+1). La verde GpD(2+1) es la de canal principal a babor."
   },
   {
     "id": "g-0683",
     "topic": "baliz",
-    "q": "Entrando, una marca verde con franja roja y tope cónico verde se deja…",
-    "options": ["Por babor", "Por estribor", "Por cualquier banda", "No se pasa"],
+    "q": "En la región A, entrando, una marca verde con franja roja y tope cónico verde se deja…",
+    "options": [
+      "Por babor",
+      "Por estribor",
+      "Por cualquier banda",
+      "Por la proa, sin dejarla a ninguna banda"
+    ],
     "answer": 1,
-    "explanation": "Canal principal a babor; luz verde Fl(2+1)."
+    "explanation": "Verde con cono verde manda: se deja por estribor como cualquier verde. La franja roja avisa de la bifurcación (canal principal a babor); de noche, luz verde GpD(2+1)."
   },
   {
     "id": "g-0684",
     "topic": "baliz",
     "q": "El color de la franja central de una marca de bifurcación indica…",
-    "options": [
-      "La profundidad",
-      "Por dónde está el canal principal",
-      "La distancia al puerto",
-      "El tipo de fondo"
-    ],
+    "options": ["La profundidad", "Que es una bifurcación", "La distancia al puerto", "El tipo de fondo"],
     "answer": 1,
-    "explanation": "El color dominante y el tope dicen por dónde se deja."
+    "explanation": "La franja solo avisa de la bifurcación. Por dónde se deja lo dicen el color dominante y el tope: roja con cilindro, por babor (canal principal a estribor); verde con cono, por estribor (canal principal a babor)."
   },
   {
     "id": "g-0685",
     "topic": "baliz",
     "q": "Los cuadrantes de las marcas cardinales se limitan por las demoras verdaderas…",
-    "options": ["N, E, S y W", "NW-NE, NE-SE, SE-SW y SW-NW", "NNE, ESE, SSW y WNW", "Las magnéticas"],
+    "options": [
+      "N, E, S y W",
+      "NW-NE, NE-SE, SE-SW y SW-NW",
+      "Las demoras magnéticas N, E, S y W",
+      "Las de la rosa de los vientos de la carta"
+    ],
     "answer": 1,
-    "explanation": "Tomadas desde el punto que interesa balizar."
+    "explanation": "Son demoras verdaderas tomadas desde el punto que se balizan: el cuadrante norte va del NW al NE, el este del NE al SE, y así."
   },
   {
     "id": "g-0686",
@@ -590,10 +605,10 @@
   {
     "id": "g-0690",
     "topic": "baliz",
-    "q": "La característica diurna más importante de una marca cardinal es…",
-    "options": ["Su color", "Su marca de tope de dos conos", "Su forma", "Su número"],
+    "q": "¿Qué elemento de una marca cardinal dice, de día, cuál de las cuatro es?",
+    "options": ["Su color", "La posición de los dos conos del tope", "Su forma", "Su número"],
     "answer": 1,
-    "explanation": "Lo más grande posible y con los conos bien separados."
+    "explanation": "Todas las cardinales son negras y amarillas; lo que distingue la Norte de la Sur (o la Este de la Oeste) es hacia dónde apuntan los conos. La pintura sigue la misma lógica, pero los conos se ven mejor de lejos."
   },
   {
     "id": "g-0691",
@@ -619,10 +634,15 @@
   {
     "id": "g-0693",
     "topic": "baliz",
-    "q": "Una marca de peligro aislado se pasa preferiblemente…",
-    "options": ["Por barlovento", "Por sotavento, a distancia prudente", "Pegado a ella", "Por el norte"],
+    "q": "Una marca de peligro aislado se puede pasar…",
+    "options": [
+      "Solo por el norte",
+      "Por cualquier lado, a distancia prudente",
+      "Pegado a ella",
+      "Solo por barlovento"
+    ],
     "answer": 1,
-    "explanation": "Sobre todo con mal tiempo."
+    "explanation": "Tiene aguas navegables alrededor, así que vale cualquier lado con resguardo. Con mal tiempo, por buena marinería, mejor por sotavento (no es una regla de la AISM)."
   },
   {
     "id": "g-0694",
@@ -698,15 +718,15 @@
     "q": "El tope de la marca de peligro nuevo es…",
     "options": ["Un aspa amarilla", "Una cruz amarilla vertical", "Una esfera roja", "Dos conos"],
     "answer": 1,
-    "explanation": "Franjas verticales azules y amarillas en igual número."
+    "explanation": "Una cruz amarilla vertical (no el aspa en X de las especiales); el cuerpo lleva franjas verticales azules y amarillas."
   },
   {
     "id": "g-0701",
     "topic": "baliz",
-    "q": "Si un peligro nuevo se balizara con una marca lateral luminosa, su luz sería…",
+    "q": "Si un peligro nuevo se balizara con una marca lateral o cardinal luminosa, su luz sería…",
     "options": ["Fl(2+1)", "Q o VQ", "LFl 10 s", "Iso"],
     "answer": 1,
-    "explanation": "Centelleante o centelleante rápida."
+    "explanation": "Centelleante o centelleante rápida (Q o VQ; Ct o Rp en las cartas españolas), del color que le toque a la marca, para llamar la atención."
   },
   {
     "id": "g-0702",
@@ -724,10 +744,10 @@
   {
     "id": "g-0703",
     "topic": "baliz",
-    "q": "El racón de un peligro nuevo emite la letra Morse…",
-    "options": ["A", "D", "U", "SOS"],
+    "q": "¿Qué letra Morse emite el racón de una boya de peligro nuevo?",
+    "options": ["A (· —)", "D (— · ·)", "U (· · —)", "K (— · —)"],
     "answer": 1,
-    "explanation": "«Manténgase separado de mí»."
+    "explanation": "La AISM le asigna la D (— · ·). Para recordarla: en el Código Internacional de Señales, la D sola significa «manténgase separado de mí»."
   },
   {
     "id": "g-0704",
@@ -745,9 +765,64 @@
   {
     "id": "g-0705",
     "topic": "baliz",
-    "q": "Saliendo de un estuario, un barco ve una cardinal Sur por la amura de babor. Las aguas profundas están…",
+    "q": "Un barco que sale a la mar ve una cardinal Sur por la amura de babor. Las aguas navegables están…",
     "options": ["Al norte de la marca", "Entre el SW y el SE de la marca", "Al este", "Al oeste"],
     "answer": 1,
     "explanation": "Cuadrante SE-SW: pasará por el sur de la marca."
+  },
+  {
+    "id": "g-1106",
+    "topic": "baliz",
+    "q": "Navegando al rumbo 090°, ves por la proa una boya negra y amarilla con dos conos negros apuntando hacia arriba. ¿Qué haces?",
+    "options": [
+      "Caer a babor para pasar por su norte",
+      "Caer a estribor para pasar por su sur",
+      "Mantener el rumbo: hay aguas navegables a su alrededor",
+      "Parar: indica una zona de baño"
+    ],
+    "answer": 0,
+    "explanation": "Conos arriba = cardinal Norte: se pasa por su norte. Al 090° el norte queda a babor, así que caes a babor."
+  },
+  {
+    "id": "g-1107",
+    "topic": "baliz",
+    "q": "De noche, al rumbo 000°, ves por la proa una luz blanca de nueve centelleos (GpCt(9) 15s). ¿Hacia dónde caes?",
+    "options": ["A estribor", "A babor", "Mantienes el rumbo", "Paras máquinas"],
+    "answer": 1,
+    "explanation": "9 centelleos = cardinal Oeste (las 9 del reloj): se pasa por su oeste. Al 000° el oeste queda a babor."
+  },
+  {
+    "id": "g-1108",
+    "topic": "baliz",
+    "q": "Al rumbo 180° ves por la proa una cardinal con los dos conos unidos por los vértices. ¿Qué haces?",
+    "options": [
+      "Caer a babor para pasar por su este",
+      "Caer a estribor para pasar por su oeste",
+      "Caer a estribor para pasar por su este",
+      "Caer a babor para pasar por su oeste"
+    ],
+    "answer": 1,
+    "explanation": "Vértices juntos = cardinal Oeste: se pasa por su oeste. Al 180° el oeste queda a estribor."
+  },
+  {
+    "id": "g-1109",
+    "topic": "baliz",
+    "q": "Una boya cónica verde con una marca de tope cilíndrica roja indica…",
+    "options": [
+      "Canal principal a babor",
+      "Canal principal a estribor",
+      "Peligro aislado",
+      "No existe dicha marca"
+    ],
+    "answer": 3,
+    "explanation": "El color, la forma y el tope tienen que casar: verde va con cono y rojo con cilindro. Mezclados, no existe esa marca."
+  },
+  {
+    "id": "g-1110",
+    "topic": "baliz",
+    "q": "Saliendo de puerto en la región A, la farola verde del dique te queda…",
+    "options": ["Por estribor", "Por babor", "Por la proa", "Depende del ritmo"],
+    "answer": 1,
+    "explanation": "Las farolas de la bocana siguen el código lateral. Entrando, la verde va a estribor; saliendo, se invierte y queda a babor."
   }
 ]
