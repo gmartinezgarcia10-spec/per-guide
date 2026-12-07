@@ -2,8 +2,9 @@ import { readFileSync } from "node:fs";
 import { expect, NOW, test } from "./fixtures";
 
 // Pass forecast (src/learn/forecast.ts): Beta posterior per topic + Monte Carlo over 4,000 exams.
-// The clock and Math.random are fixed, so the numbers are exact. They were recorded from the
-// pre-P2 app (forecast inline in app.js) and must not change when the code moves.
+// The clock and Math.random are fixed, so the numbers are exact. They were first recorded from the
+// pre-P2 app and re-recorded once for P2b (decision 0006: each question counts once, weighted by
+// recency). Change them only for an intended model change.
 
 type Q = { id: string; topic: string };
 const load = (kind: string, topic: string) =>
@@ -54,4 +55,4 @@ test("forecast panel shows the pass probability, expected score and best topic t
 });
 
 const EXPECTED =
-  "33 % Probabilidad de aprobar si el examen fuera hoy Nota esperada 33,5/45 · 4.000 exámenes simulados con tu acierto por tema (220 respuestas) Mínimo de Balizamiento (3/5) 95 % Mínimo de Reglamento (RIPA) (5/10) 79 % Mínimo de Carta de navegación (2/4) 46 % Donde más puntos pierdes: Reglamento (RIPA) (≈4,0 de 10) · Carta de navegación (≈2,6 de 4) · Balizamiento (≈0,8 de 5). Dónde rinde más estudiar: subir 10 puntos de acierto en 11. Carta de navegación añade unos 11 puntos a tu probabilidad de aprobar. Después: 6. Reglamento (RIPA) (+5).";
+  "32 % Probabilidad de aprobar si el examen fuera hoy Nota esperada 32,4/45 · 4.000 exámenes simulados con tu acierto actual por tema (110 preguntas distintas; cuentan más las respuestas recientes) Mínimo de Balizamiento (3/5) 91 % Mínimo de Reglamento (RIPA) (5/10) 78 % Mínimo de Carta de navegación (2/4) 53 % Donde más puntos pierdes: Reglamento (RIPA) (≈4,0 de 10) · Carta de navegación (≈2,4 de 4) · Balizamiento (≈1,0 de 5). Dónde rinde más estudiar: subir 10 puntos de acierto en 11. Carta de navegación añade unos 8 puntos a tu probabilidad de aprobar. Después: 6. Reglamento (RIPA) (+7). Con menos de 150 preguntas respondidas la estimación es orientativa: parte de un supuesto de 60 % de acierto en los temas que aún no has practicado.";
