@@ -793,7 +793,7 @@
     "id": "g-0555",
     "topic": "seg",
     "q": "Un barco de categoría de diseño B aguanta como máximo…",
-    "options": ["Fuerza 3 y 0,3 m", "Fuerza 6 y 2 m", "Fuerza 8 y 4 m", "Sin límite"],
+    "options": ["Fuerza 4 y 0,3 m", "Fuerza 6 y 2 m", "Fuerza 8 y 4 m", "Sin límite"],
     "answer": 2,
     "explanation": "La A, por encima."
   },
@@ -872,7 +872,7 @@
     "q": "En zona 1, los aros salvavidas obligatorios son…",
     "options": ["Uno con luz y rabiza", "Dos: uno con luz y rabiza y otro sin ellas", "Ninguno", "Tres"],
     "answer": 1,
-    "explanation": "Zonas 2–4: uno con luz y rabiza; 5–6: ninguno."
+    "explanation": "Zonas 2–4: uno con luz y rabiza; 5–7: ninguno."
   },
   {
     "id": "g-0565",
@@ -1239,7 +1239,7 @@
     "q": "1 kW equivale a…",
     "options": ["0,74 CV", "1,36 CV", "10 CV", "1 CV"],
     "answer": 1,
-    "explanation": "Por eso 25 kW ≈ 34 CV, el límite por debajo del cual un fueraborda no exige extintor por potencia."
+    "explanation": "Por eso 25 kW ≈ 34 CV: un fueraborda de hasta 25 kW no exige extintor por potencia."
   },
   {
     "id": "g-0604",

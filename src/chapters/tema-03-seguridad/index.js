@@ -117,7 +117,7 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 <ul>
 <li>Aro o herradura de polietileno <b>naranja</b>, con <b>luz</b>, el <b>nombre y la matrícula</b> del barco pintados, y <b>rabiza</b> flotante de polipropileno de al menos <b>30 m</b> (flota, sirve de asidero y no se enreda en la hélice). Conviene una bobina para que salga sin enredos.</li>
 <li>Estibado a <b>popa</b>, con desestiba rápida. La luz es autoadrizable por el peso de las pilas: de noche es la principal guía para el rescate.</li>
-<li>Zonas 1 a 4: un aro con luz y rabiza; en zona 1, además, otro aro sin luz ni rabiza. Zonas 5–6: no obligatorio.</li>
+<li>Zonas 1 a 4: un aro con luz y rabiza; en zona 1, además, otro aro sin luz ni rabiza. Zonas 5 a 7: no obligatorio.</li>
 <li>Útiles: pértiga IOR extensible con bandera, y un respondedor de radar (<b>SART</b>) en el aro, que localiza náufragos y balsas.</li>
 </ul>
 <h3>Balsa salvavidas</h3>
@@ -158,15 +158,15 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 <tr><td class="es">Compás</td><td>1–4</td><td>Sin interferencias eléctricas; tablilla de desvíos en zonas 1–2, revisada cada 5 años</td></tr>
 <tr><td class="es">Compás de marcaciones</td><td>1–2</td><td></td></tr>
 <tr><td class="es">Sextante, cronómetro, diario de navegación</td><td>1</td><td></td></tr>
-<tr><td class="es">Cartas y accesorios</td><td>1–4</td><td>Cartas y portulanos, regla, compás de puntas; derrotero, libro de faros y anuario de mareas (en aguas atlánticas)</td></tr>
-<tr><td class="es">Publicaciones náuticas</td><td>1–4</td><td>Manual SMM, nomenclátor de costeras, Código internacional de señales, libro de radioseñales</td></tr>
-<tr><td class="es">Tabla de señales de salvamento</td><td>1–7</td><td></td></tr>
+<tr><td class="es">Cartas y accesorios</td><td>1–4</td><td>Cartas actualizadas de la zona, portulanos de los puertos que se usen, regla y compás de puntas</td></tr>
+<tr><td class="es">Publicaciones náuticas</td><td>1–4</td><td>Derrotero y libro de faros de la zona, y anuario de mareas (salvo en el Mediterráneo); en zonas 2–3, además, libro de radioseñales; en zona 1, además, manual del servicio móvil marítimo, nomenclátor de estaciones costeras y Código internacional de señales</td></tr>
+<tr><td class="es">Tabla de señales de salvamento</td><td>1–7</td><td>Solo si se lleva equipo de radio</td></tr>
 <tr><td class="es">Bocina de niebla</td><td>1–7</td><td>Manual o de gas (con recambio); ≥20 m de eslora, también campana de ≥200 mm</td></tr>
 <tr><td class="es">Prismáticos</td><td>1–4</td><td></td></tr>
 <tr><td class="es">Barómetro</td><td>1–2</td><td></td></tr>
 <tr><td class="es">Pabellón nacional · linterna estanca con pilas de respeto</td><td>1–7</td><td></td></tr>
 <tr><td class="es">Juego de banderas (mín. C y N)</td><td>1–2</td><td></td></tr>
-<tr><td class="es">Tabla de banderas de señales</td><td>1–7</td><td></td></tr>
+<tr><td class="es">Tabla de banderas de señales</td><td>1–7</td><td>Solo si se lleva equipo de radio</td></tr>
 <tr><td class="es">Reflector de radar</td><td>1–7</td><td>En cascos no metálicos</td></tr>
 </table></div>
 <p class="small">Excepción: los barcos de categoría A o B con puesto de gobierno cerrado llevan compás, cartas, publicaciones y prismáticos también en las zonas 5 a 7 (RD 339/2021, art. 12).</p>
@@ -186,7 +186,7 @@ ${ZONES.map(z=>`<tr><td>${z.z}</td><td>${z.lim}</td><td>${z.bm||"—"}</td><td>$
 <li><b>Uso</b>: quitar el seguro al llegar al fuego; extintor <b>vertical</b>; apuntar a la <b>base de las llamas</b>, de abajo arriba, sin acercarse a menos de unos 3 m. Un extintor portátil se vacía en <b>muy pocos segundos</b> (unos 10–15 s): dosifícalo con descargas cortas.</li>
 </ul>
 <div class="grid2">
-<div class="panel"><h4>Según eslora</h4><ul><li>Cabina cerrada y &lt;10 m: 1 de 34B</li><li>10–15 m: 1 de 34B</li><li>15–20 m: 2 de 34B</li><li>20–24 m: 3 de 34B</li></ul></div>
+<div class="panel"><h4>Según eslora</h4><ul><li>Cabina cerrada y &lt;10 m: 1 de 34B</li><li>10–15 m: 1 de 34B</li><li>15–20 m: 2 de 34B</li><li>20–24 m: 3 de 34B</li><li>Uso comercial y ≥10 m: uno más</li></ul></div>
 <div class="panel"><h4>Según potencia</h4><ul><li>≤25 kW (34 CV): 1 de 34B (no en fueraborda)</li><li>25–220 kW: 1 de 34B</li><li>&gt;220 kW: capacidad total B = 0,3 × kW (250 kW → 75B → 3 de 34B)</li><li>1 kW = 1,36 CV. La eficacia (34B, 55B…) viene en la etiqueta del extintor: mírala ahí, no por los kilos.</li></ul></div>
 </div>
 <p class="small">Barcos con marcado CE: lo que diga el manual del fabricante (que pueden pedirte). Sin marcado CE o con uso comercial: como mínimo las tablas. Sin CE y con motores de gasolina o GLP: <b>sistema fijo</b> de extinción en el compartimento del motor. Con instalación de gas en el interior: <b>detector de gases</b> con alarma luminosa y sonora. Compartimentos de gasolina sin CE: ventilación según norma; si el arranque es eléctrico, <b>forzada</b>, con una placa junto al arranque que recuerde <b>ventilar 4 minutos</b>. Los depósitos de gasolina no forman parte del casco y van protegidos del fuego.</p>

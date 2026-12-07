@@ -197,7 +197,7 @@ No es obligatorio, pero es tan importante como el chaleco: el chaleco te mantien
 Aros salvavidas
 Aro o herradura de polietileno naranja, con luz, el nombre y la matrícula del barco pintados, y rabiza flotante de polipropileno de al menos 30 m (flota, sirve de asidero y no se enreda en la hélice). Conviene una bobina para que salga sin enredos.
 Estibado a popa, con desestiba rápida. La luz es autoadrizable por el peso de las pilas: de noche es la principal guía para el rescate.
-Zonas 1 a 4: un aro con luz y rabiza; en zona 1, además, otro aro sin luz ni rabiza. Zonas 5–6: no obligatorio.
+Zonas 1 a 4: un aro con luz y rabiza; en zona 1, además, otro aro sin luz ni rabiza. Zonas 5 a 7: no obligatorio.
 Útiles: pértiga IOR extensible con bandera, y un respondedor de radar (SART) en el aro, que localiza náufragos y balsas.
 Balsa salvavidas
 
@@ -248,15 +248,15 @@ MATERIAL	ZONAS	NOTAS
 Compás	1–4	Sin interferencias eléctricas; tablilla de desvíos en zonas 1–2, revisada cada 5 años
 Compás de marcaciones	1–2	
 Sextante, cronómetro, diario de navegación	1	
-Cartas y accesorios	1–4	Cartas y portulanos, regla, compás de puntas; derrotero, libro de faros y anuario de mareas (en aguas atlánticas)
-Publicaciones náuticas	1–4	Manual SMM, nomenclátor de costeras, Código internacional de señales, libro de radioseñales
-Tabla de señales de salvamento	1–7	
+Cartas y accesorios	1–4	Cartas actualizadas de la zona, portulanos de los puertos que se usen, regla y compás de puntas
+Publicaciones náuticas	1–4	Derrotero y libro de faros de la zona, y anuario de mareas (salvo en el Mediterráneo); en zonas 2–3, además, libro de radioseñales; en zona 1, además, manual del servicio móvil marítimo, nomenclátor de estaciones costeras y Código internacional de señales
+Tabla de señales de salvamento	1–7	Solo si se lleva equipo de radio
 Bocina de niebla	1–7	Manual o de gas (con recambio); ≥20 m de eslora, también campana de ≥200 mm
 Prismáticos	1–4	
 Barómetro	1–2	
 Pabellón nacional · linterna estanca con pilas de respeto	1–7	
 Juego de banderas (mín. C y N)	1–2	
-Tabla de banderas de señales	1–7	
+Tabla de banderas de señales	1–7	Solo si se lleva equipo de radio
 Reflector de radar	1–7	En cascos no metálicos
 
 Excepción: los barcos de categoría A o B con puesto de gobierno cerrado llevan compás, cartas, publicaciones y prismáticos también en las zonas 5 a 7 (RD 339/2021, art. 12).
@@ -278,6 +278,7 @@ Cabina cerrada y <10 m: 1 de 34B
 10–15 m: 1 de 34B
 15–20 m: 2 de 34B
 20–24 m: 3 de 34B
+Uso comercial y ≥10 m: uno más
 SEGÚN POTENCIA
 ≤25 kW (34 CV): 1 de 34B (no en fueraborda)
 25–220 kW: 1 de 34B
