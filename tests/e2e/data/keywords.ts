@@ -49,7 +49,7 @@ export const KEYWORDS: Record<number, string[]> = {
     "3 litros",
     "categoría de diseño",
     "residen en españa",
-    "5–10 segundos",
+    "no más de 5 segundos",
     "líneas de vida",
     "sart",
     "lista 6.ª",
