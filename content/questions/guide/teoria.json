@@ -605,7 +605,7 @@
     "q": "Un minuto de arco medido sobre el ecuador equivale a…",
     "options": ["1.825 m", "1.852 m", "1.582 m", "1.258 m"],
     "answer": 1,
-    "explanation": "1.852 m: en el ecuador el minuto de longitud vale lo mismo que el de latitud. Las otras cifras son las trampas del examen (gva-0949)."
+    "explanation": "1.852 m: en el ecuador el minuto de longitud vale lo mismo que el de latitud. Las otras cifras son las trampas del examen."
   },
   {
     "id": "g-0993",
