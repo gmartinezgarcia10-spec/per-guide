@@ -626,7 +626,7 @@
       "Un buque con capacidad de maniobra restringida."
     ],
     "answer": 3,
-    "explanation": "⚠ Clave dudosa. Dos rojas en vertical son un buque sin gobierno, que no aparece entre las opciones. La plantilla marca «maniobra restringida» (roja-blanca-roja).",
+    "explanation": "⚠ Clave oficial dudosa. Dos rojas todo horizonte en vertical son un buque sin gobierno, que no está entre las opciones. La plantilla oficial da «maniobra restringida» (que en realidad es roja-blanca-roja): en el examen, marca esa. La app puntúa con la clave oficial.",
     "gva": {
       "index": 160,
       "sittings": ["2021-06"],

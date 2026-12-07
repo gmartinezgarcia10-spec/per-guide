@@ -105,7 +105,7 @@
   {
     "id": "g-0058",
     "topic": "ripa",
-    "q": "El buque que de noche exhibe dos rojas en vertical y, más abajo y a la izquierda, otra roja es…",
+    "q": "El buque que de noche exhibe dos luces rojas todo horizonte en vertical y además su luz roja de costado es…",
     "options": [
       "Con maniobra restringida",
       "Sin gobierno con arrancada, visto por babor",
@@ -113,7 +113,7 @@
       "Pesquero no de arrastre"
     ],
     "answer": 1,
-    "explanation": "La roja de abajo es su luz de costado de babor."
+    "explanation": "Dos rojas en vertical = sin gobierno. Si además se ve una luz de costado, lleva arrancada; la roja es la de babor, así que lo ves por su babor."
   },
   {
     "id": "g-0059",
@@ -845,10 +845,15 @@
   {
     "id": "g-0720",
     "topic": "ripa",
-    "q": "En un canal angosto se navega lo más cerca posible del límite…",
-    "options": ["De babor", "De estribor", "Del centro", "Más profundo"],
+    "q": "En un canal angosto, un velero o un buque de menos de 20 m de eslora…",
+    "options": [
+      "Tiene preferencia por ser más maniobrable",
+      "No estorbará el paso de un buque que solo pueda navegar con seguridad dentro del canal",
+      "Debe navegar por el centro del canal",
+      "Solo puede cruzarlo de noche"
+    ],
     "answer": 1,
-    "explanation": "Regla 9 a)."
+    "explanation": "Regla 9 b): los veleros y los buques de menos de 20 m no deben estorbar a quien solo puede navegar dentro del canal. Su menor calado les deja más sitio para apartarse."
   },
   {
     "id": "g-0721",
@@ -952,10 +957,15 @@
   {
     "id": "g-0729",
     "topic": "ripa",
-    "q": "Un buque alcanza a otro cuando viene desde una marcación mayor de…",
-    "options": ["11,25° a popa del través", "22,5° a popa del través", "45° a proa", "90°"],
-    "answer": 1,
-    "explanation": "De noche solo vería su luz de alcance."
+    "q": "De noche, un buque que alcanza a otro ve de él…",
+    "options": [
+      "Solo la luz de alcance",
+      "La luz de tope y las de costado",
+      "Solo la luz de costado de estribor",
+      "Las de costado y la de alcance"
+    ],
+    "answer": 0,
+    "explanation": "Si vienes desde más de 22,5° a popa del través, quedas fuera de los sectores de tope y costado: solo ves su luz de alcance (blanca, 135° hacia popa). Por eso de noche sabes que estás alcanzando."
   },
   {
     "id": "g-0730",
@@ -1015,15 +1025,15 @@
   {
     "id": "g-0735",
     "topic": "ripa",
-    "q": "Un buque dedicado a la pesca se mantendrá, en lo posible, apartado de…",
+    "q": "Un buque dedicado a la pesca que se cruza con un buque restringido por su calado que exhibe sus señales…",
     "options": [
-      "Un velero",
-      "Un buque sin gobierno y uno de maniobra restringida",
-      "Un buque de motor",
-      "Nadie"
+      "Tiene preferencia sobre él",
+      "Evitará, si las circunstancias lo permiten, estorbar su paso seguro",
+      "Debe pararse hasta que pase",
+      "No tiene ninguna obligación"
     ],
     "answer": 1,
-    "explanation": "Regla 18 c)."
+    "explanation": "Regla 18 d): todos los buques, salvo los sin gobierno y los de maniobra restringida, evitarán estorbar el paso seguro de un buque restringido por su calado. El pesquero también."
   },
   {
     "id": "g-0736",
@@ -1302,10 +1312,15 @@
   {
     "id": "g-0764",
     "topic": "ripa",
-    "q": "Un buque sin gobierno con arrancada exhibe dos rojas en vertical y…",
-    "options": ["Luz de tope", "Costados y alcance", "Una blanca a proa", "Nada más"],
-    "answer": 1,
-    "explanation": "Nunca luz de tope."
+    "q": "Un buque sin gobierno y sin arrancada exhibe de noche…",
+    "options": [
+      "Dos rojas todo horizonte en vertical, sin luces de costado ni de alcance",
+      "Dos rojas en vertical, luces de costado y de alcance",
+      "Roja, blanca y roja en vertical",
+      "Una roja todo horizonte"
+    ],
+    "answer": 0,
+    "explanation": "Sin arrancada apaga costados y alcance y deja solo las dos rojas. Con arrancada añade las de costado y la de alcance (regla 27 a)."
   },
   {
     "id": "g-0765",
@@ -1486,10 +1501,10 @@
   {
     "id": "g-0782",
     "topic": "ripa",
-    "q": "Dos pitadas cortas de un buque de motor a la vista significan…",
-    "options": ["Caigo a estribor", "Caigo a babor", "Estoy dando atrás", "Tengo dudas"],
-    "answer": 1,
-    "explanation": "Regla 34 a)."
+    "q": "Tres pitadas cortas de un buque de motor a la vista significan…",
+    "options": ["Estoy dando atrás", "Caigo a babor", "Caigo a estribor", "Duda sobre sus intenciones"],
+    "answer": 0,
+    "explanation": "Una corta, caigo a estribor; dos, a babor; tres, estoy dando atrás (regla 34 a)."
   },
   {
     "id": "g-0783",
@@ -1510,15 +1525,15 @@
   {
     "id": "g-0785",
     "topic": "ripa",
-    "q": "En un canal angosto, dos largas seguidas de una corta significan…",
+    "q": "En un canal angosto, el buque que va a ser alcanzado contesta que está de acuerdo con…",
     "options": [
-      "Pretendo alcanzarle por su babor",
-      "Pretendo alcanzarle por su estribor",
-      "Conforme",
-      "Me acerco a un recodo"
+      "Larga, corta, larga, corta",
+      "Cinco cortas y rápidas",
+      "Dos largas y una corta",
+      "Una corta"
     ],
-    "answer": 1,
-    "explanation": "Dos largas y dos cortas: por su babor."
+    "answer": 0,
+    "explanation": "Regla 34 c) ii): el alcanzado conforme da una larga, una corta, una larga y una corta. Si duda, cinco cortas y rápidas."
   },
   {
     "id": "g-0786",
@@ -1531,10 +1546,15 @@
   {
     "id": "g-0787",
     "topic": "ripa",
-    "q": "Al menos cinco pitadas cortas y rápidas significan…",
-    "options": ["Socorro", "Duda sobre las intenciones del otro", "Doy atrás", "Fondeado"],
-    "answer": 1,
-    "explanation": "Puede complementarse con cinco destellos."
+    "q": "La señal acústica de duda (al menos cinco pitadas cortas y rápidas) puede completarse con…",
+    "options": [
+      "Al menos cinco destellos cortos y rápidos",
+      "Una luz roja todo horizonte",
+      "Dos destellos largos",
+      "Una bengala blanca"
+    ],
+    "answer": 0,
+    "explanation": "Regla 34 d): la señal de duda puede ir acompañada de una señal luminosa de al menos cinco destellos cortos y rápidos."
   },
   {
     "id": "g-0788",
