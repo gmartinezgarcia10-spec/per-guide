@@ -845,15 +845,15 @@
   {
     "id": "g-0720",
     "topic": "ripa",
-    "q": "En un canal angosto, un velero o un buque de menos de 20 m de eslora…",
+    "q": "Un buque que quiere cruzar un canal angosto…",
     "options": [
-      "Tiene preferencia por ser más maniobrable",
-      "No estorbará el paso de un buque que solo pueda navegar con seguridad dentro del canal",
-      "Debe navegar por el centro del canal",
-      "Solo puede cruzarlo de noche"
+      "No lo cruzará si al hacerlo estorba a un buque que solo puede navegar dentro del canal",
+      "Puede cruzarlo en cualquier momento si da una pitada larga",
+      "Tiene preferencia sobre los que navegan a lo largo del canal",
+      "Debe esperar siempre a que el canal esté libre de buques"
     ],
-    "answer": 1,
-    "explanation": "Regla 9 b): los veleros y los buques de menos de 20 m no deben estorbar a quien solo puede navegar dentro del canal. Su menor calado les deja más sitio para apartarse."
+    "answer": 0,
+    "explanation": "Regla 9 d): no se cruza un canal angosto si con ello se estorba el paso de un buque que solo puede navegar con seguridad dentro de él. Si ese buque duda de las intenciones del que cruza, puede dar la señal de duda."
   },
   {
     "id": "g-0721",
@@ -957,15 +957,15 @@
   {
     "id": "g-0729",
     "topic": "ripa",
-    "q": "De noche, un buque que alcanza a otro ve de él…",
+    "q": "De noche estás alcanzando a otro buque y te vas abriendo hacia su través. ¿Cuándo empiezas a ver una de sus luces de costado?",
     "options": [
-      "Solo la luz de alcance",
-      "La luz de tope y las de costado",
-      "Solo la luz de costado de estribor",
-      "Las de costado y la de alcance"
+      "Al pasar a menos de 22,5° a popa de su través",
+      "En cuanto le ves la luz de alcance",
+      "Solo cuando estás por su proa",
+      "Nunca: un buque alcanzado solo muestra la luz de alcance"
     ],
     "answer": 0,
-    "explanation": "Si vienes desde más de 22,5° a popa del través, quedas fuera de los sectores de tope y costado: solo ves su luz de alcance (blanca, 135° hacia popa). Por eso de noche sabes que estás alcanzando."
+    "explanation": "Las luces de costado cubren desde la proa hasta 22,5° a popa del través. Mientras vienes de más atrás solo ves la de alcance; al entrar en ese sector, ves la de costado de esa banda y dejas de ser «buque que alcanza» solo cuando el adelantamiento ha terminado (regla 13 d)."
   },
   {
     "id": "g-0730",
@@ -1320,7 +1320,7 @@
       "Una roja todo horizonte"
     ],
     "answer": 0,
-    "explanation": "Sin arrancada apaga costados y alcance y deja solo las dos rojas. Con arrancada añade las de costado y la de alcance (regla 27 a)."
+    "explanation": "Sin arrancada apaga costados y alcance y deja solo las dos rojas. Con arrancada añade las de costado y la de alcance, según la regla 27 a."
   },
   {
     "id": "g-0765",
@@ -1501,8 +1501,13 @@
   {
     "id": "g-0782",
     "topic": "ripa",
-    "q": "Tres pitadas cortas de un buque de motor a la vista significan…",
-    "options": ["Estoy dando atrás", "Caigo a babor", "Caigo a estribor", "Duda sobre sus intenciones"],
+    "q": "Un buque de motor a la vista de otro que da atrás con la máquina debe emitir…",
+    "options": [
+      "Tres pitadas cortas",
+      "Una pitada larga",
+      "Dos pitadas cortas",
+      "Cinco pitadas cortas y rápidas"
+    ],
     "answer": 0,
     "explanation": "Una corta, caigo a estribor; dos, a babor; tres, estoy dando atrás (regla 34 a)."
   },
@@ -1551,7 +1556,7 @@
       "Al menos cinco destellos cortos y rápidos",
       "Una luz roja todo horizonte",
       "Dos destellos largos",
-      "Una bengala blanca"
+      "Tres destellos cortos"
     ],
     "answer": 0,
     "explanation": "Regla 34 d): la señal de duda puede ir acompañada de una señal luminosa de al menos cinco destellos cortos y rápidos."
