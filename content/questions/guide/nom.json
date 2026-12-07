@@ -298,9 +298,9 @@
     "id": "g-0277",
     "topic": "nom",
     "q": "Con una caña, para caer a babor la caña se lleva a…",
-    "options": ["Babor", "Estribor", "A babor si es rueda", "Primero a babor y luego al centro"],
+    "options": ["Babor", "Estribor", "Al centro", "Hacia popa"],
     "answer": 1,
-    "explanation": "Con caña se empuja al lado contrario al que quieres caer. Con rueda se gira hacia el lado al que quieres ir."
+    "explanation": "Con caña se empuja al lado contrario al que quieres caer. Con rueda, en cambio, se gira hacia el lado al que quieres ir."
   },
   {
     "id": "g-0278",
@@ -317,8 +317,8 @@
     "options": [
       "Con un timón independiente",
       "Girando el propio motor",
-      "Con la hélice de proa y el timón",
-      "Con un timón de espadilla"
+      "Con las velas",
+      "Con un servotimón"
     ],
     "answer": 1,
     "explanation": "El fueraborda no lleva timón: al girar el motor cambia la dirección del empuje."
@@ -417,9 +417,9 @@
     "id": "g-0452",
     "topic": "nom",
     "q": "Además de las bombas de achique eléctricas, es muy aconsejable llevar…",
-    "options": ["Un cubo con cabo", "Una bomba manual", "Un manguerote extra", "Una hélice de proa"],
+    "options": ["Un molinete de repuesto", "Una bomba manual", "Un manguerote extra", "Una hélice de proa"],
     "answer": 1,
-    "explanation": "La manual funciona aunque falle la electricidad, y achica mucho más que un cubo."
+    "explanation": "La bomba manual funciona aunque falle la electricidad."
   },
   {
     "id": "g-0453",
@@ -448,7 +448,7 @@
     "q": "Un timón cuya pala gira sobre su borde de proa es un timón…",
     "options": ["Compensado", "Ordinario", "Semicompensado", "De rueda"],
     "answer": 1,
-    "explanation": "El ordinario es más sensible pero exige más fuerza. Toda la pala queda a popa del eje (gva-0314)."
+    "explanation": "El ordinario es más sensible pero exige más fuerza. Toda la pala queda a popa del eje de giro (en el compensado, parte queda a proa)."
   },
   {
     "id": "g-0456",
@@ -537,7 +537,7 @@
   {
     "id": "g-0464",
     "topic": "nom",
-    "q": "Para el amarre en un muelle, se entiende por eslora máxima…",
+    "q": "Para calcular la tarifa de amarre en un puerto deportivo, se suele tomar como eslora…",
     "options": [
       "La de flotación",
       "La de la documentación",
@@ -545,7 +545,7 @@
       "La eslora entre perpendiculares"
     ],
     "answer": 2,
-    "explanation": "Dato práctico de puerto, no de examen: los puertos cobran por la longitud total ocupada, con plataformas y salientes."
+    "explanation": "Los puertos cobran por la longitud total ocupada, con plataformas y salientes; la eslora de la documentación excluye las piezas desmontables."
   },
   {
     "id": "g-0465",
