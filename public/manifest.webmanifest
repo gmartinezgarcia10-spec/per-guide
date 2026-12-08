@@ -1,0 +1,16 @@
+{
+  "name": "Guía teórica PER",
+  "short_name": "PER",
+  "description": "Prepara el examen teórico de Patrón de Embarcaciones de Recreo: temario, preguntas de exámenes reales, simulacros y carta del Estrecho.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f8",
+  "theme_color": "#0f2433",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
