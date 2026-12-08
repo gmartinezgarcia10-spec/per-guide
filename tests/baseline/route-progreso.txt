@@ -6,11 +6,11 @@ Todo lo que respondes en los tests de cada tema y en los simulacros cuenta aquí
 ⚠︎ Guardado solo en este navegador.
 
 DOMINADAS
-0 / 2072
+0 / 2078
 0 % del banco
 VISTAS
-0 / 2072
-2072 sin ver todavía
+0 / 2078
+2078 sin ver todavía
 ACIERTOS
 —
 0 respuestas en total
@@ -33,7 +33,7 @@ TEMA	VISTAS	DOMINADAS	ACIERTOS
 1. Nomenclatura náutica	0/154	
 0
 	—	Practicar →
-2. Elementos de amarre y fondeo	0/125	
+2. Elementos de amarre y fondeo	0/131	
 0
 	—	Practicar →
 3. Seguridad en la mar	0/240	
@@ -65,7 +65,7 @@ TEMA	VISTAS	DOMINADAS	ACIERTOS
 	—	Practicar →
 Toca repasar hoy (0)
 Repasar mis fallos (0)
-Preguntas que no he visto (2072)
+Preguntas que no he visto (2078)
 Actividad reciente
 
 Tus últimas 25 respuestas y cuándo vuelve a tocarte cada una.

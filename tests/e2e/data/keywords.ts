@@ -26,7 +26,7 @@ export const KEYWORDS: Record<number, string[]> = {
     "boza",
     "guía-cabos",
     "arriar en banda",
-    "vueltas de rezón",
+    "vuelta de rezón",
     "cote de seguridad",
     "tenedero",
     "potala",
