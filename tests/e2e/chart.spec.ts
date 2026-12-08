@@ -200,3 +200,30 @@ test("Ct por enfilación: the signed answer from the transit", async ({ page }) 
   await page.locator("#chChk").click();
   await expect(page.locator("#chOut")).toContainText("✗ No es eso.");
 });
+
+test("examen de carta: four timed questions, handed in, each explained", async ({ page }) => {
+  await page.locator("#chModes [data-m=exa]").click();
+  await expect(page.locator(PANEL)).toContainText("Hacen falta 2 bien");
+  await page.locator("#chExStart").click();
+  await expect(page.locator(`${PANEL} .ch-exq`)).toHaveCount(4);
+  await expect(page.locator("#chExT")).toHaveText(/^2[78]:\d\d$/);
+  await expect(page.locator(`${PANEL} .opt`)).toHaveCount(16);
+
+  // Answer a, a, a and leave the last blank.
+  for (const k of [0, 1, 2]) await page.locator(`.opt[data-q="${k}"][data-i="0"]`).click();
+  await expect(page.locator(`.opt[data-q="0"][data-i="0"]`)).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("#chExEnd")).toHaveText("Entregar (3/4)");
+  await page.locator("#chExEnd").click();
+
+  const panel = page.locator(PANEL);
+  await expect(panel).toContainText(/[0-3] \/ 4 · (NO )?APTO/);
+  await expect(panel.locator(".steps")).toHaveCount(4);
+  await expect(panel).toContainText("Sin responder.");
+  // A wrong pick names the mistake behind it; the solution is drawn on the chart.
+  const wrong = await panel.locator("p.fail").count();
+  expect(wrong).toBeGreaterThanOrEqual(1);
+  await expect(page.locator(`${WRAP} .ch-sol`)).toHaveCount(2);
+  await page.locator("#chExAgain").click();
+  await expect(page.locator(`${PANEL} .ch-exq`)).toHaveCount(4);
+  await expect(page.locator(`${WRAP} .ch-sol`)).toHaveCount(0);
+});

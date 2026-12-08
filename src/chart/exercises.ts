@@ -64,9 +64,11 @@ export function twoBearings(rand: Rand): TwoBearings {
       bearingLine(MARKS[pair[1]].pos, dv[1]),
     );
     if (!ship || onLand(ship) || distanceToCoast(ship) < 1) continue;
-    const dm = int(rand, -3, 3);
+    // West declination, as in the Strait; |Ct| ≥ 3 so forgetting it moves the fix visibly.
+    const dm = int(rand, -5, -1);
     const dev = int(rand, -5, 5);
     const ct = dm + dev;
+    if (Math.abs(ct) < 3) continue;
     return { ship, marks: pair, dv, da: dv.map((d) => n360(d - ct)) as [number, number], dm, dev, ct };
   }
   throw new Error("twoBearings: no exercise found");
