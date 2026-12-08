@@ -3,6 +3,7 @@
 import { $, $$ } from "../core/dom.ts";
 import { type TwoBearings, twoBearings } from "./exercises.ts";
 import { bearingLine, course, destination, fmtLat, fmtLon, intersectLines, n360, type Pos } from "./geo.ts";
+import { initInstruments, instrumentsHTML } from "./instruments.ts";
 import { MARKS } from "./strait.ts";
 import { chartMarkup, mountChart, toXY, WINDOW } from "./view.ts";
 
@@ -35,6 +36,7 @@ export function practiceHTML(): string {
   return `<div class="widget" id="chPractice"><div class="eyebrow">Interactivo · trabaja sobre la carta del Estrecho</div>
 <div class="seg" id="chModes"><button class="btn sm" data-m="pos" aria-pressed="true">Leer coordenadas</button><button class="btn sm ghost" data-m="rd" aria-pressed="false">Rumbo y distancia</button><button class="btn sm ghost" data-m="dem" aria-pressed="false">Situación por 2 demoras</button></div>
 ${chartMarkup()}
+${instrumentsHTML()}
 <div id="chPanel" class="info" aria-live="polite"></div></div>
 <p class="small muted">Carta dibujada para la app con datos abiertos de la misma zona que la carta 25-C del examen: los faros están donde los sitúan las respuestas de los exámenes reales. Como en cualquier carta Mercator, un minuto de latitud (escala lateral) mide más que uno de longitud (escala de arriba y abajo), y por eso las distancias se miden siempre en la escala lateral. Amplía con + o pellizcando para leer las décimas; las escalas te siguen por los bordes. Con teclado: flechas para moverte, + y − para ampliar, Intro para marcar el centro.<br>Línea de costa © colaboradores de OpenStreetMap (ODbL). Carta de práctica, no apta para navegar.</p>`;
 }
@@ -60,8 +62,12 @@ export function initPractice(root: ParentNode, rand: () => number = Math.random)
   const chart = mountChart(
     wrap,
     (p) => tap(p),
-    () => draw(),
+    () => {
+      draw();
+      tools.redraw();
+    },
   );
+  const tools = initInstruments(box, chart);
 
   const dot = (p: Pos, cls = "") => {
     const [x, y] = toXY(p);

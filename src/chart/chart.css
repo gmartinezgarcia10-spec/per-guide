@@ -221,7 +221,8 @@
   vector-effect: non-scaling-stroke;
 }
 #chPractice .seg button,
-#chPractice .row .btn {
+#chPractice .row .btn,
+#chPractice .ch-instr .btn {
   min-height: 44px;
 }
 .ch-key-a {
@@ -232,4 +233,122 @@
 }
 .ch-stage {
   position: relative;
+}
+/* Instruments (instruments.ts): dividers, ruler, square protractor, loupe. */
+.ch-instr {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: 6px 0;
+}
+.ch-read {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+}
+.ch-h {
+  cursor: grab;
+}
+.ch-h:focus {
+  outline: none;
+}
+.ch-pencil {
+  stroke: var(--ink);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+}
+.ch-prot {
+  fill: var(--paper);
+  fill-opacity: 0.35;
+  stroke: var(--ink);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.ch-ptick {
+  stroke: var(--ink);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.ch-ptext {
+  font-family: var(--mono);
+  fill: var(--ink);
+}
+.ch-rule {
+  fill: var(--sea);
+  fill-opacity: 0.18;
+  stroke: var(--sea);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.ch-edge {
+  stroke: var(--sea);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+.ch-knob {
+  fill: var(--paper);
+  fill-opacity: 0.6;
+  stroke: var(--sea);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.ch-knob.move {
+  fill: var(--sea);
+  fill-opacity: 0.35;
+}
+.ch-leg {
+  stroke: var(--ink);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+.ch-tipring {
+  fill: transparent;
+  stroke: var(--accent);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+  vector-effect: non-scaling-stroke;
+}
+.ch-tip {
+  fill: var(--accent);
+}
+.ch-h:focus-visible .ch-knob,
+.ch-h:focus-visible .ch-tipring,
+.ch-h:focus-visible .ch-prot {
+  stroke: var(--sea);
+  stroke-width: 3;
+}
+.ch-loupe {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  pointer-events: none;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.3);
+}
+.ch-loupe.right {
+  left: auto;
+  right: 8px;
+}
+.ch-loupe[hidden] {
+  display: none;
+}
+.ch-loupe svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ch-loupe::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(var(--accent), var(--accent)) center / 1px 30% no-repeat,
+    linear-gradient(var(--accent), var(--accent)) center / 30% 1px no-repeat;
 }
