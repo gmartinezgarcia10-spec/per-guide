@@ -155,3 +155,48 @@ test("at full view a phone tap doesn't claim tenths of a minute", async ({ page 
   // Rounded to 0,5′ or 1′.
   expect((got.lat * 2) % 1).toBeCloseTo(0, 6);
 });
+
+test("pasar a X millas: wrong, then the worked solution, then the right Ra", async ({ page }) => {
+  await page.locator("#chModes [data-m=pas]").click();
+  await expect(page.locator(PANEL)).toContainText("Das rumbo para pasar a");
+  await page.locator("#chChk").click();
+  await expect(page.locator("#chOut")).toContainText("Escribe un número");
+
+  await page.locator("#chSol").click();
+  const steps = await page.locator("#chOut .steps").innerText();
+  const ra = /Ra = Rv − Ct = .* = (\d{3})°/.exec(steps)?.[1];
+  expect(ra).toBeDefined();
+  // The solution is drawn: start, track and the distance circle.
+  await expect(page.locator(`${WRAP} .ch-sol`)).toHaveCount(1);
+  await expect(page.locator(`${WRAP} circle.ch-aux`)).toHaveCount(1);
+
+  const wrong = String((Number(ra) + 10) % 360);
+  await page.locator("#chAns").fill(wrong);
+  await page.locator("#chChk").click();
+  await expect(page.locator("#chOut")).toContainText("✗ No es eso.");
+  await page.locator("#chAns").fill(`${ra}°`);
+  await page.locator("#chAns").press("Enter");
+  await expect(page.locator("#chOut")).toContainText("✓ Correcto.");
+
+  await page.locator("#chNew").click();
+  await expect(page.locator("#chOut")).toBeEmpty();
+  await expect(page.locator(`${WRAP} .ch-sol`)).toHaveCount(0);
+});
+
+test("Ct por enfilación: the signed answer from the transit", async ({ page }) => {
+  await page.locator("#chModes [data-m=enf]").click();
+  await expect(page.locator(PANEL)).toContainText("enfilación");
+  await page.locator("#chSol").click();
+  const steps = await page.locator("#chOut .steps").innerText();
+  const ct = /Ct = Dv − Da = .* = ([+−]\d+)°/.exec(steps)?.[1];
+  expect(ct).toBeDefined();
+  // Typed with an ASCII minus or a typographic one, both count.
+  await page.locator("#chAns").fill((ct ?? "").replace("−", "-"));
+  await page.locator("#chChk").click();
+  await expect(page.locator("#chOut")).toContainText("✓ Correcto.");
+  // The opposite sign is the classic mistake.
+  const flipped = (ct ?? "").startsWith("+") ? (ct ?? "").replace("+", "-") : (ct ?? "").replace("−", "+");
+  await page.locator("#chAns").fill(flipped);
+  await page.locator("#chChk").click();
+  await expect(page.locator("#chOut")).toContainText("✗ No es eso.");
+});

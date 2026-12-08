@@ -369,3 +369,18 @@
     linear-gradient(var(--accent), var(--accent)) center / 1px 30% no-repeat,
     linear-gradient(var(--accent), var(--accent)) center / 30% 1px no-repeat;
 }
+/* Exercises with a typed answer (practice.ts: pasar a X millas, Ct por enfilación). */
+.ch-ans {
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ch-ans input {
+  width: 6em;
+  min-height: 44px;
+  font: 16px var(--mono);
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink);
+}
