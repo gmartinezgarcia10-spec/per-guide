@@ -29,19 +29,28 @@ test("the sound quiz offers the four meanings of the signal's group and marks th
   await box.locator("#sqPlay").click();
 });
 
-test("each context group has exactly the right four meanings", async ({ page, open }) => {
+test("options always come from the signal's own context; one long blast means different things", async ({
+  page,
+  open,
+}) => {
   await open("tema/6");
   const box = page.locator("#sq");
   const seen = new Map<string, Set<string>>();
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 40; i++) {
     const ctx = (await box.locator("#sqCtx").innerText()).split(" Oyes")[0] ?? "";
     const opts = await box.locator(".opt").allInnerTexts();
-    const prev = seen.get(ctx);
-    if (prev) expect(new Set(opts)).toEqual(prev);
-    else seen.set(ctx, new Set(opts));
+    expect(new Set(opts).size).toBe(4);
+    const all = seen.get(ctx) ?? new Set<string>();
+    for (const o of opts) all.add(o);
+    seen.set(ctx, all);
     await box.locator("#sqNext").click();
   }
-  expect([...(seen.get("En un canal angosto o paso estrecho.") ?? [])]).toContain(
-    "Conforme, puede alcanzarme",
-  );
+  const canal = seen.get("En un canal angosto o paso estrecho.") ?? new Set();
+  const niebla = seen.get("Con visibilidad reducida (niebla, chubascos…).") ?? new Set();
+  expect(canal.size).toBe(4);
+  expect(canal).toContain("Me acerco a un recodo");
+  expect(niebla.size).toBeLessThanOrEqual(5);
+  // In fog the same single long blast is a power-driven vessel making way (rule 35a).
+  expect([...canal]).not.toContain("Buque de propulsión mecánica con arrancada");
+  for (const o of niebla) expect([...canal]).not.toContain(o);
 });
