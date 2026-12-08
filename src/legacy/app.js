@@ -6,7 +6,7 @@
 "use strict";
 const {$,$$,store,T,TBY,CH,Q,shuffle,esc,PAPERS,RQ}=PER;
 const qid=q=>q.id; /* F6: progress is keyed by permanent id; old keys are migrated (src/core/progress.ts) */
-const LEGACY=PER.legacyKeyMap(Q);const migrate=o=>PER.migrateProgress(o,LEGACY);
+const LEGACY=PER.legacyKeyMap(Q);
 const PNAME=Object.fromEntries(PAPERS.map(p=>[p[0],p[1]]));
 let SRC=store.get("src","all");
 const inSrc=q=>SRC==="all"||(SRC==="real")===!!q[5];
@@ -20,21 +20,11 @@ function srcBar(el,onChange){const draw=()=>{el.innerHTML=`<span class="small mu
 const L="ABCD";
 
 /* ================= progress state (local + account) ================= */
-const blank=()=>({v:3,stats:{},best:{},hist:[],checks:{},papers:{},log:[],cur:null,lastTema:null,upd:0});
-let S=Object.assign(blank(),store.get("state",null)||{});
-/* migrate earlier per2:* keys once */
-if(!S.upd){const st=store.get("stats",null),b=store.get("best",null),h=store.get("hist",null),c=store.get("checks",null);
-  if(st)Object.keys(st).forEach(k=>S.stats[k]=[st[k][0],st[k][1],st[k][1]>0]);if(b)S.best=b;if(h)S.hist=h;if(c)S.checks=c;}
-S=migrate(S);{const raw=store.get("state",null);if(raw&&raw.v!==S.v)store.set("state",S)} /* F6: persist the id-keyed state once */
+/* src/app/state.ts: load (with the pre-v3 split keys), merge, record. */
+let S;{const L0=PER.state.loadState((k,d)=>store.get(k,d),LEGACY);S=L0.state;if(L0.persisted)store.set("state",S)} /* F6: persist the id-keyed state once */
 let sync={mode:"local",msg:"Guardado solo en este navegador."};
 let dbDoc=null,writing=false,dirty=false,tmr=null;
-function merge(a,b){a=migrate(a);b=migrate(b);const o=blank();o.stats={...a.stats};
-  Object.entries(b.stats||{}).forEach(([k,v])=>{const x=o.stats[k];if(!x||v[0]>x[0])o.stats[k]=v});
-  o.best={...a.best};Object.entries(b.best||{}).forEach(([k,v])=>o.best[k]=Math.max(o.best[k]||0,v));
-  const seen=new Set();o.hist=[...(a.hist||[]),...(b.hist||[])].filter(h=>{if(seen.has(h.d))return false;seen.add(h.d);return true}).sort((x,y)=>x.d-y.d).slice(-60);
-  o.checks={...(a.checks||{}),...(b.checks||{})};const lg=new Set();o.log=[...(a.log||[]),...(b.log||[])].filter(x=>{const k=x[0]+x[1];if(lg.has(k))return false;lg.add(k);return true}).sort((x,y)=>x[0]-y[0]).slice(-300);
-  o.cur=[a.cur,b.cur].filter(Boolean).sort((x,y)=>y.ts-x.ts)[0]||null;o.lastTema=(b.upd||0)>(a.upd||0)?(b.lastTema||a.lastTema):(a.lastTema||b.lastTema);
-  o.papers={...(a.papers||{})};Object.entries(b.papers||{}).forEach(([k,v])=>{const x=o.papers[k];if(!x||v.best>x.best)o.papers[k]=v});o.upd=Math.max(a.upd||0,b.upd||0);return o}
+const merge=(a,b)=>PER.state.mergeStates(a,b,LEGACY);
 async function flush(){if(!dbDoc||writing)return;writing=true;dirty=false;
   try{await dbDoc.set({state:JSON.stringify(S)});sync={mode:"cloud",msg:"Guardado en tu cuenta de Claude: lo verás en cualquier dispositivo con la misma cuenta."}}
   catch(e){sync={mode:"local",msg:"No se ha podido guardar en tu cuenta; queda guardado en este navegador."};dbDoc=null}
@@ -55,8 +45,7 @@ async function connect(){
 }
 function renderSync(){const cloud=sync.mode==="cloud";const t=(cloud?"☁︎ ":"⚠︎ ")+sync.msg;
   const a=$("#syncLine");if(a){a.textContent=t;a.className="small "+(cloud?"pass":"")}const b=$("#saveState");if(b)b.textContent=t}
-const record=(q,ok)=>{const k=qid(q);const now=Date.now();S.stats[k]=PER.srs.review(S.stats[k],ok,now); /* src/learn/srs.ts */
-  S.log=S.log||[];S.log.push([now,k,ok?1:0]);if(S.log.length>300)S.log.splice(0,S.log.length-300);save()};
+const record=(q,ok)=>{PER.state.recordAnswer(S,qid(q),ok,Date.now());save()}; /* src/app/state.ts */
 const QMAP={};Q.forEach(q=>QMAP[qid(q)]=q);
 const dueQs=()=>{const now=Date.now();return Q.filter(q=>PER.srs.isDue(S.stats[qid(q)],now))};
 const ago=ts=>{const m=Math.round((Date.now()-ts)/6e4);if(m<1)return "ahora mismo";if(m<60)return `hace ${m} min`;const h=Math.round(m/60);if(h<24)return `hace ${h} h`;const d=Math.round(h/24);return d===1?"ayer":`hace ${d} días`};
@@ -256,7 +245,7 @@ $("#expBtn").addEventListener("click",async()=>{const data=JSON.stringify(S);con
   let dl=null;try{dl=await window.claude?.use?.("downloads")}catch(e){}
   try{if(dl){await dl.save({filename:name,data});$("#bkMsg").textContent="Archivo guardado."}else{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));a.download=name;a.click();$("#bkMsg").textContent="Descarga iniciada."}}catch(e){$("#bkMsg").textContent="No se ha guardado el archivo."}});
 $("#impIn").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;try{const o=JSON.parse(await f.text());if(!o.stats)throw 0;S=merge(S,o);save();refreshViews();$("#bkMsg").textContent="Progreso importado y combinado con el actual."}catch(x){$("#bkMsg").textContent="Ese archivo no es un progreso válido."}e.target.value=""});
-$("#resetBtn").addEventListener("click",e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Pulsa otra vez para confirmar";setTimeout(()=>{b.dataset.c="";b.textContent="Borrar todo mi progreso"},4000);return}S=blank();S.upd=Date.now();save();b.dataset.c="";b.textContent="Borrar todo mi progreso";refreshViews();$("#bkMsg").textContent="Progreso borrado."});
+$("#resetBtn").addEventListener("click",e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Pulsa otra vez para confirmar";setTimeout(()=>{b.dataset.c="";b.textContent="Borrar todo mi progreso"},4000);return}S=PER.state.blankState();S.upd=Date.now();save();b.dataset.c="";b.textContent="Borrar todo mi progreso";refreshViews();$("#bkMsg").textContent="Progreso borrado."});
 
 /* ================= save dialog ================= */
 const dlg=$("#saveDlg");
