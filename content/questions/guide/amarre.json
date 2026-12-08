@@ -3,9 +3,9 @@
     "id": "g-0010",
     "topic": "amarre",
     "q": "La máquina de eje horizontal para virar la cadena del ancla es el…",
-    "options": ["Estopor", "Molinete", "Cabrestante", "Chigre"],
+    "options": ["Estopor", "Molinete", "Cabrestante", "Cabirón"],
     "answer": 1,
-    "explanation": "Molinete es horizontal; cabrestante, vertical; el estopor trinca la cadena."
+    "explanation": "El molinete es de eje horizontal y el cabrestante de eje vertical. El cabirón es solo el tambor del molinete para cabos, y el estopor trinca la cadena."
   },
   {
     "id": "g-0011",
@@ -29,7 +29,7 @@
     "q": "Para unir dos cabos de distinta mena se usa la…",
     "options": ["Vuelta de escota", "Nudo llano", "Ballestrinque", "Nudo de ocho"],
     "answer": 0,
-    "explanation": "El nudo llano es para cabos de igual mena."
+    "explanation": "La vuelta de escota une cabos de distinta mena; el llano, de igual mena."
   },
   {
     "id": "g-0014",
@@ -42,10 +42,10 @@
   {
     "id": "g-0015",
     "topic": "amarre",
-    "q": "Con cadena y buen tiempo, la longitud mínima a filar es aproximadamente…",
-    "options": ["Igual a la sonda", "3 veces la sonda", "10 veces la sonda", "La mitad de la eslora"],
+    "q": "Fondeando con cadena y buen tiempo, ¿cuánta cadena se fila como mínimo?",
+    "options": ["Igual a la sonda", "Unas 3 veces la sonda", "10 veces la sonda", "La mitad de la eslora"],
     "answer": 1,
-    "explanation": "Unas 3 veces la sonda con cadena, 5 o más con cabo."
+    "explanation": "Normalmente 3–4 veces la sonda con cadena; con mal tiempo, viento fuerte o corriente, 5–6 veces; con cabo, más."
   },
   {
     "id": "g-0016",
@@ -53,7 +53,7 @@
     "q": "El cabo con boya que se hace firme a la cruz del ancla para recuperarla si se engancha es el…",
     "options": ["Orinque", "Calabrote", "Chicote", "Rezón"],
     "answer": 0,
-    "explanation": "Orinque."
+    "explanation": "El orinque permite levar el ancla tirando de la cruz si se enroca, y su boyarín marca dónde está."
   },
   {
     "id": "g-0127",
@@ -115,9 +115,14 @@
     "id": "g-0134",
     "topic": "amarre",
     "q": "Para comprobar que un barco fondeado no garrea se utilizan…",
-    "options": ["Demoras a astros", "Enfilaciones o la alarma de fondeo del GPS", "La sonda", "La corredera"],
+    "options": [
+      "Demoras a astros",
+      "Enfilaciones, marcaciones o distancias a tierra",
+      "El barómetro",
+      "La corredera"
+    ],
     "answer": 1,
-    "explanation": "Si la enfilación cambia, garreas."
+    "explanation": "Si la enfilación, la marcación o la distancia a tierra cambian, el barco garrea. También ayuda la alarma de fondeo del GPS."
   },
   {
     "id": "g-0135",
@@ -125,7 +130,7 @@
     "q": "El tipo de fondo con peor tenedero (menos agarre) es…",
     "options": ["Arena", "Fango", "Roca o algas", "Arena y conchuela"],
     "answer": 2,
-    "explanation": "Roca y algas agarran mal."
+    "explanation": "En roca el ancla no se clava y en las algas resbala; arena y fango son buenos tenederos."
   },
   {
     "id": "g-0136",
@@ -133,15 +138,15 @@
     "q": "Cobrar un cabo significa…",
     "options": ["Soltarlo poco a poco", "Recogerlo tirando de él", "Hacerlo firme", "Adujarlo"],
     "answer": 1,
-    "explanation": "Lascar = soltar poco a poco."
+    "explanation": "Cobrar es tirar del cabo para recogerlo o tensarlo; lascar es aflojarlo poco a poco."
   },
   {
     "id": "g-0137",
     "topic": "amarre",
-    "q": "El nudo para hacer firme rápidamente un cabo a un candelero es el…",
+    "q": "Para hacer firme el cabo de una defensa a un candelero se usa el…",
     "options": ["As de guía", "Ballestrinque", "Nudo llano", "Vuelta de escota"],
     "answer": 1,
-    "explanation": "Ballestrinque: ideal para las defensas."
+    "explanation": "Ballestrinque, rematado con un cote: rápido de hacer y de ajustar de altura."
   },
   {
     "id": "g-0138",
@@ -179,17 +184,17 @@
     "id": "g-0285",
     "topic": "amarre",
     "q": "El largo de popa impide principalmente que el barco…",
-    "options": ["Avance", "Retroceda", "Se acerque", "Gire"],
+    "options": ["Avance", "Retroceda", "Se separe del muelle", "Gire"],
     "answer": 0,
-    "explanation": "Va desde la popa hacia atrás."
+    "explanation": "El largo de popa sale de la popa hacia atrás: impide que el barco avance."
   },
   {
     "id": "g-0286",
     "topic": "amarre",
-    "q": "La pieza del muelle donde se encapilla una amarra es el…",
+    "q": "La pieza del muelle donde se encapilla una amarra es:",
     "options": ["Bita", "Noray", "Cornamusa", "Escobén"],
     "answer": 1,
-    "explanation": "Noray en el muelle, bita a bordo."
+    "explanation": "El noray (o bolardo) está en el muelle; la bita y la cornamusa, a bordo; el escobén es el paso de la cadena."
   },
   {
     "id": "g-0287",
@@ -227,9 +232,9 @@
     "id": "g-0291",
     "topic": "amarre",
     "q": "El nudo llano se usa para unir dos cabos…",
-    "options": ["De distinta mena", "De igual mena", "De acero", "Mojados"],
+    "options": ["De distinta mena", "De igual mena", "Solo de fibra natural", "Solo de acero"],
     "answer": 1,
-    "explanation": "De distinta mena: vuelta de escota."
+    "explanation": "El llano une cabos de igual mena; para distinta mena, la vuelta de escota."
   },
   {
     "id": "g-0292",
@@ -253,7 +258,7 @@
     "q": "Soltar cadena del ancla se dice…",
     "options": ["Levar", "Filar", "Garrear", "Bornear"],
     "answer": 1,
-    "explanation": "Filar."
+    "explanation": "Filar es soltar cadena o cabo; levar es subir el ancla; garrear, que el ancla se arrastre; bornear, girar alrededor del ancla."
   },
   {
     "id": "g-0295",
@@ -267,7 +272,12 @@
     "id": "g-0296",
     "topic": "amarre",
     "q": "Al fondear, el ancla se larga cuando el barco…",
-    "options": ["Avanza a toda máquina", "Está parado y empieza a ir atrás", "Va de costado", "Planea"],
+    "options": [
+      "Avanza con mucha arrancada",
+      "Está parado y empieza a ir atrás",
+      "Va de costado",
+      "Va avante con arrancada"
+    ],
     "answer": 1,
     "explanation": "Así la cadena no cae encima del ancla."
   },
@@ -309,15 +319,20 @@
     "q": "El tramo de cadena de la línea de fondeo debe ser, como mínimo…",
     "options": ["La mitad de la eslora", "Igual a la eslora", "El doble de la eslora", "5 m"],
     "answer": 1,
-    "explanation": "Salvo en barcos de menos de 6 m, que pueden llevar solo estacha."
+    "explanation": "RD 339/2021, art. 11: el tramo de cadena, al menos igual a la eslora, salvo en embarcaciones de 6 m o menos, que pueden llevar toda la línea de estacha."
   },
   {
     "id": "g-0475",
     "topic": "amarre",
-    "q": "Un molinete cuyo eje es vertical se llama…",
-    "options": ["Chigre", "Cabrestante", "Cabirón", "Barbotén"],
-    "answer": 1,
-    "explanation": "Molinete (chigre): eje horizontal. Cabrestante: eje vertical."
+    "q": "¿Qué diferencia el cabrestante del molinete?",
+    "options": [
+      "El cabrestante tiene el eje vertical",
+      "El cabrestante solo vira cabos",
+      "El cabrestante es manual",
+      "No hay diferencia"
+    ],
+    "answer": 0,
+    "explanation": "Molinete: eje horizontal. Cabrestante: eje vertical. Los dos pueden virar cadena o cabo."
   },
   {
     "id": "g-0476",
@@ -397,7 +412,7 @@
     "q": "El ancla destrincada, colgando y lista para fondear está…",
     "options": ["A pique", "A la pendura", "Clara", "Al pelo"],
     "answer": 1,
-    "explanation": "A la pendura."
+    "explanation": "A la pendura: suelta y colgando, lista para dar fondo. A pique: la cadena vertical sobre el ancla aún clavada. Clara: el ancla ya arriba y limpia."
   },
   {
     "id": "g-0486",
@@ -418,10 +433,10 @@
   {
     "id": "g-0488",
     "topic": "amarre",
-    "q": "El peso sólido depositado en el fondo para sujetar una boya de amarre es el…",
+    "q": "Para sujetar una boya de amarre, en el fondo hay un…",
     "options": ["Rezón", "Muerto", "Orinque", "Lastre de quilla"],
     "answer": 1,
-    "explanation": "Del muerto salen las cadenas o cabos que sujetan las boyas."
+    "explanation": "El muerto es un peso (piedra, hierro u hormigón) en el fondo; de él sale la cadena o cabo de la boya."
   },
   {
     "id": "g-0489",
@@ -450,10 +465,10 @@
   {
     "id": "g-0492",
     "topic": "amarre",
-    "q": "Aflojar un poco un cabo que estaba tenso es…",
-    "options": ["Arriar en banda", "Lascar", "Largar", "Templar"],
+    "q": "Aflojar poco a poco un cabo que está tenso es…",
+    "options": ["Cobrar", "Lascar", "Tesar", "Adujar"],
     "answer": 1,
-    "explanation": "Lascar: aflojar un poco."
+    "explanation": "Lascar es aflojar o dar cabo poco a poco; cobrar es recogerlo, tesar tensarlo y adujar recogerlo en rollos."
   },
   {
     "id": "g-0493",
@@ -483,9 +498,9 @@
     "id": "g-0496",
     "topic": "amarre",
     "q": "Para afirmar un cabo de fondeo a un ancla pequeña, protegiéndolo del roce con la argolla, se usan…",
-    "options": ["Vueltas de rezón", "Un nudo llano", "Un ballestrinque", "Un as de guía"],
+    "options": ["Vuelta de rezón", "Un nudo llano", "Un ballestrinque", "Un as de guía"],
     "answer": 0,
-    "explanation": "Vueltas de rezón."
+    "explanation": "La vuelta de rezón da dos vueltas a la argolla antes de rematar, y así el cabo no roza."
   },
   {
     "id": "g-0497",
@@ -498,10 +513,10 @@
   {
     "id": "g-0498",
     "topic": "amarre",
-    "q": "El nudo para hacer una gaza no corrediza y encapillar un cabo es el…",
+    "q": "Para hacer una gaza fija (que no corre) en el chicote de un cabo, ¿qué nudo se usa?",
     "options": ["Ballestrinque", "As de guía", "Nudo llano", "Vuelta de rezón"],
     "answer": 1,
-    "explanation": "El nudo más usado a bordo."
+    "explanation": "As de guía: la gaza no se cierra al tirar y se deshace fácilmente. El ballestrinque es para hacer firme a un poste."
   },
   {
     "id": "g-0499",
@@ -514,7 +529,7 @@
       "La zona de borneo"
     ],
     "answer": 1,
-    "explanation": "Tenedero."
+    "explanation": "El tenedero es el fondo donde se clava el ancla; un buen tenedero (fango o arena) agarra bien."
   },
   {
     "id": "g-0500",
@@ -528,9 +543,9 @@
     "id": "g-0501",
     "topic": "amarre",
     "q": "El mayor riesgo de fondear en roca es que el ancla…",
-    "options": ["Garree", "Se enroque y no pueda levarse", "Zarpe sola", "Se doble"],
+    "options": ["Se entierre en el fango", "Se enroque y no pueda levarse", "Zarpe sola", "Se doble"],
     "answer": 1,
-    "explanation": "Por eso conviene el orinque."
+    "explanation": "En roca el ancla puede enrocarse; por eso conviene llevar orinque."
   },
   {
     "id": "g-0502",
@@ -591,14 +606,9 @@
     "id": "g-0507",
     "topic": "amarre",
     "q": "El radio del círculo de borneo NO depende de…",
-    "options": [
-      "La cadena filada",
-      "La fuerza del viento o la corriente",
-      "La obra muerta del barco",
-      "El color del casco"
-    ],
+    "options": ["La cadena filada", "La fuerza del viento o la corriente", "La sonda", "El peso del ancla"],
     "answer": 3,
-    "explanation": "Depende de la cadena, del viento/corriente y de la obra muerta."
+    "explanation": "El radio depende de la cadena filada, de la sonda (cuánta queda horizontal) y de la eslora; el viento y la corriente deciden hacia dónde bornea. El peso del ancla no cambia el círculo."
   },
   {
     "id": "g-0508",
@@ -617,14 +627,9 @@
     "id": "g-0509",
     "topic": "amarre",
     "q": "¿Qué barcos bornean más rápido?",
-    "options": [
-      "Los veleros",
-      "Las lanchas a motor, con más obra muerta y menos obra viva",
-      "Los de quilla larga",
-      "Todos igual"
-    ],
+    "options": ["Los veleros", "Las lanchas a motor", "Los de quilla larga", "Todos igual"],
     "answer": 1,
-    "explanation": "La obra muerta les da más superficie al viento."
+    "explanation": "Tienen más obra muerta (superficie al viento) y menos obra viva (agarre en el agua): giran antes."
   },
   {
     "id": "g-0510",
@@ -717,8 +722,71 @@
     "id": "g-0519",
     "topic": "amarre",
     "q": "Tras levar, hay que estibar el ancla rápido para que no…",
-    "options": ["Se oxide", "Golpee la roda o las amuras", "Se enrede el orinque", "Se suelte el barbotén"],
+    "options": [
+      "Se trabe el estopor",
+      "Golpee la roda o las amuras",
+      "Se enrede el orinque",
+      "Se suelte el barbotén"
+    ],
     "answer": 1,
     "explanation": "Un ancla colgando golpea el casco."
+  },
+  {
+    "id": "g-1117",
+    "topic": "amarre",
+    "q": "Los bloques de piedra, hierro u hormigón del fondo que sujetan boyas y amarres también se llaman…",
+    "options": ["Orinques", "Potalas", "Candeleros", "Noráis"],
+    "answer": 1,
+    "explanation": "Muerto o potala: el peso del fondo del que sale la cadena de la boya."
+  },
+  {
+    "id": "g-1118",
+    "topic": "amarre",
+    "q": "En el examen, el cabo o cadena que une una boya a su muerto se llama…",
+    "options": ["Boza", "Orinque", "Rezón", "Codera"],
+    "answer": 1,
+    "explanation": "Orinque es también el cabo que va de la cruz del ancla a un boyarín."
+  },
+  {
+    "id": "g-1119",
+    "topic": "amarre",
+    "q": "Para acortar un cabo sin cortarlo se usa la…",
+    "options": ["Margarita", "Vuelta de escota", "Ballestrinque", "Nudo llano"],
+    "answer": 0,
+    "explanation": "La margarita acorta un cabo o deja fuera de trabajo un tramo dañado. En el examen aparece mucho como distractor."
+  },
+  {
+    "id": "g-1120",
+    "topic": "amarre",
+    "q": "Las defensas se colocan…",
+    "options": [
+      "A la altura del punto de contacto con el muelle",
+      "Siempre en la popa",
+      "Por encima de la borda",
+      "Solo en la proa"
+    ],
+    "answer": 0,
+    "explanation": "Donde el casco tocaría el muelle o el pantalán, sobre todo en la parte más ancha."
+  },
+  {
+    "id": "g-1121",
+    "topic": "amarre",
+    "q": "Al virar el largo de proa, el barco…",
+    "options": [
+      "Acerca la proa al muelle y se mueve hacia proa",
+      "Se aleja del muelle por la proa",
+      "Se mueve hacia popa",
+      "No se mueve"
+    ],
+    "answer": 0,
+    "explanation": "Al virar una amarra, el barco va hacia donde va el cabo: la proa se acerca al muelle, la popa se abre y el barco avanza."
+  },
+  {
+    "id": "g-1122",
+    "topic": "amarre",
+    "q": "Que el ancla «filó por ojo» significa que…",
+    "options": ["Se perdió toda la cadena con el ancla", "Se enrocó", "Garreó", "Quedó a pique"],
+    "answer": 0,
+    "explanation": "Se soltó toda la cadena hasta el final y, sin el chicote firme a bordo, se perdieron cadena y ancla."
   }
 ]

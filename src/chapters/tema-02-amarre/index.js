@@ -80,10 +80,11 @@ sections:[
 <div><p><b>Cómo hacer firme en una cornamusa</b>: entra el cabo por el lado más alejado de la carga, da una vuelta completa a la base, después uno o dos «ochos» por encima de los cuernos, y termina con una vuelta mordida (el cabo pasa por debajo de sí mismo). Así se puede soltar aunque esté en tensión.</p></div></div>
 <div class="tablewrap"><table>
 <tr><th>Nudo</th><th>Para qué sirve</th><th>Lo que pregunta el examen</th></tr>
+<tr><td class="es">Margarita</td><td>Acortar un cabo sin cortarlo, o dejar fuera de trabajo un tramo dañado. En el examen nunca es la respuesta para gazas, uniones ni defensas</td><td>Acortar</td></tr>
 <tr><td class="es">As de guía</td><td>Gaza fija, no corrediza, para encapillar un cabo (en un noray, alrededor de una persona). El más usado a bordo, sobre todo en vela</td><td>«El rey de los nudos»; no se corre</td></tr>
 <tr><td class="es">Ballestrinque</td><td>Hacer firme el chicote: a una bita (amarras) o a un pasamanos o candelero (cabos de las defensas). Se remata con un <b>cote de seguridad</b></td><td>Defensas; termina con cote</td></tr>
 <tr><td class="es">Nudo llano</td><td>Unir por los chicotes dos cabos de <b>igual</b> mena</td><td>Igual mena</td></tr>
-<tr><td class="es">Vueltas de rezón</td><td>Afirmar una amarra a una argolla protegiendo el cabo del roce. Muy usado para unir el cabo de fondeo a un ancla pequeña</td><td>Argolla · ancla pequeña</td></tr>
+<tr><td class="es">Vuelta de rezón</td><td>Afirmar una amarra a una argolla protegiendo el cabo del roce. Muy usado para unir el cabo de fondeo a un ancla pequeña</td><td>Argolla · ancla pequeña</td></tr>
 <tr><td class="es">Vuelta de escota</td><td>Unir dos cabos de <b>distinta</b> mena</td><td>Distinta mena</td></tr>
 <tr><td class="es">Nudo de ocho</td><td>Tope en un chicote para que no se escape por una polea o guía</td><td>Nudo de tope</td></tr>
 <tr><td class="es">Vuelta redonda y dos medios cotes</td><td>Hacer firme a una argolla o boya, aguantando tensión</td><td>Para argollas</td></tr>
@@ -97,16 +98,17 @@ sections:[
 <button class="btn sm ghost wind" data-w="proa">de proa</button><button class="btn sm ghost wind" data-w="popa">de popa</button><button class="btn sm ghost wind" data-w="tierra">desde el muelle</button><button class="btn sm ghost wind" data-w="mar">desde el mar</button></div>
 <div class="info" id="amInfo">Toca una amarra.</div></div>
 <div class="key"><b>Regla para no fallar.</b> El <b>largo</b> va hacia fuera (proa hacia delante, popa hacia atrás). El <b>esprín</b> va «cruzado» hacia el centro del barco: el de proa hacia popa y el de popa hacia proa. Cada cabo impide el movimiento <i>contrario</i> a hacia donde apunta desde el barco.</div>
+<p class="small">Al <b>virar</b> una amarra, el barco se mueve hacia donde va el cabo: virar el largo de proa acerca la proa al muelle, abre la popa y lleva el barco hacia proa. Al <b>bolardo</b> también se le llama noray; una <b>pasteca</b> es un motón que se abre por un costado para meter el cabo por su seno.</p>
 <h3>Elementos de amarre</h3>
 <div class="tablewrap"><table>
 <tr><th>Elemento</th><th>Qué es</th></tr>
 <tr><td class="es">Noray</td><td>Pieza de hierro fundido fijada al <b>muelle</b> para sujetar las amarras</td></tr>
 <tr><td class="es">Bita</td><td>Pieza cilíndrica y sólida fijada a la <b>cubierta</b> para amarrar cabos</td></tr>
 <tr><td class="es">Cornamusa</td><td>Pieza sólida de madera o metal, fijada en cubierta, para amarrar cabos (con dos «cuernos»)</td></tr>
-<tr><td class="es">Muerto</td><td>Peso sólido en el fondo, adecuado al barco, para asegurar el amarre en puerto o fondeadero. De él salen las cadenas o cabos que sujetan las boyas.</td></tr>
+<tr><td class="es">Muerto o potala</td><td>Bloque de piedra, hierro u hormigón en el fondo, adecuado al barco, para asegurar el amarre en puerto o fondeadero. De él salen las cadenas o cabos que sujetan las boyas.</td></tr>
 <tr><td class="es">Boya</td><td>Cuerpo ligero y flotante sujeto al fondo por un lastre o muerto. Sirve para amarrar un barco o para señalizar.</td></tr>
-<tr><td class="es">Defensas</td><td>Protegen el casco de golpes y rozaduras</td></tr>
-<tr><td class="es">Bichero</td><td>Palo o percha larga con un gancho en la punta (también llamado <b>puntera</b>) para coger la guía o las amarras</td></tr>
+<tr><td class="es">Defensas</td><td>Protegen el casco de golpes y rozaduras. Se cuelgan a la altura del punto de contacto con el muelle o el pantalán, sobre todo en la parte más ancha, firmes con un ballestrinque a un candelero o al pasamanos</td></tr>
+<tr><td class="es">Bichero</td><td>Vara o pértiga con un herraje en forma de gancho en la punta, para coger cabos, boyas o la guía</td></tr>
 <tr><td class="es">Roldana</td><td>Rueda de madera o metal sobre la que gira el cabo en poleas, motones y otras cajeras. Sirve para dirigir los cabos de amarre hacia los elementos de cubierta.</td></tr>
 <tr><td class="es">Guía-cabos</td><td>Piezas, normalmente de inox, fijadas en la borda para pasar y guiar las amarras hacia el muelle</td></tr>
 <tr><td class="es">Boza</td><td>Trozo de cabo que sujeta una cadena o cabo en tensión para poder manipularlo</td></tr>
@@ -117,7 +119,7 @@ sections:[
 <figure>${anchorsSVG()}<figcaption>Partes de un ancla (ancla de almirantazgo) y los tipos habituales.</figcaption></figure>
 <div class="tablewrap"><table>
 <tr><th>Elemento</th><th>Qué es</th></tr>
-<tr><td class="es">Molinete (chigre)</td><td>Máquina eléctrica para virar (subir) la cadena; eje <b>horizontal</b></td></tr>
+<tr><td class="es">Molinete</td><td>Máquina (eléctrica, hidráulica o manual) de eje <b>horizontal</b> para virar la cadena. El de eje vertical es el <b>cabrestante</b></td></tr>
 <tr><td class="es">Cabrestante</td><td>Igual pero con eje <b>vertical</b></td></tr>
 <tr><td class="es">Barbotén</td><td>Corona del molinete con huecos donde encajan los eslabones: la pieza clave para virar cadena</td></tr>
 <tr><td class="es">Cabirón</td><td>Tambor liso en el otro extremo del eje del molinete, para virar un cabo (fondeo o atraque)</td></tr>
@@ -127,18 +129,18 @@ sections:[
 <tr><td class="es">Caja de cadenas («pozo de anclas»)</td><td>Compartimento bajo cubierta, normalmente a proa, donde se estiba la línea de fondeo y se hace firme su chicote</td></tr>
 <tr><td class="es">Gatera</td><td>Orificio de cubierta por el que pasa la cadena o el cabo hacia la caja</td></tr>
 <tr><td class="es">Grillete</td><td>Pieza en U con perno que une ancla y cadena. También es una medida de cadena (27,5 m)</td></tr>
-<tr><td class="es">Grillete de unión (giratorio)</td><td>Une cadena y ancla dejando girar el ancla sin retorcer la cadena; ayuda a que el ancla entre bien en la puntera</td></tr>
+<tr><td class="es">Grillete o eslabón giratorio (destorcedor)</td><td>Une cadena y ancla dejando girar el ancla sin retorcer la cadena; ayuda a que el ancla entre bien en la puntera</td></tr>
 <tr><td class="es">Puntera</td><td>Pieza de proa por la que corren la cadena y la caña del ancla al empezar y acabar el fondeo</td></tr>
-<tr><td class="es">Orinque</td><td>Cabo con boya firme a la cruz del ancla para recuperarla si se engancha</td></tr>
+<tr><td class="es">Orinque</td><td>Cabo con boya firme a la cruz del ancla para recuperarla si se engancha. En el examen también se llama orinque al cabo o cadena que une una boya a su muerto</td></tr>
 </table></div>
 <h3>Partes y tipos de ancla</h3>
-<p>Partes: <b>caña</b> (barra principal), <b>arganeo</b> (argolla de arriba, donde se hace firme el cabo o el grillete), <b>cruz</b> (unión de caña y brazos), <b>brazos</b> terminados en <b>uñas</b> que se clavan, y <b>mapa</b> (la cara plana de la uña). El <b>cepo</b>, barra transversal de las anclas clásicas, mejoraba el agarre; las anclas modernas no lo llevan y agarran gracias a los brazos móviles.</p>
+<p>Partes: <b>caña</b> (barra principal), <b>arganeo</b> (argolla de arriba, donde se hace firme el cabo o el grillete), <b>cruz</b> (unión de caña y brazos), <b>brazos</b> terminados en <b>uñas</b> que se clavan, y <b>mapa</b> (la cara plana de la uña). El <b>cepo</b>, barra transversal de las anclas clásicas, mejoraba el agarre; muchas anclas modernas no lo llevan en la caña. La Danforth lo lleva abajo, en la cruz, y tiene las uñas articuladas.</p>
 <ul>
-<li><b>Arado</b>: brazos y uñas forman una sola pieza. Según el manual, apropiada para fondos de <b>fango</b>.</li>
+<li><b>Arado</b> (CQR, Delta): brazos y uñas forman una sola pieza en forma de reja de arado. Es polivalente y agarra bien en arena y fango.</li>
 <li><b>Danforth</b>: barra bajo la cruz y dos uñas planas. Muy usada en recreo por su gran agarre.</li>
 <li><b>Rezón</b>: sin cepo, cuatro brazos; caiga como caiga, siempre quedan dos en posición de clavar. Para neumáticas y auxiliares hay rezones plegables con un capuchón (caperuzón) que cierra las uñas.</li>
 </ul>
-<div class="key"><b>Línea de fondeo (norma).</b> Longitud total de al menos <b>5 veces la eslora</b>. El tramo de cadena, como mínimo <b>igual a la eslora</b>, salvo en barcos de menos de 6 m, que pueden llevar solo estacha (cabo). La tabla de pesos y diámetros por eslora es orientativa y no entra en el examen.</div>
+<div class="key"><b>Línea de fondeo (norma).</b> Longitud total de al menos <b>5 veces la eslora</b>. El tramo de cadena, como mínimo <b>igual a la eslora</b>, salvo en embarcaciones de <b>6 m de eslora o menos</b>, cuya línea de fondeo puede ser toda de estacha (cabo) (RD 339/2021, art. 11). La tabla de pesos y diámetros por eslora es orientativa y no entra en el examen.</div>
 <div class="widget"><div class="eyebrow">Interactivo · cuánta cadena filar</div>
 <div class="grid2"><div>
 <label class="small">Sonda (profundidad): <b id="sdV"></b></label><input type="range" id="sd" min="2" max="20" value="6">
@@ -155,8 +157,8 @@ sections:[
 <ul>
 <li><b>Resguardo</b>: el mayor posible del viento y, sobre todo, de la mar.</li>
 <li><b>Profundidad</b>: adecuada al calado, al tipo de barco y a la longitud de tu línea de fondeo.</li>
-<li><b>Salida fácil</b>: si el tiempo cambia de golpe, el refugio no puede convertirse en una «ratonera».</li>
-<li><b>Nunca sobre posidonia</b> (manchas oscuras en el fondo). Además de ser mal tenedero, en la Comunitat Valenciana está prohibido (Decreto 64/2022) y en Baleares y otras zonas protegidas hay boyas de amarre.</li>
+<li><b>Salida fácil</b>: si el tiempo cambia de golpe, que el refugio no se convierta en una trampa de la que no puedas salir.</li>
+<li><b>Nunca sobre posidonia</b> (manchas oscuras en el fondo). Además de ser mal tenedero, está prohibido fondear sobre praderas de fanerógamas en todo el Mediterráneo español (RD 191/2026; en la Comunitat Valenciana, también el Decreto 64/2022), incluso en la arena cercana si la cadena las toca al bornear. Donde las hay, usa las boyas de amarre autorizadas.</li>
 </ul>
 <h3>Fondeo a la gira, paso a paso</h3>
 <p>Fondear <b>a la gira</b> es hacerlo con <b>una sola ancla por proa</b>, filando la cadena por la puntera o el escobén: el ancla es el único punto de sujeción.</p>
@@ -164,16 +166,17 @@ sections:[
 <li><b>Aproximación</b>: ancla a la pendura, proa al viento, con velocidad de gobierno pero la mínima arrancada.</li>
 <li><b>Dar fondo</b>: en el punto elegido, se para el barco y se da un poco atrás. Se abre el freno del barbotén y se fila hasta que el ancla esté a pique (toque fondo), sin dejar caer la cadena encima.</li>
 <li><b>Filar cadena</b> mientras el barco cae atrás, hasta 3–6 veces la sonda según viento y corriente. Si la proa se abre al viento, se deja de filar un momento para que la cadena «llame» y el barco vuelva a aproarse.</li>
-<li><b>Hacer firme</b> la cadena a una cornamusa o al barbotén. Mejor <b>abozarla</b> con un cabo a las cornamusas de proa: los anclajes del molinete no siempre aguantan el esfuerzo.</li>
+<li><b>Trincar</b> la cadena con el estopor o el freno del molinete. Mejor <b>abozarla</b> con un cabo a las cornamusas de proa: los anclajes del molinete no siempre aguantan el esfuerzo.</li>
 <li>Antes de parar el motor, toma <b>referencias en tierra</b> (enfilaciones) para comprobar que ha agarrado.</li>
 </ol>
-<div class="key"><b>Cuánta cadena.</b> Normalmente <b>3–4 veces la profundidad</b>. Con mucho viento, corriente o efecto de marea, <b>5–6 veces</b>. El barco debe llevar en total una cadena de 5 veces su eslora.</div>
+<div class="key"><b>Cuánta cadena.</b> Normalmente <b>3–4 veces la profundidad</b>. Con mucho viento, corriente o efecto de marea, <b>5–6 veces</b>. Por norma, la línea de fondeo completa (cadena más estacha) debe medir al menos 5 veces la eslora.</div>
 <ul>
-<li><span class="es">Virar</span>: cobrar (recoger) cabo o cadena. <span class="es">Filar</span>: largar o arriar cabo o cadena.</li>
+<li><span class="es">Virar</span>: cobrar con molinete o cabrestante. <span class="es">Filar</span>: largar o arriar cabo o cadena.</li>
 <li><span class="es">Levar</span>: virar la cadena para recoger el ancla. Se avanza despacio hacia ella mientras se vira, hasta que esté «a pique» y se desclave.</li>
 <li><span class="es">A la pendura</span>: ancla destrincada, bajada y colgando, lista para darle fondo cuando se decida. <span class="es">Ancla al pelo</span>: justo despegada del fondo.</li>
 <li><span class="es">A pique</span>: al fondear, el momento en que el ancla toca fondo; al levar, cuando la cadena está vertical con el ancla aún en el fondo, justo antes de despegarse.</li>
 <li><span class="es">Zarpar</span>: momento en que el ancla se despega del fondo, justo después de estar a pique.</li>
+<li><span class="es">¡Fondo!</span>: orden de soltar el ancla (dar fondo). <span class="es">Filar por ojo</span>: soltar toda la cadena hasta perderla con el ancla.</li>
 <li><span class="es">¡Clara! / ¡Libre!</span>: voz que indica que el ancla ha zarpado y viene limpia (sin fango, algas ni cabos enredados).</li>
 </ul>
 <div class="note"><b>Ojo en el examen.</b> Lo que hace agarrar al ancla es sobre todo que la cadena trabaje <i>horizontal</i> sobre el fondo: por eso cuenta la longitud filada (y el peso de la cadena) más que el peso del ancla.</div>`],
@@ -185,7 +188,7 @@ sections:[
 <div class="seg" style="margin:8px 0"><button class="btn sm" data-bz="cerca" aria-pressed="true">Fondeados muy juntos</button><button class="btn sm ghost" data-bz="lejos" aria-pressed="false">Respetando el borneo</button></div>
 <p id="bTxt" style="font-weight:600"></p>
 <p class="small">Barco claro: velero (bornea despacio). Barco oscuro: lancha (sigue enseguida al viento).</p>
-<p class="small muted">De día, en verano, el viento suele rolar unos 40–50°. De noche puede rolar hasta 180°: por eso, quien pasa la noche fondeado necesita su círculo completo libre. Las lanchas (mucha obra muerta, poca obra viva) bornean más rápido que los veleros.</p>
+<p class="small muted">El viento cambia a lo largo del día (con las brisas puede dar la vuelta entera de noche): quien pasa la noche fondeado necesita libre todo su círculo de borneo. Las lanchas (mucha obra muerta, poca obra viva) bornean más rápido que los veleros.</p>
 </div><svg viewBox="0 0 300 260" id="bSvg" role="img" aria-label="Dos barcos fondeados y sus círculos de borneo"></svg></div></div>
 <h3>Garreo</h3>
 <p>Un barco <span class="es">garrea</span> cuando el ancla no queda firme y el barco se va desplazando a <b>sotavento</b>.</p>
@@ -193,7 +196,7 @@ sections:[
 <div class="panel"><h4>Causas</h4><ul><li>No se ha filado bastante cadena para el fondo o el viento.</li><li>Fondo duro: el ancla no penetra.</li><li>Fondo demasiado blando: el ancla va abriendo surco.</li><li>La cadena cayó encima del ancla y la bloquea.</li></ul></div>
 <div class="panel"><h4>Cómo evitarlo</h4><ul><li>Filar más cadena.</li><li>Cambiar de fondeadero si el fondo no es bueno.</li><li>Fondear una segunda ancla.</li><li>Aguantarse con máquina avante.</li></ul></div>
 </div>
-<p><b>Vigilancia</b>: referencias en tierra tomadas antes de parar el motor, alarma de la sonda con un fondo mínimo y, si hay radar, distancias mínimas a rocas y peligros.</p>
+<p><b>Vigilancia</b>: enfilaciones, marcaciones y distancias a puntos de tierra tomadas antes de parar el motor; alarma de fondeo del GPS; alarma de la sonda con un fondo mínimo y, si hay radar, distancias mínimas a rocas y peligros.</p>
 <p><span class="es">Orinque</span>: cabo firme por un chicote a la <b>cruz</b> del ancla y por el otro a un <b>boyarín</b>. Permite levar el ancla tirando de la cruz si se enroca y marca su vertical si hay que abandonarla para recuperarla luego con buceadores.</p>
 <div class="note"><b>Ojo.</b> Garrear sobre algas y posidonia destroza el fondo: es una de las principales causas de su degradación en el Mediterráneo.</div>`],
 ["dosanclas","Dos anclas y levar",`

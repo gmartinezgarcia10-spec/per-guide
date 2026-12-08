@@ -29,7 +29,7 @@ export const KEYWORDS: Record<number, string[]> = {
     "vueltas de rezón",
     "cote de seguridad",
     "tenedero",
-    "ratonera",
+    "potala",
     "a la gira",
     "abozarla",
     "círculo de borneo",
