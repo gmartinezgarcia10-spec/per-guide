@@ -125,7 +125,7 @@
     "options": [
       "Que el barco se atraviese",
       "Que se clave la proa en la ola de frente",
-      "Que la hélice cavite al salir del agua",
+      "Que se pare el motor por falta de refrigeración",
       "Que el balance sea máximo"
     ],
     "answer": 0,
@@ -531,7 +531,7 @@
     "q": "Con una hélice levógira, al dar atrás la popa cae inicialmente a…",
     "options": ["Babor", "Estribor", "Ninguna banda", "Primero a babor y luego a estribor"],
     "answer": 1,
-    "explanation": "Con dextrógira, a babor."
+    "explanation": "Atrás, la levógira gira a derechas y la presión lateral de las palas lleva la popa a estribor (la dextrógira, a babor)."
   },
   {
     "id": "g-0825",
@@ -655,7 +655,7 @@
     "id": "g-0836",
     "topic": "man",
     "q": "En el atraque de puntas, la crujía queda…",
-    "options": ["Paralela al muelle", "Perpendicular al muelle", "A 45°", "Paralela a la cadena del muerto"],
+    "options": ["Paralela al muelle", "Perpendicular al muelle", "A 45°", "Cruzada a la línea de muertos"],
     "answer": 1,
     "explanation": "Dando al muelle la popa o la proa."
   },
@@ -691,7 +691,7 @@
     "q": "Con hélice dextrógira, si el puesto de amarre está a babor, para entrar de popa…",
     "options": [
       "Se entra de proa",
-      "Se pasa un poco el hueco y se da atrás con timón a babor, aprovechando la caída de la popa",
+      "Se pasa un poco el hueco y se da atrás con el timón a la vía, aprovechando la caída de la popa",
       "Se gira con dos hélices",
       "Se usa el ancla"
     ],
@@ -849,10 +849,10 @@
   {
     "id": "g-1113",
     "topic": "man",
-    "q": "En el amarre mediterráneo, ¿qué se coge con el bichero para llegar al cabo de proa del muerto?",
+    "q": "En el atraque de puntas, ¿qué cabo se coge con el bichero para recuperar el largo de proa?",
     "options": ["La guía", "La codera", "El esprín", "El ancla"],
     "answer": 0,
-    "explanation": "La guía es el cabo fino que va del muelle al muerto: se coge con el bichero y se cobra hasta llegar al cabo de amarre."
+    "explanation": "La guía es el cabo fino que une el largo, fondeado, con el muelle: se coge con el bichero y se cobra hasta recuperar el largo."
   },
   {
     "id": "g-1114",
@@ -875,7 +875,7 @@
       "La proa por el viento",
       "La popa por el viento",
       "El través por el viento",
-      "De ceñida a empopada sin cambiar de amura"
+      "Cambiar de bordo parando el motor"
     ],
     "answer": 0,
     "explanation": "Por avante, la proa cruza el viento; en redondo, la popa."
@@ -883,9 +883,14 @@
   {
     "id": "g-1116",
     "topic": "man",
-    "q": "En un barco con dos hélices gemelas de giro al exterior, la de estribor es…",
-    "options": ["Dextrógira", "Levógira", "De paso variable", "Igual que la de babor"],
+    "q": "En un barco con dos hélices gemelas de giro al exterior, al dar avante con las dos, sus efectos laterales…",
+    "options": [
+      "Se compensan",
+      "Se suman hacia estribor",
+      "Se suman hacia babor",
+      "Hacen caer la proa a babor"
+    ],
     "answer": 0,
-    "explanation": "La de estribor dextrógira y la de babor levógira: sus efectos laterales se anulan."
+    "explanation": "La de estribor es dextrógira y la de babor levógira: sus efectos laterales son opuestos y se anulan."
   }
 ]
