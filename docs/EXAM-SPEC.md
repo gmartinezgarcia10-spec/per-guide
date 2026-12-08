@@ -32,7 +32,7 @@ Checked **20 Nov 2026** against the GVA procedure page [sede.gva.es · id_proc=9
 | 11 | carta | Carta de navegación | 4 | 2 |
 | | | **Total** | **45** | **32** |
 
-**Status of the current app:** it matches this spec. The simulator uses 45 questions spread by topic, a 90-minute timer, the 32-correct pass mark and the three minimums. One thing is missing: it doesn't report the PNB fallback result (planned for phase 2).
+**Status of the current app:** it matches this spec. The simulator uses 45 questions spread by topic, a 90-minute timer, the 32-correct pass mark and the three minimums. When the PER fails but temas 1–6 meet the PNB rules (≥ 17 of 27, balizamiento ≥ 3, RIPA ≥ 5), the result also says *Apto PNB* (RD 875/2014 anexo II 3.4.d; decision 0007).
 
 ## Related exams (for reference and the PNB fallback)
 
@@ -54,4 +54,3 @@ Checked **20 Nov 2026** against the GVA procedure page [sede.gva.es · id_proc=9
 
 ## Open items
 - The page shows no last-updated date. Check it again about a week before 12 Dec 2026 for the timetable and venue.
-- PNB fallback scoring isn't in the app yet.

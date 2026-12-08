@@ -25,7 +25,7 @@ Already in the app (found while splitting it): spaced repetition (1/3/7/14/30-da
 | P1 | Exam logic as typed, tested modules: scoring (`spec.ts`), mock assembly (`assemble.ts`), spaced repetition (`learn/srs.ts`), exam date; `app.js` calls them | done (#10) |
 | P2 | Pass forecast (`forecast()` in `app.js`) → typed module with seeded-random tests; use the spec's pass rule | done (#11) |
 | P2b | Forecast model: weight recent answers over old ones (21-day half-life); count each question once by its latest result (decision 0006) | done |
-| P3 | PNB result when a mock fails PER: needs the exact rule for how GVA grades PNB from a PER paper (which 27 questions count). Confirm the source first | todo |
+| P3 | PNB result when a mock fails PER: temas 1–6 by the PNB rules (RD 875/2014 anexo II 3.4.d; decision 0007) | done |
 | P4 | Fill the 39 empty explanations (`/content-audit` per topic) | done; open: confirm g-1091 (Estrecho current type) against the manual |
 | A1 | Content audits by topic (`/content-audit`), all 11 temas: RIPA (#15, #19), balizamiento #17, carta #18, seguridad #20, teoría #22, nomenclatura #23, meteorología #24, emergencias #25, legislación #26, maniobra #27, amarre #28. gva-0160: scored by the official key, with a warning. Near-duplicates: reworded to the same fact, new angles get new ids. Open (unconfirmed, left as is, see #26): beach buoy shape, 500 TRB pilotage threshold, TRLPEMM art. 310 | done |
 | P5 | Rewrite the quiz and exam views and the router from `app.js` as typed modules | todo |

@@ -81,6 +81,32 @@ export function scoreExam(correct: CorrectByTopic): ExamResult {
   return { pass: total >= EXAM.passCorrect && failedMinimums.length === 0, total, failedMinimums };
 }
 
+/**
+ * PNB theory rules (RD 875/2014 annex II.2): temas 1–6 (27 questions), at least 17 correct,
+ * balizamiento at least 3 and RIPA at least 5. Annex II.3.4.d: a failed PER paper that meets
+ * them is graded apto PNB. Which questions count is our reading (decision 0007): the paper's
+ * temas 1–6, which are exactly the PNB syllabus and question counts.
+ */
+export const PNB = {
+  topics: TOPICS.filter((t) => t.n <= 6).map((t) => t.id),
+  questions: 27,
+  passCorrect: 17,
+} as const;
+
+/** PNB result of a PER paper: only temas 1–6 count, with the same balizamiento and RIPA minimums. */
+export function scorePnb(correct: CorrectByTopic): ExamResult {
+  let total = 0;
+  const failedMinimums: TopicId[] = [];
+  for (const t of TOPICS) {
+    if (!PNB.topics.includes(t.id)) continue;
+    const c = correct[t.id] ?? 0;
+    if (c < 0 || !Number.isInteger(c)) throw new RangeError(`${t.id}: ${c} correct is not a count`);
+    total += c;
+    if (t.min !== undefined && c < t.min) failedMinimums.push(t.id);
+  }
+  return { pass: total >= PNB.passCorrect && failedMinimums.length === 0, total, failedMinimums };
+}
+
 export interface AnswerResult {
   topic: TopicId;
   /** Answered correctly. Unanswered counts as wrong. */
@@ -90,6 +116,8 @@ export interface AnswerResult {
 export interface ScoredExam extends ExamResult {
   asked: number;
   perTopic: Record<TopicId, { correct: number; asked: number }>;
+  /** The same paper graded as a PNB (temas 1–6). Shown when the PER fails. */
+  pnb: ExamResult;
 }
 
 /** Score a finished exam question by question. Voided questions are simply not included. */
@@ -102,6 +130,6 @@ export function scoreAnswers(items: readonly AnswerResult[]): ScoredExam {
     p.asked++;
     if (it.ok) p.correct++;
   }
-  const r = scoreExam(Object.fromEntries(TOPICS.map((t) => [t.id, perTopic[t.id].correct])));
-  return { ...r, asked: items.length, perTopic };
+  const correct = Object.fromEntries(TOPICS.map((t) => [t.id, perTopic[t.id].correct]));
+  return { ...scoreExam(correct), asked: items.length, perTopic, pnb: scorePnb(correct) };
 }

@@ -2,7 +2,7 @@
 // so this module must be imported first (see src/main.ts).
 import type { LegacyQuestion } from "../content/schema.ts";
 import { assembleMock } from "../exam/assemble.ts";
-import { daysToExam, EXAM, scoreAnswers, TOPICS, type Topic, type TopicId } from "../exam/spec.ts";
+import { daysToExam, EXAM, PNB, scoreAnswers, TOPICS, type Topic, type TopicId } from "../exam/spec.ts";
 import { answeredCount, forecast, topicAccuracy } from "../learn/forecast.ts";
 import { isDue, nextReviewLabel, review } from "../learn/srs.ts";
 import { horn } from "./audio.ts";
@@ -48,7 +48,7 @@ export const PER = {
   horn,
   legacyKeyMap,
   migrateProgress,
-  exam: { EXAM, scoreAnswers, assembleMock, daysToExam },
+  exam: { EXAM, PNB, scoreAnswers, assembleMock, daysToExam },
   srs: { review, isDue, nextReviewLabel },
   forecast: { forecast, topicAccuracy, answeredCount },
 };
