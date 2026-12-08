@@ -88,7 +88,8 @@ describe("passOffExercise (pasar a X millas)", () => {
       expect(Math.abs(angleDiff(n360(e.ra + e.ct), e.rv))).toBeLessThanOrEqual(0.5);
     }
     expect(pairs.size).toBeGreaterThan(20);
-  });
+    // ~2 s: generous timeout for loaded CI machines.
+  }, 30_000);
 });
 
 describe("transitCtExercise (Ct por enfilación)", () => {
