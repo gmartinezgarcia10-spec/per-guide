@@ -72,8 +72,8 @@ export function twoBearings(rand: Rand): TwoBearings {
   throw new Error("twoBearings: no exercise found");
 }
 
-const DIRS = ["Norte", "Nordeste", "Este", "Sudeste", "Sur", "Suroeste", "Oeste", "Noroeste"] as const;
-/** "al Sur verdadero" etc. for a multiple of 45°. */
+const DIRS = ["norte", "nordeste", "este", "sudeste", "sur", "sudoeste", "oeste", "noroeste"] as const;
+/** "sur" etc. for a multiple of 45° (lower case, as in "al sur verdadero"). */
 export const dirName = (deg: number): string => DIRS[Math.round(n360(deg) / 45) % 8] as string;
 
 /** True when the straight track from `a` to `b` stays at sea, `clear` miles off the coast. */
@@ -88,7 +88,7 @@ export function trackAtSea(a: Pos, b: Pos, clear = 0.3): boolean {
 }
 
 export type PassOff = {
-  /** Start: `d` miles from mark `from`, on its true bearing `dir` (a multiple of 45°). */
+  /** Start: `d` miles from mark `from`, due N, E, S or W of it (the exam's "al S/v del faro"). */
   from: MarkId;
   dir: number;
   d: number;
@@ -118,7 +118,7 @@ export function passOffExercise(rand: Rand): PassOff {
     const from = ids[int(rand, 0, ids.length - 1)] as MarkId;
     const target = ids[int(rand, 0, ids.length - 1)] as MarkId;
     if (from === target) continue;
-    const dir = int(rand, 0, 7) * 45;
+    const dir = int(rand, 0, 3) * 90;
     const d = int(rand, 6, 16) / 2;
     const start = destination(MARKS[from].pos, dir, d);
     if (onLand(start) || distanceToCoast(start) < 1) continue;
@@ -132,9 +132,11 @@ export function passOffExercise(rand: Rand): PassOff {
     if (ok.length !== 1) continue;
     const side = ok[0] as "port" | "starboard";
     const rv = passOff(start, MARKS[target].pos, r)[side];
-    const dm = int(rand, -3, 3);
+    // In the Strait the declination is always west; |Ct| ≥ 3 so a sign slip falls outside ±2°.
+    const dm = int(rand, -5, -1);
     const dev = int(rand, -5, 5);
     const ct = dm + dev;
+    if (Math.abs(ct) < 3) continue;
     return {
       from,
       dir,
@@ -176,7 +178,7 @@ export function transitCtExercise(rand: Rand): TransitCt {
     if (near === far) continue;
     const line = course(MARKS[near].pos, MARKS[far].pos);
     // Lights far apart make a sharp transit; too far and it's not a practical one.
-    if (line.d < 3 || line.d > 20) continue;
+    if (line.d < 3 || line.d > 12) continue;
     const d = int(rand, 6, 20) / 2;
     const ship = destination(MARKS[near].pos, n360(line.rv + 180), d);
     if (
@@ -187,7 +189,8 @@ export function transitCtExercise(rand: Rand): TransitCt {
       continue;
     const dv = course(ship, MARKS[near].pos).rv;
     const ct = int(rand, -8, 8);
-    if (ct === 0) continue;
+    // |Ct| ≥ 3: with ±1 a forgotten or flipped sign would still count as right.
+    if (Math.abs(ct) < 3) continue;
     return { near, far, d, ship, dv, da: Math.round(n360(dv - ct)) % 360, ct };
   }
   throw new Error("transitCtExercise: no exercise found");

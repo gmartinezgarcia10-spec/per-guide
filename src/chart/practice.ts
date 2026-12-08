@@ -20,6 +20,11 @@ const signed = (x: number) => `${x >= 0 ? "+" : "−"}${Math.abs(x)}°`;
 const dmText = (x: number) => (x === 0 ? "0°" : `${Math.abs(x)}° ${x > 0 ? "E" : "W"}`);
 const nm = (d: number) => d.toFixed(1).replace(".", ",");
 const f1 = (n: number) => n.toFixed(1);
+/** Miles as the exam writes them: "5 millas", "2,5 millas". */
+const mi = (d: number) => (Number.isInteger(d) ? String(d) : nm(d));
+/** Corrections in the exam's notation: "3° NW" (west, negative), "2° NE" (east, positive). */
+const nwne = (x: number) => (x === 0 ? "0°" : `${Math.abs(x)}° ${x > 0 ? "NE" : "NW"}`);
+const ABBR: Record<number, string> = { 0: "N/v", 90: "E/v", 180: "S/v", 270: "W/v" };
 /** Hold a ± button to keep stepping, faster after a moment. */
 function repeatOnHold(b: HTMLElement, step: () => void) {
   let timer = 0;
@@ -209,16 +214,21 @@ export function initPractice(root: ParentNode, rand: () => number = Math.random)
     pas = e;
     const from = MARKS[e.from].name;
     const target = MARKS[e.target].name;
+    // Half the time the start is given as coordinates, as in other exam questions.
+    const where =
+      rand() < 0.5
+        ? `Estás a <b>${mi(e.d)} millas al ${ABBR[e.dir]}</b> (${dirName(e.dir)} verdadero) del faro de ${from}.`
+        : `Estás en <b>l ${fmtLat(e.start.lat)}, L ${fmtLon(e.start.lon)}</b>.`;
     askPanel(
-      `Estás al <b>${dirName(e.dir)} verdadero</b> del faro de ${from}, a <b>${nm(e.d)} millas</b>. Das rumbo para pasar a <b>${nm(e.r)} millas</b> del faro de ${target}. dm = ${dmText(e.dm)}, Δ = ${signed(e.dev)}. ¿Qué rumbo de aguja pones? Se da por bueno a ±2°.`,
+      `${where} Das rumbo para pasar a <b>${mi(e.r)} millas</b> del faro de ${target}. dm = ${nwne(e.dm)}, desvío = ${nwne(e.dev)}. ¿Qué rumbo de aguja (Ra) pones? Se da por bueno a ±2°.`,
       "Ra =",
       (v) => Math.abs(((((v - e.ra) % 360) + 540) % 360) - 180) <= 2,
-      () => `Salida: ${nm(e.d)} millas al ${d3(e.dir)} del faro de ${from} → ${fmtLat(e.start.lat)} · ${fmtLon(e.start.lon)}
-Con el compás, círculo de ${nm(e.r)} millas con centro en ${target}.
+      () => `Salida: ${mi(e.d)} millas al ${ABBR[e.dir]} del faro de ${from} → ${fmtLat(e.start.lat)} · ${fmtLon(e.start.lon)}
+Con el compás, círculo de ${mi(e.r)} millas con centro en ${target}.
 Tangente desde la salida, dejando el faro por ${e.side === "port" ? "babor" : "estribor"} (por fuera, sin cortar la costa): Rv = ${d3(e.rv)}
-Ct = dm + Δ = ${signed(e.dm)} ${signed(e.dev)} = ${signed(e.ct)}
+Ct = dm + Δ = ${signed(e.dm)} ${signed(e.dev)} = ${signed(e.ct)} (NW es negativo, NE positivo)
 Ra = Rv − Ct = ${d3(e.rv)} − (${signed(e.ct)}) = ${d3(e.ra)}
-(En la carta: la salida, el rumbo en verde y el círculo de ${nm(e.r)} millas.)`,
+(En la carta: la salida, el rumbo en verde y el círculo de ${mi(e.r)} millas.)`,
     );
   }
 
@@ -230,12 +240,12 @@ Ra = Rv − Ct = ${d3(e.rv)} − (${signed(e.ct)}) = ${d3(e.ra)}
     const near = MARKS[e.near].name;
     const far = MARKS[e.far].name;
     askPanel(
-      `Navegando, ves el faro de ${far} justo detrás del de ${near}: estás en su <b>enfilación</b>. La marcas con la aguja: <b>Da = ${d3(e.da)}</b>. ¿Cuál es la corrección total? Escríbela con su signo (+ si es al este). Se da por buena a ±1°.`,
+      `Navegando, ves el faro de ${far} justo detrás del de ${near}: estás en su <b>enfilación</b>. Tomas la demora de aguja de la enfilación: <b>Da = ${d3(e.da)}</b>. ¿Cuál es la corrección total (Ct)? Escríbela con su signo: + si es NE, − si es NW. Se da por buena a ±1°.`,
       "Ct =",
       (v) => Math.abs(v - exact) <= 1.01,
       () => `Une los dos faros con la regla y mide el rumbo de la línea con el transportador, en el sentido de ${near} hacia ${far}: Dv = ${d3(e.dv)}
 Ct = Dv − Da = ${d3(e.dv)} − ${d3(e.da)} = ${signed(Math.round(exact))}
-(${exact > 0 ? "Positiva: la aguja marca menos que la verdadera, hacia el este." : "Negativa: la aguja marca más que la verdadera, hacia el oeste."})`,
+(${exact > 0 ? "Positiva (NE): el norte de la aguja está desviado hacia el este, por eso marca menos que la verdadera (Da < Dv)." : "Negativa (NW): el norte de la aguja está desviado hacia el oeste, por eso marca más que la verdadera (Da > Dv)."})`,
     );
   }
 

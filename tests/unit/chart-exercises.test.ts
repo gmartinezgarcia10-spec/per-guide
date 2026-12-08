@@ -73,7 +73,10 @@ describe("passOffExercise (pasar a X millas)", () => {
       // The start is d miles from the light on the stated true bearing.
       expect(course(from, e.start).d).toBeCloseTo(e.d, 6);
       expect(Math.abs(angleDiff(course(from, e.start).rv, e.dir))).toBeLessThan(0.01);
-      expect(e.dir % 45).toBe(0);
+      expect(e.dir % 90).toBe(0);
+      // West declination, as everywhere in the Strait; |Ct| ≥ 3 so a sign slip can't pass at ±2°.
+      expect(e.dm).toBeLessThan(0);
+      expect(Math.abs(e.ct)).toBeGreaterThanOrEqual(3);
       // The course is tangent to the r-mile circle: closest approach r miles, at the abeam point.
       expect(course(e.abeam, target).d).toBeCloseTo(e.r, 2);
       expect(Math.abs(angleDiff(course(e.start, e.abeam).rv, e.rv))).toBeLessThan(0.01);
@@ -103,7 +106,8 @@ describe("transitCtExercise (Ct por enfilación)", () => {
       // What the student measures between the two lights is the Dv; Ct = Dv − Da within rounding.
       expect(Math.abs(angleDiff(course(near, far).rv, e.dv))).toBeLessThan(0.05);
       expect(Math.abs(angleDiff(e.dv, n360(e.da + e.ct)))).toBeLessThanOrEqual(0.5);
-      expect(e.ct).not.toBe(0);
+      expect(Math.abs(e.ct)).toBeGreaterThanOrEqual(3);
+      expect(course(near, far).d).toBeLessThanOrEqual(12);
     }
   });
 });
@@ -111,14 +115,14 @@ describe("transitCtExercise (Ct por enfilación)", () => {
 describe("dirName", () => {
   it("names the eight true directions", () => {
     expect([0, 45, 90, 135, 180, 225, 270, 315].map(dirName)).toEqual([
-      "Norte",
-      "Nordeste",
-      "Este",
-      "Sudeste",
-      "Sur",
-      "Suroeste",
-      "Oeste",
-      "Noroeste",
+      "norte",
+      "nordeste",
+      "este",
+      "sudeste",
+      "sur",
+      "sudoeste",
+      "oeste",
+      "noroeste",
     ]);
     expect(trackAtSea(destination(MARKS.tarifa.pos, 180, 3), destination(MARKS.tarifa.pos, 180, 6))).toBe(
       true,
