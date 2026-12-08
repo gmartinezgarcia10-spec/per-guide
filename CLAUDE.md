@@ -22,7 +22,7 @@ A study app for the Spanish PER (Patrón de Embarcaciones de Recreo) theory exam
 | What | Where | Details |
 |---|---|---|
 | Architecture, modules, load order, saved state | `src/` | `docs/ARCHITECTURE.md` |
-| Question bank (2,061: 1,105 guide `g-NNNN`, 956 real `gva-NNNN`) | `content/questions/{guide,gva}/<topic>.json` | `docs/CONTENT-GUIDE.md`, `src/content/schema.ts` |
+| Question bank (2,075: 1,119 guide `g-NNNN`, 956 real `gva-NNNN`) | `content/questions/{guide,gva}/<topic>.json` | `docs/CONTENT-GUIDE.md`, `src/content/schema.ts` |
 | Chapter text and widgets (temas 1–11) | `src/chapters/tema-NN-<name>/index.js` | legacy, moved verbatim |
 | Quiz engine, mock exams, views, router, sync | `src/legacy/app.js` | legacy; rewrite in phase 2 |
 | Exam format (45 q, 90 min, ≥32, minimums) | `src/exam/spec.ts` | `docs/EXAM-SPEC.md` |
@@ -49,4 +49,4 @@ PER (the licence), PNB (the lower licence: a PER fail can still be graded *apto*
 The manual is Gerardo's own copy of a commercial book (Castells et al., UPC). Clear rights, or replace the derived text, before shipping a paid app.
 
 ## Now
-Phase 1 (foundations) is complete. Next is phase 2, the learning core: see `docs/ROADMAP.md`.
+Phase 1 (foundations) is complete. Phase 2 (learning core) is in progress: content audits (A1) and the forecast model (P2b) are done; next are chart steps C2–C4, then P3 and P5. See `docs/ROADMAP.md`.

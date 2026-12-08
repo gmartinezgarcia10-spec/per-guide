@@ -27,7 +27,7 @@ Already in the app (found while splitting it): spaced repetition (1/3/7/14/30-da
 | P2b | Forecast model: weight recent answers over old ones (21-day half-life); count each question once by its latest result (decision 0006) | done |
 | P3 | PNB result when a mock fails PER: needs the exact rule for how GVA grades PNB from a PER paper (which 27 questions count). Confirm the source first | todo |
 | P4 | Fill the 39 empty explanations (`/content-audit` per topic) | done; open: confirm g-1091 (Estrecho current type) against the manual |
-| A1 | Content audits by topic (`/content-audit`), highest exam weight first. RIPA done; next balizamiento, carta, seguridad… Open from RIPA: ~15 near-duplicate guide pairs to reword (not delete), g-0058 stem, gva-0160 official key is wrong (exclude from scoring?) | in progress |
+| A1 | Content audits by topic (`/content-audit`), all 11 temas: RIPA (#15, #19), balizamiento #17, carta #18, seguridad #20, teoría #22, nomenclatura #23, meteorología #24, emergencias #25, legislación #26, maniobra #27, amarre #28. gva-0160: scored by the official key, with a warning. Near-duplicates: reworded to the same fact, new angles get new ids. Open (unconfirmed, left as is, see #26): beach buoy shape, 500 TRB pilotage threshold, TRLPEMM art. 310 | done |
 | P5 | Rewrite the quiz and exam views and the router from `app.js` as typed modules | todo |
 
 ## Chart trainer (tema 11.3–11.5), brought forward from phase 3
