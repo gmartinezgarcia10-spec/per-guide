@@ -15,12 +15,23 @@ const TYPES: Record<string, string> = {
   ".png": "image/png",
 };
 let server: Server;
+let failIndex = false;
 let base = "";
 
 test.beforeAll(async () => {
   server = createServer(async (req, res) => {
     const path = (req.url ?? "/").split("?")[0] ?? "/";
-    const file = join(DIST, path === "/" ? "index.html" : path);
+    const file = resolve(join(DIST, path === "/" ? "index.html" : path));
+    if (failIndex && file.endsWith("index.html")) {
+      res.writeHead(500);
+      res.end("server error");
+      return;
+    }
+    if (!file.startsWith(DIST)) {
+      res.writeHead(403);
+      res.end();
+      return;
+    }
     try {
       const body = await readFile(file);
       res.writeHead(200, { "content-type": TYPES[extname(file)] ?? "application/octet-stream" });
@@ -55,10 +66,26 @@ test("served over http it is installable and opens offline", async ({ page, cont
   await page.goto(`${base}#tema/6`);
   await expect(page.locator("main")).toContainText("Reglamento");
   await context.setOffline(false);
+
+  // A broken deploy (500) neither replaces the cached app nor stops it from opening.
+  failIndex = true;
+  await page.reload();
+  await expect(page.locator("#countdown")).toHaveText("22");
+  failIndex = false;
 });
 
 test("opened from disk it adds no manifest and registers no service worker", async ({ page, open }) => {
   await open("plan");
   await expect(page.locator('link[rel="manifest"]')).toHaveCount(0);
   expect(await page.evaluate(() => navigator.serviceWorker?.controller ?? null)).toBeNull();
+  expect(
+    await page.evaluate(async () => {
+      // From disk the browser refuses to list registrations at all, which is just as good.
+      try {
+        return (await navigator.serviceWorker.getRegistrations()).length;
+      } catch {
+        return 0;
+      }
+    }),
+  ).toBe(0);
 });
