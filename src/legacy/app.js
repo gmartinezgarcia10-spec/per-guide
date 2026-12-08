@@ -12,9 +12,9 @@ let SRC=store.get("src","all");
 const inSrc=q=>SRC==="all"||(SRC==="real")===!!q[5];
 const QQ=()=>Q.filter(inSrc);
 const NREAL=Q.filter(q=>q[5]).length,NGUIA=Q.length-NREAL;
-const qHTML=q=>esc(q[1])+(q[5]&&q[5].img?`<img class="qimg" src="${q[5].img}" alt="Figura de la pregunta original">`:"");
-const qMeta=(q,full)=>{if(!q[5])return full?`<div class="qmeta"><span class="chip">Banco de la guía</span></div>`:"";const m=q[5],n=m.p.length;
-  return `<div class="qmeta"><span class="chip real" title="${esc(m.p.map(p=>PNAME[p]).join(", "))}">Examen real · ${n>1?`salió ${n} veces`:esc(PNAME[m.p[0]])}</span>${q[0]==="carta"&&!m.img?'<span class="chip">necesitas la carta 25-C</span>':""}${m.d?'<span class="chip warn">⚠ clave revisada</span>':""}</div>`};
+/* src/quiz/render.ts */
+const qHTML=q=>PER.quiz.questionHTML(q);
+const qMeta=(q,full)=>PER.quiz.questionMeta(q,p=>PNAME[p],full);
 function srcBar(el,onChange){const draw=()=>{el.innerHTML=`<span class="small muted">Preguntas:</span> <span class="seg" role="group" aria-label="Origen de las preguntas">${[["all",`Todas (${Q.length})`],["real",`Exámenes reales (${NREAL})`],["guia",`Banco de la guía (${NGUIA})`]].map(b=>`<button type="button" data-src="${b[0]}" aria-pressed="${SRC===b[0]}">${b[1]}</button>`).join("")}</span>`;
   $$("[data-src]",el).forEach(b=>b.addEventListener("click",()=>{SRC=b.dataset.src;store.set("src",SRC);$$("[data-srcbar]").forEach(x=>x._draw&&x._draw());onChange&&onChange()}))};el.setAttribute("data-srcbar","");el._draw=draw;draw()}
 const L="ABCD";
@@ -52,44 +52,12 @@ const ago=ts=>{const m=Math.round((Date.now()-ts)/6e4);if(m<1)return "ahora mism
 const nextReview=s=>PER.srs.nextReviewLabel(s,Date.now());
 const st=q=>S.stats[qid(q)];
 const topicInfo=t=>{const qs=Q.filter(q=>q[0]===t);let seen=0,dom=0,a=0,b=0;qs.forEach(q=>{const s=st(q);if(s){seen++;a+=s[1];b+=s[0];if(s[2])dom++}});return {n:qs.length,seen,dom,acc:b?a/b:null}};
-const prep=q=>{const order=q[5]?[0,1,2,3].slice(0,q[2].length):shuffle([0,1,2,3].slice(0,q[2].length));return {q,ord:order,opts:order.map(i=>q[2][i]),ans:order.indexOf(q[3])}};
+const prep=q=>PER.quiz.prepare(q,shuffle);
 
-/* ================= instant quiz ================= */
-function instantQuiz(el,pool,title,onDone,n=10){
-  const items=shuffle(pool).slice(0,Math.min(n,pool.length)).map(prep);let i=0,score=0,answered=0;
-  if(!items.length){el.innerHTML=`<p class="pass">No hay preguntas en este grupo. ¡Buen trabajo!</p>`;return}
-  const render=()=>{
-    if(i>=items.length){const pc=Math.round(score/items.length*100);onDone&&onDone(pc,items.length);
-      el.innerHTML=`<div class="result"><div class="eyebrow">${esc(title)}</div><p style="font-size:24px;font-family:var(--display);font-weight:700;margin:4px 0">${score} / ${items.length} · ${pc} %</p><p class="${pc>=70?"pass":"fail"}">${pc>=90?"Dominado.":pc>=70?"Bien: estás en nivel de aprobado.":"Repasa el tema y vuelve a intentarlo."}</p><div class="row"><button class="btn" data-again>Otra tanda</button><a class="btn ghost" href="#progreso">Ver mi progreso</a></div></div>`;
-      $("[data-again]",el).addEventListener("click",()=>instantQuiz(el,pool,title,onDone,n));return}
-    const it=items[i];const s=st(it.q);
-    el.innerHTML=`<div class="q"><div class="row" style="justify-content:space-between"><span class="eyebrow">Pregunta ${i+1} de ${items.length}${s?` · vista ${s[0]}×${s[3]?`, la última ${ago(s[3])}`:""}`:" · nueva"}</span><span class="small muted">${score} aciertos</span></div>
-      <div class="bar" style="width:${Math.round(i/items.length*100)}%;margin:6px 0 10px;opacity:.5"></div>
-      ${qMeta(it.q)}<p class="qt">${qHTML(it.q)}</p><div class="opts">${it.opts.map((o,k)=>`<button class="opt" data-k="${k}"><span class="k">${L[k]}</span><span>${esc(o)}</span></button>`).join("")}</div><div class="expl" hidden></div>
-      <div class="row" style="margin-top:10px"><button class="btn" data-next hidden>${i+1<items.length?"Siguiente":"Ver resultado"}</button><button class="btn ghost sm" data-stop>Terminar aquí</button></div></div>`;
-    $$(".opt",el).forEach(b=>b.addEventListener("click",()=>{const k=+b.dataset.k,ok=k===it.ans;if(ok)score++;answered++;record(it.q,ok);
-      $$(".opt",el).forEach(x=>{x.disabled=true;if(+x.dataset.k===it.ans)x.classList.add("right")});if(!ok)b.classList.add("wrong");
-      const ex=$(".expl",el);ex.hidden=false;ex.innerHTML=(ok?'<span class="pass">✓ Correcto.</span> ':'<span class="fail">✗ No.</span> ')+esc(it.q[4]||"")+`<br><span class="small muted">↻ ${nextReview(st(it.q))}</span>`;const nx=$("[data-next]",el);nx.hidden=false;nx.focus()},{once:true}));
-    $("[data-next]",el).addEventListener("click",()=>{i++;render()});
-    $("[data-stop]",el).addEventListener("click",()=>{if(!answered){el.innerHTML="";return}items.length=answered;i=answered;render()});
-  };render();
-}
-/* quiz launcher with modes */
-function quizLauncher(el,topicId,title,onDone){
-  const pool=()=>QQ().filter(q=>!topicId||q[0]===topicId);
-  const rep2=()=>pool().filter(q=>q[5]&&q[5].p.length>1);
-  const wrong=()=>pool().filter(q=>{const s=st(q);return s&&!s[2]});
-  const fresh=()=>pool().filter(q=>!st(q));
-  el.innerHTML=`<div class="row" data-sb style="margin-bottom:8px"></div><div class="row" data-btns style="margin-bottom:10px"></div><div data-q></div>`;
-  const bar=$("[data-btns]",el),box=$("[data-q]",el);let active="";
-  srcBar($("[data-sb]",el),()=>start("10"));
-  const draw=()=>{const P=pool(),W=wrong(),N=fresh(),RP=rep2();
-    bar.innerHTML=[["10","10 preguntas",P.length],["25","25 preguntas",P.length],["all",`Todas (${P.length})`,P.length],["new",`No vistas (${N.length})`,N.length],["wrong",`Mis fallos (${W.length})`,W.length],["rep",`Repetidas en exámenes (${RP.length})`,RP.length]].map(b=>`<button class="btn ${active===b[0]?"":"ghost"}" data-m="${b[0]}" ${b[2]?"":"disabled"}>${b[1]}</button>`).join("");
-    $$("[data-m]",bar).forEach(b=>b.addEventListener("click",()=>start(b.dataset.m)))};
-  const start=m=>{active=m;draw();const set=m==="new"?fresh():m==="wrong"?wrong():m==="rep"?rep2():pool();const n=m==="10"?10:m==="25"?25:set.length;
-    instantQuiz(box,set,title,(pc,cnt)=>{onDone&&onDone(pc,cnt);draw()},n)};
-  draw();start("10");
-}
+/* ================= instant quiz and launcher: src/quiz/quiz.ts ================= */
+const QCTX={stat:st,record,shuffle,ago,nextReview,meta:q=>qMeta(q),pool:QQ,srcBar};
+function instantQuiz(el,pool,title,onDone,n){PER.quiz.instantQuiz(QCTX,el,pool,title,onDone,n)}
+function quizLauncher(el,topicId,title,onDone){PER.quiz.quizLauncher(QCTX,el,topicId,title,onDone)}
 /* ================= chapters ================= */
 let cur=null;
 function renderStepper(n){

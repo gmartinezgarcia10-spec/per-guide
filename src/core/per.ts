@@ -7,6 +7,8 @@ import { assembleMock } from "../exam/assemble.ts";
 import { daysToExam, EXAM, PNB, scoreAnswers, TOPICS, type Topic, type TopicId } from "../exam/spec.ts";
 import { answeredCount, forecast, topicAccuracy } from "../learn/forecast.ts";
 import { isDue, nextReviewLabel, review } from "../learn/srs.ts";
+import { instantQuiz, quizLauncher } from "../quiz/quiz.ts";
+import { prepare, questionHTML, questionMeta } from "../quiz/render.ts";
 import { horn } from "./audio.ts";
 import { $, $$ } from "./dom.ts";
 import { boatTop, buoy, COL } from "./draw.ts";
@@ -54,6 +56,7 @@ export const PER = {
   srs: { review, isDue, nextReviewLabel },
   forecast: { forecast, topicAccuracy, answeredCount },
   state: { blankState, loadState, mergeStates, recordAnswer },
+  quiz: { instantQuiz, quizLauncher, prepare, questionHTML, questionMeta },
 };
 
 declare global {
