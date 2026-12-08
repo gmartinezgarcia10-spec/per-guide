@@ -130,6 +130,12 @@ Cabo Espartel
 +
 −
 Ver toda
+Compás
+Regla
+Transportador
+Trazar por la regla
+Borrar trazos
+Ver lecturas
 Toca cualquier punto de la carta para leer su latitud y su longitud.
 
 Carta dibujada para la app con datos abiertos de la misma zona que la carta 25-C del examen: los faros están donde los sitúan las respuestas de los exámenes reales. Como en cualquier carta Mercator, un minuto de latitud (escala lateral) mide más que uno de longitud (escala de arriba y abajo), y por eso las distancias se miden siempre en la escala lateral. Amplía con + o pellizcando para leer las décimas; las escalas te siguen por los bordes. Con teclado: flechas para moverte, + y − para ampliar, Intro para marcar el centro.
