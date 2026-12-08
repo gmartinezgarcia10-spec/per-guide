@@ -1,5 +1,7 @@
 // Shared app namespace. Chapters and the app (src/legacy/*) read everything from window.PER,
 // so this module must be imported first (see src/main.ts).
+
+import { blankState, loadState, mergeStates, recordAnswer } from "../app/state.ts";
 import type { LegacyQuestion } from "../content/schema.ts";
 import { assembleMock } from "../exam/assemble.ts";
 import { daysToExam, EXAM, PNB, scoreAnswers, TOPICS, type Topic, type TopicId } from "../exam/spec.ts";
@@ -51,6 +53,7 @@ export const PER = {
   exam: { EXAM, PNB, scoreAnswers, assembleMock, daysToExam },
   srs: { review, isDue, nextReviewLabel },
   forecast: { forecast, topicAccuracy, answeredCount },
+  state: { blankState, loadState, mergeStates, recordAnswer },
 };
 
 declare global {
