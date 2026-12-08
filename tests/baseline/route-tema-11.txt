@@ -64,6 +64,8 @@ INTERACTIVO · TRABAJA SOBRE LA CARTA DEL ESTRECHO
 Leer coordenadas
 Rumbo y distancia
 Situación por 2 demoras
+Pasar a X millas
+Ct por enfilación
 ESPAÑA
 MARRUECOS
 Estrecho de Gibraltar
