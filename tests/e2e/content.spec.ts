@@ -43,10 +43,10 @@ test.describe("question bank", () => {
   const bank = (page: import("@playwright/test").Page) =>
     page.evaluate(() => (window as unknown as { PER: { Q: Q[] } }).PER.Q);
 
-  test("has the expected size: 1,116 guide + 956 real GVA questions", async ({ page, open }) => {
+  test("has the expected size: 1,119 guide + 956 real GVA questions", async ({ page, open }) => {
     await open("plan");
     const Q = await bank(page);
-    expect({ total: Q.length, real: Q.filter((q) => q[5]).length }).toEqual({ total: 2072, real: 956 });
+    expect({ total: Q.length, real: Q.filter((q) => q[5]).length }).toEqual({ total: 2075, real: 956 });
   });
 
   test("every question is well-formed", async ({ page, open }) => {
