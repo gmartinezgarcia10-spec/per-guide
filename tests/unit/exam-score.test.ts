@@ -107,6 +107,35 @@ describe("PNB from a PER paper (RD 875/2014 annex II.3.4.d, decision 0007)", () 
     expect(r).toMatchObject({ pass: false, total: 42, failedMinimums: ["carta"] });
     expect(r.pnb).toEqual({ pass: true, total: 27, failedMinimums: [] });
   });
+
+  it("a PER failed on the total alone can still be apto PNB; one failed on RIPA is neither", () => {
+    const paper = (ok: (t: string, k: number) => boolean) =>
+      scoreAnswers(
+        TOPICS.flatMap((t) => Array.from({ length: t.q }, (_, k) => ({ topic: t.id, ok: ok(t.id, k) }))),
+      );
+    // Temas 7–11 all wrong except the carta minimum: 27 + 2 = 29 < 32.
+    const total = paper(
+      (t, k) => !["man", "emerg", "meteo", "teoria", "carta"].includes(t) || (t === "carta" && k < 2),
+    );
+    expect(total).toMatchObject({ pass: false, total: 29, failedMinimums: [] });
+    expect(total.pnb.pass).toBe(true);
+    // RIPA 4 of 10 fails both.
+    const ripa = paper((t, k) => t !== "ripa" || k < 4);
+    expect(ripa.pass).toBe(false);
+    expect(ripa.pnb).toMatchObject({ pass: false, failedMinimums: ["ripa"] });
+  });
+
+  it("voided questions in temas 1–6 don't lower the 17 threshold (as the PER keeps 32)", () => {
+    // A real paper with 3 voided questions in nomenclatura: 24 asked in temas 1–6.
+    const items = TOPICS.flatMap((t) =>
+      Array.from({ length: t.id === "nom" ? 1 : t.q }, (_, k) => ({
+        topic: t.id,
+        ok: !(t.id === "seg" && k < 4) && !(t.id === "leg"),
+      })),
+    );
+    // 1 + 2 + 0 + 0 + 5 + 10 = 18 correct of 24 asked: passes; one RIPA fewer would be 17, still passes.
+    expect(scoreAnswers(items).pnb).toMatchObject({ pass: true, total: 18 });
+  });
 });
 
 describe("exam date", () => {
