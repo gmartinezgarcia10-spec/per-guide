@@ -44,7 +44,13 @@ Interactive chart work on our own Strait chart (the area of carta 25-C), with th
 | C5+ | Missing marks (Alcázar, Ceuta, Tánger, peaks, depth contours), coordinates, DR, tides, current, GVA replay, paper mode, progress | after the sitting |
 
 ## Phase 3: Interactive training
-Lights, shapes and sound-signal drills (RIPA) · IALA A buoyage drills. (The chart trainer moved up, above.)
+| Drill | Where | Status |
+|---|---|---|
+| Lights and day shapes: "¿qué buque ves?" (night by aspect, day shapes) and the lights simulator | tema 6 | done (moved from the legacy app) |
+| Sound signals: "¿qué señal oyes?", where the options are the four meanings of the signal's group (in sight, narrow channel, reduced visibility) | tema 6 | done |
+| IALA A buoyage: "reconoce la marca", entering and leaving, light rhythms | tema 5 | done (moved from the legacy app) |
+
+The chart trainer moved up, above.
 
 ## Phase 4: Product
 PWA + offline (fonts are loaded from Google Fonts today: bundle them) · progress sync outside claude.ai (today it uses the claude.ai artifact runtime) · Capacitor iOS build · App Store listing and privacy labels · **rights cleared** (blocks release).

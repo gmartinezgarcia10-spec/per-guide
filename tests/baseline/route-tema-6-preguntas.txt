@@ -218,16 +218,16 @@ Una pitada corta dura ≈ 1 s y una larga de 4 a 6 s. Pulsa cada una para oírla
 
 •
 Caigo a estribor
-Maniobra (regla 34)
+Maniobra · buque de motor a la vista (regla 34a)
 • •
 Caigo a babor
-Maniobra
+Maniobra · buque de motor a la vista (regla 34a)
 • • •
 Estoy dando atrás
-Maniobra
+Maniobra · buque de motor a la vista (regla 34a)
 • • • • •
 No entiendo sus intenciones (duda)
-Al menos 5 cortas y rápidas
+Duda o advertencia · al menos 5 cortas y rápidas (regla 34d; también en canal, regla 9d)
 ▬ ▬ •
 Pretendo alcanzarle por su estribor
 Canal angosto
@@ -239,19 +239,34 @@ Conforme, puede alcanzarme
 Canal angosto
 ▬
 Me acerco a un recodo
-Canal angosto · también, buque de motor con arrancada en niebla
+Canal angosto (regla 34e)
+▬
+Buque de propulsión mecánica con arrancada
+Visibilidad reducida · cada ≤2 min
 ▬ ▬
 Buque de motor parado, sin arrancada
-Visibilidad reducida · cada 2 min
+Visibilidad reducida · cada ≤2 min
 ▬ • •
-Sin gobierno, maniobra restringida, calado, vela, pesca o remolcando
-Visibilidad reducida · cada 2 min
+Sin gobierno, maniobra restringida, restringido por su calado, vela, pesca o remolcando/empujando
+Visibilidad reducida · cada ≤2 min (también pesquero o maniobra restringida fondeados)
 ▬ • • •
 Buque remolcado (tripulado)
 Visibilidad reducida · tras la del remolcador
 • ▬ •
 Buque fondeado: aviso de su posición
-Opcional, además de la campana
+Visibilidad reducida · fondeado, opcional además de la campana (regla 35g)
+INTERACTIVO · ¿QUÉ SEÑAL OYES?
+
+Con visibilidad reducida (niebla, chubascos…). Oyes esta señal: ¿qué significa?
+
+▶ Oír la señal
+Ver las pitadas
+Buque de propulsión mecánica con arrancada
+Buque remolcado (tripulado)
+Buque de motor parado, sin arrancada
+Sin gobierno, maniobra restringida, restringido por su calado, vela, pesca o remolcando/empujando
+
+Otra
 Fondeado en niebla: repique rápido de campana durante 5 s cada minuto (≥100 m: además gong a popa). Varado: 3 campanadas separadas + repique + 3 campanadas.
 Equipo acústico (regla 33): ≥12 m, pito; ≥20 m, pito y campana; ≥100 m, además gong. Menos de 12 m: cualquier medio eficaz.
 Señal luminosa (regla 34): los destellos de una luz blanca pueden acompañar a las pitadas de maniobra con el mismo significado.
@@ -327,17 +342,18 @@ Mis fallos (0)
 Repetidas en exámenes (29)
 PREGUNTA 1 DE 10 · NUEVA
 0 aciertos
+Examen real · Junio 2021
 
-Un buque fondeado de 40 m puede exhibir…
+Si navegando con niebla cerrada escuchamos dos pitadas largas consecutivas separadas por un intervalo de dos segundos entre ambas, se puede tratar de:
 
 A
-Una sola blanca todo horizonte en el lugar más visible
+Un buque de propulsión mecánica en navegación, pero parado y sin arrancada.
 B
-Dos blancas
+Un buque sin gobierno.
 C
-Nada
+Un buque con capacidad de maniobra restringida.
 D
-Una roja
+Un buque de propulsión mecánica con arrancada.
 Terminar aquí
 ← 5. Balizamiento
 7. Maniobra y navegación →

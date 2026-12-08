@@ -84,10 +84,11 @@ const SC=[
  {t:"Eres un velero en un canal angosto. Un buque grande que solo puede navegar por el canal viene de frente.",me:"vela",o:{x:155,y:40,h:180,k:"cal"},a:0,e:"Regla 9: los veleros y los buques de menos de 20 m no estorbarán el paso de un buque que solo puede navegar con seguridad dentro del canal."},
  {t:"Tu velero alcanza a una lancha a motor más lenta.",me:"vela",o:{x:150,y:90,h:0,k:"pm"},a:0,e:"Regla 13: el que alcanza se aparta siempre, aunque sea un velero."}
 ];
+/* [blasts, meaning, context, group]; group: 0 a la vista, 1 canal angosto, 2 visibilidad reducida. */
 const SOUNDS=[
- ["·","Caigo a estribor","Maniobra (regla 34)"],["··","Caigo a babor","Maniobra"],["···","Estoy dando atrás","Maniobra"],["·····","No entiendo sus intenciones (duda)","Al menos 5 cortas y rápidas"],
- ["--·","Pretendo alcanzarle por su estribor","Canal angosto"],["--··","Pretendo alcanzarle por su babor","Canal angosto"],["-·-·","Conforme, puede alcanzarme","Canal angosto"],["-","Me acerco a un recodo","Canal angosto · también, buque de motor con arrancada en niebla"],
- ["--","Buque de motor parado, sin arrancada","Visibilidad reducida · cada 2 min"],["-··","Sin gobierno, maniobra restringida, calado, vela, pesca o remolcando","Visibilidad reducida · cada 2 min"],["-···","Buque remolcado (tripulado)","Visibilidad reducida · tras la del remolcador"],["·-·","Buque fondeado: aviso de su posición","Opcional, además de la campana"]
+ ["·","Caigo a estribor","Maniobra · buque de motor a la vista (regla 34a)",0],["··","Caigo a babor","Maniobra · buque de motor a la vista (regla 34a)",0],["···","Estoy dando atrás","Maniobra · buque de motor a la vista (regla 34a)",0],["·····","No entiendo sus intenciones (duda)","Duda o advertencia · al menos 5 cortas y rápidas (regla 34d; también en canal, regla 9d)",0],
+ ["--·","Pretendo alcanzarle por su estribor","Canal angosto",1],["--··","Pretendo alcanzarle por su babor","Canal angosto",1],["-·-·","Conforme, puede alcanzarme","Canal angosto",1],["-","Me acerco a un recodo","Canal angosto (regla 34e)",1],
+ ["-","Buque de propulsión mecánica con arrancada","Visibilidad reducida · cada ≤2 min",2],["--","Buque de motor parado, sin arrancada","Visibilidad reducida · cada ≤2 min",2],["-··","Sin gobierno, maniobra restringida, restringido por su calado, vela, pesca o remolcando/empujando","Visibilidad reducida · cada ≤2 min (también pesquero o maniobra restringida fondeados)",2],["-···","Buque remolcado (tripulado)","Visibilidad reducida · tras la del remolcador",2],["·-·","Buque fondeado: aviso de su posición","Visibilidad reducida · fondeado, opcional además de la campana (regla 35g)",2]
 ];
 const fmt=p=>p.replace(/·/g,"• ").replace(/-/g,"▬ ").trim();
 
@@ -229,6 +230,11 @@ ${[["Sin gobierno","2 rojas"],["Maniobra restringida","roja-blanca-roja"],["Rest
 ["sonido","Señales acústicas",`
 <p>Una <b>pitada corta</b> dura ≈ 1 s y una <b>larga</b> de 4 a 6 s. Pulsa cada una para oírla (acelerada).</p>
 <div class="grid2">${SOUNDS.map((s,i)=>`<button class="mark snd" data-i="${i}" style="text-align:left;display:block"><span class="mono" style="font-size:16px;letter-spacing:2px">${fmt(s[0])}</span><b style="font-size:16px">${s[1]}</b><span class="small muted">${s[2]}</span></button>`).join("")}</div>
+<div class="widget" id="sq"><div class="eyebrow">Interactivo · ¿qué señal oyes?</div>
+<p style="margin-top:0" id="sqCtx"></p>
+<div class="row"><button class="btn sm" id="sqPlay">▶ Oír la señal</button><button class="btn sm ghost" id="sqShow">Ver las pitadas</button><span class="mono" id="sqPat" style="font-size:16px;letter-spacing:2px"></span></div>
+<div class="opts" id="sqOpts"></div><p class="small" id="sqFb" aria-live="polite"></p>
+<div class="row"><button class="btn sm" id="sqNext">Otra</button><span class="small muted" id="sqSc"></span></div></div>
 <ul style="margin-top:12px">
 <li><b>Fondeado</b> en niebla: repique rápido de campana durante 5 s cada minuto (≥100 m: además gong a popa). <b>Varado</b>: 3 campanadas separadas + repique + 3 campanadas.</li>
 <li><b>Equipo acústico (regla 33)</b>: ≥12 m, pito; ≥20 m, pito y campana; ≥100 m, además gong. Menos de 12 m: cualquier medio eficaz.</li>
@@ -320,5 +326,17 @@ init(root){
     $("#vqOpts",root).innerHTML=opts.map(o=>`<button class="opt" data-id="${o.id}">${o.name}</button>`).join("");
     $$("#vqOpts .opt",root).forEach(b=>b.addEventListener("click",()=>{qn++;const ok=b.dataset.id===v.id;if(ok)qs++;$$("#vqOpts .opt",root).forEach(x=>{x.disabled=true;if(x.dataset.id===v.id)x.classList.add("right")});if(!ok)b.classList.add("wrong");$("#vqFb",root).innerHTML=v.note;$("#vqSc",root).textContent=`${qs}/${qn}`},{once:true}))};
   $("#vqNext",root).addEventListener("click",vq);vq();
+  /* ¿Qué señal oyes?: the options come from the signal's own group (a la vista, canal angosto,
+     visibilidad reducida), so none is a giveaway; "-" is in two groups, with a different meaning in each. */
+  {const CTX=["Un buque de propulsión mecánica a la vista del tuyo.","En un canal angosto o paso estrecho.","Con visibilidad reducida (niebla, chubascos…)."];
+   let sn=0,ss=0,cur=-1;const pat=i=>SOUNDS[i][0].replace(/·/g,".");
+   const sq=()=>{cur=r(0,SOUNDS.length-1);const g=SOUNDS[cur][3];const others=shuffle(SOUNDS.map((x,i)=>i).filter(i=>i!==cur&&SOUNDS[i][3]===g)).slice(0,3);const idx=shuffle([cur,...others]);
+     $("#sqCtx",root).innerHTML=`${CTX[g]} Oyes esta señal: ¿qué significa?`;$("#sqPat",root).textContent="";$("#sqFb",root).textContent="";
+     $("#sqOpts",root).innerHTML=idx.map(i=>`<button class="opt" data-i="${i}">${SOUNDS[i][1]}</button>`).join("");
+     $$("#sqOpts .opt",root).forEach(b=>b.addEventListener("click",()=>{sn++;const ok=+b.dataset.i===cur;if(ok)ss++;$$("#sqOpts .opt",root).forEach(x=>{x.disabled=true;if(+x.dataset.i===cur)x.classList.add("right")});if(!ok)b.classList.add("wrong");
+       $("#sqPat",root).textContent=fmt(SOUNDS[cur][0]);$("#sqFb",root).innerHTML=`${ok?"✓ Correcto.":"✗ No."} <b>${fmt(SOUNDS[cur][0])}</b>: ${SOUNDS[cur][1]} (${SOUNDS[cur][2]}).`;$("#sqSc",root).textContent=`${ss} de ${sn}`}))};
+   $("#sqPlay",root).addEventListener("click",()=>{if(cur>=0)horn(pat(cur))});
+   $("#sqShow",root).addEventListener("click",()=>{if(cur>=0)$("#sqPat",root).textContent=fmt(SOUNDS[cur][0])});
+   $("#sqNext",root).addEventListener("click",sq);sq();}
   $$(".snd",root).forEach(b=>b.addEventListener("click",()=>{const p=SOUNDS[+b.dataset.i][0].replace(/·/g,".");b.classList.add("flash");setTimeout(()=>b.classList.remove("flash"),1000);horn(p)}));
 }};
