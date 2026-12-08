@@ -38,6 +38,13 @@ describe("loadState", () => {
     expect(loadState(fakeStore({ state: { ...state } }), MAP).persisted).toBe(false);
   });
 
+  it("overlays the split keys on a state saved with upd 0, history included", () => {
+    const hist = [{ d: 1, total: 33, pass: true, p: null, per: {} }];
+    const { state } = loadState(fakeStore({ state: { v: 3, upd: 0, lastTema: 4 }, hist }), MAP);
+    expect(state.hist).toEqual(hist);
+    expect(state.lastTema).toBe(4);
+  });
+
   it("keeps fields it doesn't know about", () => {
     expect(loadState(fakeStore({ state: { v: 3, upd: 1, future: 7 } }), MAP).state.future).toBe(7);
   });
@@ -99,6 +106,13 @@ describe("mergeStates (cloud sync, import)", () => {
     expect(m.upd).toBe(20);
     expect(m.checks).toEqual({ a: true, b: true });
     expect(mergeStates(b, a, MAP).lastTema).toBe(7);
+  });
+
+  it("with equal upd keeps this copy's last tema; migrates an exam in progress from either side", () => {
+    expect(mergeStates({ upd: 5, lastTema: 2 }, { upd: 5, lastTema: 9 }, MAP).lastTema).toBe(2);
+    expect(mergeStates({ upd: 5, lastTema: null }, { upd: 1, lastTema: 9 }, MAP).lastTema).toBe(9);
+    const cur = { title: "X", paper: null, ids: ["nom:Old key text"], ts: 1 };
+    expect(mergeStates({}, { cur }, MAP).cur?.ids).toEqual(["g-0001"]);
   });
 
   it("is safe with empty or partial copies", () => {
