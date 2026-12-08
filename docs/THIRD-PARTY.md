@@ -4,7 +4,7 @@ Everything here ships inside `dist/index.html`. List it in the App Store listing
 
 | What | Where | Licence | Notes |
 |---|---|---|---|
-| Barlow Condensed (500, 600, 700) | `src/styles/fonts/` | SIL Open Font License 1.1, see `OFL-barlowcondensed.txt` | © 2017 The Barlow Project Authors |
+| Barlow Condensed (600, 700) | `src/styles/fonts/` | SIL Open Font License 1.1, see `OFL-barlowcondensed.txt` | © 2017 The Barlow Project Authors |
 | Public Sans (variable, plus italic) | `src/styles/fonts/` | SIL Open Font License 1.1, see `OFL-publicsans.txt` | © 2015 The Public Sans Project Authors |
 | JetBrains Mono (variable) | `src/styles/fonts/` | SIL Open Font License 1.1, see `OFL-jetbrainsmono.txt` | © 2020 The JetBrains Mono Project Authors |
 | Strait coastline | `src/chart/coast.json` | ODbL 1.0, credited on the chart ("© colaboradores de OpenStreetMap") | Decision 0005 |
