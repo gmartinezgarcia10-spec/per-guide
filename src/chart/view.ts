@@ -149,17 +149,19 @@ export function chartMarkup(label = "Carta de práctica del Estrecho"): string {
   const credit = `${COAST_SOURCE.replace(/ \(.*\)$/, "").replace("© OpenStreetMap contributors", "© colaboradores de OpenStreetMap")} · Carta de práctica, no apta para navegar`;
   return `<div class="ch-wrap"><div class="ch-stage"><svg class="ch-svg" viewBox="0 0 ${f1(SIZE.w)} ${f1(SIZE.h)}" role="application" tabindex="0" aria-label="${label}. Flechas para desplazar, + y − para ampliar, Intro para marcar el centro.">
 <defs><clipPath id="chClip"><rect x="${M}" y="${M}" width="${f1(CW)}" height="${f1(CH)}"/></clipPath></defs>
-<rect width="${f1(SIZE.w)}" height="${f1(SIZE.h)}" class="ch-paper"/>
+<g id="chContent"><rect width="${f1(SIZE.w)}" height="${f1(SIZE.h)}" class="ch-paper"/>
 <g clip-path="url(#chClip)"><rect x="${M}" y="${M}" width="${f1(CW)}" height="${f1(CH)}" class="ch-water"/>${land()}${grid()}${labels()}${rose()}${lights()}
 <text x="${M + 4}" y="${f1(M + CH - 4)}" class="ch-credit">${credit}</text></g>
-<rect x="${M}" y="${M}" width="${f1(CW)}" height="${f1(CH)}" class="ch-frame"/>${scales()}
-<g class="ch-ruler" aria-hidden="true"></g><g class="ch-layer"></g></svg><div class="ch-cross" aria-hidden="true"></div></div>
+<rect x="${M}" y="${M}" width="${f1(CW)}" height="${f1(CH)}" class="ch-frame"/>${scales()}</g>
+<g class="ch-ruler" aria-hidden="true"></g><g class="ch-layer"></g><g class="ch-tools" id="chTools"></g></svg><div class="ch-cross" aria-hidden="true"></div><div class="ch-loupe" aria-hidden="true" hidden></div></div>
 <div class="ch-zoom"><button type="button" class="btn sm" data-z="in" aria-label="Ampliar">+</button><button type="button" class="btn sm" data-z="out" aria-label="Reducir">−</button><button type="button" class="btn sm ghost" data-z="reset">Ver toda</button></div></div>`;
 }
 
 export type Chart = {
   svg: SVGSVGElement;
   layer: SVGGElement;
+  /** Chart units of a point on screen (client coordinates). */
+  toChart: (clientX: number, clientY: number) => [number, number];
   /** Chart units per screen pixel right now: multiply by it to keep marks the same size when zoomed. */
   unit: () => number;
   /** Minutes of longitude per screen pixel: how finely a tap can be read right now. */
@@ -398,6 +400,7 @@ export function mountChart(wrap: HTMLElement, onTap: (p: Pos) => void, onView: (
   return {
     svg,
     layer,
+    toChart,
     unit,
     minutesPerPx: () => unit() / K,
     zoom: () => SIZE.w / vb.w,
