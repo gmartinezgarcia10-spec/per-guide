@@ -27,6 +27,38 @@ test("answering a chapter question gives feedback and saves progress", async ({ 
   await expect(page.locator(`${VIEW} .q .eyebrow`).first()).toContainText("Pregunta 2 de");
 });
 
+test("the quiz records an answer once, stops early with a result, and starts another round", async ({
+  page,
+  open,
+}) => {
+  await open("tema/1/preguntas");
+  const box = page.locator(`${VIEW} [data-q]`).first();
+  const log = () =>
+    page.evaluate(() => JSON.parse(localStorage.getItem("per2:state") ?? "{}").log?.length ?? 0);
+  // A second click on an answered question changes nothing.
+  await box.locator("button.opt").first().click();
+  await box.locator("button.opt").nth(1).click({ force: true });
+  expect(await log()).toBe(1);
+  await box.locator("[data-next]").click();
+  await box.locator("button.opt").first().click();
+  // "Terminar aquí" after two answers: the result counts those two.
+  await box.locator("[data-stop]").click();
+  await expect(box.locator(".result")).toContainText(/\d \/ 2 · \d+ %/);
+  await box.locator("[data-again]").click();
+  await expect(box.locator(".q .eyebrow").first()).toContainText("Pregunta 1 de 10");
+  // Stopping before answering anything just clears the quiz.
+  await box.locator("[data-stop]").click();
+  await expect(box).toBeEmpty();
+});
+
+test("quiz modes with nothing to show are disabled", async ({ page, open }) => {
+  await open("tema/1/preguntas");
+  const bar = page.locator(`${VIEW} [data-btns]`).first();
+  await expect(bar.locator('[data-m="wrong"]')).toBeDisabled();
+  await expect(bar.locator('[data-m="wrong"]')).toHaveText("Mis fallos (0)");
+  await expect(bar.locator('[data-m="10"]')).toBeEnabled();
+});
+
 test("a real GVA sitting opens as a timed 45-question exam", async ({ page, open }) => {
   await open("test");
   await page.locator(`${VIEW} button`, { hasText: "Octubre 2026" }).first().click();
