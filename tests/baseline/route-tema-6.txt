@@ -252,6 +252,18 @@ Visibilidad reducida · tras la del remolcador
 • ▬ •
 Buque fondeado: aviso de su posición
 Opcional, además de la campana
+INTERACTIVO · ¿QUÉ SEÑAL OYES?
+
+Con visibilidad reducida (niebla). Oyes esta señal: ¿qué significa?
+
+▶ Oír la señal
+Ver las pitadas
+Buque de motor parado, sin arrancada
+Sin gobierno, maniobra restringida, calado, vela, pesca o remolcando
+Buque remolcado (tripulado)
+Buque fondeado: aviso de su posición
+
+Otra
 Fondeado en niebla: repique rápido de campana durante 5 s cada minuto (≥100 m: además gong a popa). Varado: 3 campanadas separadas + repique + 3 campanadas.
 Equipo acústico (regla 33): ≥12 m, pito; ≥20 m, pito y campana; ≥100 m, además gong. Menos de 12 m: cualquier medio eficaz.
 Señal luminosa (regla 34): los destellos de una luz blanca pueden acompañar a las pitadas de maniobra con el mismo significado.
@@ -327,17 +339,18 @@ Mis fallos (0)
 Repetidas en exámenes (29)
 PREGUNTA 1 DE 10 · NUEVA
 0 aciertos
+Examen real · Abril 2024
 
-Un buque fondeado de 40 m puede exhibir…
+¿Qué marca o bandera identifica a una embarcación con buzos sumergidos?
 
 A
-Una sola blanca todo horizonte en el lugar más visible
+La bandera Bravo modificada
 B
-Dos blancas
+La bandera Alfa
 C
-Nada
+Una esfera negra
 D
-Una roja
+Las respuestas a y b son ciertas
 Terminar aquí
 ← 5. Balizamiento
 7. Maniobra y navegación →

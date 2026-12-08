@@ -229,6 +229,11 @@ ${[["Sin gobierno","2 rojas"],["Maniobra restringida","roja-blanca-roja"],["Rest
 ["sonido","Señales acústicas",`
 <p>Una <b>pitada corta</b> dura ≈ 1 s y una <b>larga</b> de 4 a 6 s. Pulsa cada una para oírla (acelerada).</p>
 <div class="grid2">${SOUNDS.map((s,i)=>`<button class="mark snd" data-i="${i}" style="text-align:left;display:block"><span class="mono" style="font-size:16px;letter-spacing:2px">${fmt(s[0])}</span><b style="font-size:16px">${s[1]}</b><span class="small muted">${s[2]}</span></button>`).join("")}</div>
+<div class="widget" id="sq"><div class="eyebrow">Interactivo · ¿qué señal oyes?</div>
+<p style="margin-top:0" id="sqCtx"></p>
+<div class="row"><button class="btn sm" id="sqPlay">▶ Oír la señal</button><button class="btn sm ghost" id="sqShow">Ver las pitadas</button><span class="mono" id="sqPat" style="font-size:16px;letter-spacing:2px"></span></div>
+<div class="opts" id="sqOpts"></div><p class="small" id="sqFb" aria-live="polite"></p>
+<div class="row"><button class="btn sm" id="sqNext">Otra</button><span class="small muted" id="sqSc"></span></div></div>
 <ul style="margin-top:12px">
 <li><b>Fondeado</b> en niebla: repique rápido de campana durante 5 s cada minuto (≥100 m: además gong a popa). <b>Varado</b>: 3 campanadas separadas + repique + 3 campanadas.</li>
 <li><b>Equipo acústico (regla 33)</b>: ≥12 m, pito; ≥20 m, pito y campana; ≥100 m, además gong. Menos de 12 m: cualquier medio eficaz.</li>
@@ -320,5 +325,17 @@ init(root){
     $("#vqOpts",root).innerHTML=opts.map(o=>`<button class="opt" data-id="${o.id}">${o.name}</button>`).join("");
     $$("#vqOpts .opt",root).forEach(b=>b.addEventListener("click",()=>{qn++;const ok=b.dataset.id===v.id;if(ok)qs++;$$("#vqOpts .opt",root).forEach(x=>{x.disabled=true;if(x.dataset.id===v.id)x.classList.add("right")});if(!ok)b.classList.add("wrong");$("#vqFb",root).innerHTML=v.note;$("#vqSc",root).textContent=`${qs}/${qn}`},{once:true}))};
   $("#vqNext",root).addEventListener("click",vq);vq();
+  /* ¿Qué señal oyes?: SOUNDS comes in three groups of four (a la vista, canal angosto, visibilidad
+     reducida); the options are the four meanings of the signal's own group, so none is a giveaway. */
+  {const CTX=["Dos buques a la vista el uno del otro.","En un canal angosto o paso estrecho.","Con visibilidad reducida (niebla)."];
+   let sn=0,ss=0,cur=-1;const pat=i=>SOUNDS[i][0].replace(/·/g,".");
+   const sq=()=>{cur=r(0,SOUNDS.length-1);const g=Math.floor(cur/4);const idx=[0,1,2,3].map(k=>g*4+k);for(let k=3;k>0;k--){const j=r(0,k);[idx[k],idx[j]]=[idx[j],idx[k]]}
+     $("#sqCtx",root).innerHTML=`${CTX[g]} Oyes esta señal: ¿qué significa?`;$("#sqPat",root).textContent="";$("#sqFb",root).textContent="";
+     $("#sqOpts",root).innerHTML=idx.map(i=>`<button class="opt" data-i="${i}">${SOUNDS[i][1]}</button>`).join("");
+     $$("#sqOpts .opt",root).forEach(b=>b.addEventListener("click",()=>{sn++;const ok=+b.dataset.i===cur;if(ok)ss++;$$("#sqOpts .opt",root).forEach(x=>{x.disabled=true;if(+x.dataset.i===cur)x.classList.add("right")});if(!ok)b.classList.add("wrong");
+       $("#sqPat",root).textContent=fmt(SOUNDS[cur][0]);$("#sqFb",root).innerHTML=`${ok?"✓ Correcto.":"✗ No."} <b>${fmt(SOUNDS[cur][0])}</b>: ${SOUNDS[cur][1]} (${SOUNDS[cur][2]}).`;$("#sqSc",root).textContent=`${ss} de ${sn}`}))};
+   $("#sqPlay",root).addEventListener("click",()=>{if(cur>=0)horn(pat(cur))});
+   $("#sqShow",root).addEventListener("click",()=>{if(cur>=0)$("#sqPat",root).textContent=fmt(SOUNDS[cur][0])});
+   $("#sqNext",root).addEventListener("click",sq);sq();}
   $$(".snd",root).forEach(b=>b.addEventListener("click",()=>{const p=SOUNDS[+b.dataset.i][0].replace(/·/g,".");b.classList.add("flash");setTimeout(()=>b.classList.remove("flash"),1000);horn(p)}));
 }};
