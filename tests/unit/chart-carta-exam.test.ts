@@ -54,6 +54,20 @@ describe("cartaExam (11.5: four chained questions)", () => {
     }
   });
 
+  it("desvío options are a realistic size and far enough apart for paper plotting", () => {
+    const rand = seeded(9);
+    for (let i = 0; i < 60; i++) {
+      const q = cartaExam(rand).questions[3];
+      if (!q) throw new Error("no transit question");
+      const vals = q.options.map((o) => Number(o.replace("−", "-").replace("°", "")));
+      expect(Math.abs(vals[q.answer] ?? 0)).toBeLessThanOrEqual(6);
+      expect(Math.abs(vals[q.answer] ?? 0)).toBeGreaterThanOrEqual(2);
+      for (let a = 0; a < 4; a++)
+        for (let b = a + 1; b < 4; b++)
+          expect(Math.abs((vals[a] ?? 0) - (vals[b] ?? 0))).toBeGreaterThanOrEqual(3);
+    }
+  });
+
   it("uses the exam's notation: westerly dm as NW, HRB as four digits", () => {
     const ex = cartaExam(seeded(3));
     expect(ex.questions[0]?.stem).toMatch(/dm = \d° NW/);

@@ -66,7 +66,7 @@ function finish<T>(
   wrong: Option<T>[],
   dist: (a: T, b: T) => number,
   gap: number,
-  pad: (k: number) => Option<T>,
+  pad: (k: number) => Option<T> | null,
   show: (v: T) => string,
 ): { options: string[]; answer: number; mistakes: string[] } {
   const kept: Option<T>[] = [{ value: right }];
@@ -74,7 +74,7 @@ function finish<T>(
   for (const o of wrong) if (kept.length < 4 && ok(o)) kept.push(o);
   for (let k = 1; kept.length < 4 && k < 50; k++) {
     const o = pad(k);
-    if (ok(o)) kept.push(o);
+    if (o && ok(o)) kept.push(o);
   }
   // Fisher–Yates with the exam's random source.
   for (let i = kept.length - 1; i > 0; i--) {
@@ -119,11 +119,20 @@ export function cartaExam(rand: Rand): CartaExam {
       fixWrong,
       miles,
       1.2,
-      (k) => ({
-        value: { lat: tb.ship.lat + (k % 2 ? 1 : -1) * (1.5 + k * 0.4), lon: tb.ship.lon + (k % 3 ? 2 : -2) },
-        mistake:
-          "Una lectura descuidada de las escalas: la latitud en la escala lateral, la longitud en la de arriba o abajo.",
-      }),
+      (k) => {
+        const value = {
+          lat: tb.ship.lat + (k % 2 ? 1 : -1) * (1.5 + k * 0.4),
+          lon: tb.ship.lon + (k % 3 ? 2 : -2),
+        };
+        // A decoy ashore would be ruled out at a glance.
+        return atSea(value)
+          ? {
+              value,
+              mistake:
+                "Situación mal leída: la latitud se lee en la escala lateral y la longitud en la superior o inferior.",
+            }
+          : null;
+      },
       posText,
     );
 
@@ -163,11 +172,13 @@ export function cartaExam(rand: Rand): CartaExam {
         },
         {
           value: Math.round(n360(course2.other - ct2)) % 360,
-          mistake: "Es la otra tangente: con ese rumbo el faro queda por la otra banda y cortas la costa.",
+          mistake:
+            "Es la otra tangente: el faro queda por la otra banda y el rumbo pasa por tierra o pegado a la costa.",
         },
         {
           value: Math.round(n360(rv - (tb.dm + tb.dev))) % 360,
-          mistake: "Usaste el desvío del rumbo anterior: el desvío cambia con el rumbo.",
+          mistake:
+            "Usaste el desvío de las demoras (el del rumbo que llevabas): el desvío cambia con el rumbo.",
         },
       ],
       (a, b) => Math.abs(diff(a, b)),
@@ -203,7 +214,11 @@ export function cartaExam(rand: Rand): CartaExam {
           value: h0 + decimalSlip,
           mistake: "Leíste las horas decimales como minutos (1,5 h no son 1 h 50 min, sino 1 h 30 min).",
         },
-        { value: h0 + runMinutes(run, v) * 2, mistake: "Te equivocaste en t = d / v." },
+        {
+          value: h0 + runMinutes(miles(tb.ship, MARKS[target].pos), v),
+          mistake:
+            "Mediste la distancia hasta el faro, no hasta el punto del través (el pie de la perpendicular desde el faro a tu rumbo).",
+        },
       ],
       (a, b) => Math.abs(Math.round(a) - Math.round(b)),
       4,
@@ -219,18 +234,19 @@ export function cartaExam(rand: Rand): CartaExam {
     const exact = diff(tr.dv, tr.da);
     const ctT = Math.round(exact);
     const dev4 = ctT - tb.dm;
-    if (dev4 === 0 || dev4 === ctT) continue;
+    // A realistic desvío, and options far enough apart for paper plotting (±1° on the Dv).
+    if (Math.abs(dev4) < 2 || Math.abs(dev4) > 6 || Math.abs(tb.dm) < 2) continue;
     const q4 = finish<number>(
       rand,
       dev4,
       [
         { value: ctT, mistake: "Esa es la Ct: el desvío es Δ = Ct − dm." },
-        { value: -dev4, mistake: "Signo cambiado: Ct = Dv − Da, no Da − Dv." },
+        { value: -ctT - tb.dm, mistake: "Signo cambiado: Ct = Dv − Da, no Da − Dv." },
         { value: ctT + tb.dm, mistake: "Sumaste la dm: Δ = Ct − dm." },
       ],
       (a, b) => Math.abs(a - b),
-      1,
-      (k) => ({ value: dev4 + (k % 2 ? 1 : -1) * (2 + k), mistake: "Dv de la enfilación mal medida." }),
+      3,
+      (k) => ({ value: dev4 + (k % 2 ? 1 : -1) * (3 + k), mistake: "Dv de la enfilación mal medida." }),
       signed,
     );
 
@@ -240,23 +256,23 @@ export function cartaExam(rand: Rand): CartaExam {
         kind: "fix",
         stem: `A HRB ${hhmm(h0).replace(":", "")} se toman a la vez Da = ${d3(tb.da[0])} del faro de ${na} y Da = ${d3(tb.da[1])} del faro de ${nb}. dm = ${nwne(tb.dm)}, desvío = ${nwne(tb.dev)}. ¿Situación?`,
         ...q1,
-        solution: `Ct = ${signed(tb.dm)} ${signed(tb.dev)} = ${signed(tb.ct)}. Dv = Da + Ct: ${na} ${d3(tb.dv[0])}, ${nb} ${d3(tb.dv[1])}. Desde cada faro, la opuesta hacia el mar; se cortan en ${posText(tb.ship)}.`,
+        solution: `Ct = ${signed(tb.dm)} ${signed(tb.dev)} = ${signed(tb.ct)}. Dv = Da + Ct: ${na} ${d3(tb.dv[0])}, ${nb} ${d3(tb.dv[1])}. Desde cada faro se traza la demora opuesta (Dv ± 180°), hacia el mar; las dos líneas se cortan en ${posText(tb.ship)}.`,
       },
       {
         kind: "course",
-        stem: `Desde esa situación das rumbo para pasar a ${mi(r)} millas del faro de ${nt}. Desvío al nuevo rumbo: ${nwne(dev2)}. ¿Ra?`,
+        stem: `En ese momento, desde esa situación, das rumbo para pasar a ${mi(r)} millas del faro de ${nt}. Desvío al nuevo rumbo: ${nwne(dev2)}. ¿Ra?`,
         ...q2,
         solution: `Círculo de ${mi(r)} millas con centro en ${nt} y tangente desde la situación, dejando el faro por ${side === "port" ? "babor" : "estribor"}: Rv = ${d3(rv)}. Ct = ${signed(tb.dm)} ${signed(dev2)} = ${signed(ct2)}. Ra = Rv − Ct = ${d3(ra)}.`,
       },
       {
         kind: "time",
-        stem: `Navegas a ${v} nudos. ¿A qué hora tendrás el faro de ${nt} por el través?`,
+        stem: `Sales a HRB ${hhmm(h0).replace(":", "")} con Vb ${v} nudos. ¿A qué hora tendrás el faro de ${nt} por el través?`,
         ...q3,
-        solution: `Por el través: el punto del rumbo más cercano al faro, a ${mi(r)} millas. Distancia hasta él, en la escala lateral: ${nm(run)} millas. t = ${nm(run)} / ${v} = ${Math.round(t)} min. HRB ${hhmm(h0).replace(":", "")} + ${Math.round(t)} min = HRB ${hhmm(h0 + t).replace(":", "")}.`,
+        solution: `Por el través (marcación 90°): el punto del rumbo más cercano al faro, a ${mi(r)} millas. Distancia hasta él, en la escala lateral: ${nm(run)} millas. t = ${nm(run)} / ${v} h × 60 = ${Math.round(t)} min. HRB ${hhmm(h0).replace(":", "")} + ${Math.round(t)} min = HRB ${hhmm(h0 + t).replace(":", "")}.`,
       },
       {
         kind: "transit",
-        stem: `Más tarde, en la enfilación de los faros de ${nn} y ${nf}, tomas la demora de aguja de la enfilación: Da = ${d3(tr.da)}. Con la misma dm, ${nwne(tb.dm)}, ¿cuál es el desvío?`,
+        stem: `Más tarde, en la enfilación de los faros de ${nn} y ${nf}, tomas la demora de aguja de la enfilación: Da = ${d3(tr.da)}. Con la misma dm, ${nwne(tb.dm)}, ¿cuál es el desvío al rumbo que llevas?`,
         ...q4,
         solution: `Dv de la enfilación, de ${nn} hacia ${nf}: ${d3(tr.dv)}. Ct = Dv − Da = ${signed(ctT)}. Δ = Ct − dm = ${signed(ctT)} − (${signed(tb.dm)}) = ${signed(dev4)}.`,
       },
