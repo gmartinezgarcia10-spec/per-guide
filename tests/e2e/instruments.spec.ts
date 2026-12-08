@@ -50,8 +50,8 @@ test("the dividers open by dragging a tip, move by the head and show a loupe whi
   // Dragging an instrument doesn't pan the chart.
   expect(await page.locator(`${BOX} .ch-svg`).getAttribute("viewBox")).toBe(viewBox);
 
-  // Carrying it by the head keeps the opening.
-  await drag(page, handle(page, "div"), -30, 25);
+  // Carrying it by the head keeps the opening (east–west: north or south the Mercator scale changes).
+  await drag(page, handle(page, "div"), -30, 0);
   await expect(page.locator(OUT)).toHaveText(after);
   if (SHOTS)
     await page.locator(BOX).screenshot({ path: `${SHOTS}/dividers-${page.viewportSize()?.width}.png` });
@@ -106,4 +106,33 @@ test("instruments keep their place on the chart when zooming", async ({ page }) 
   await page.locator(`${BOX} [data-z=in]`).click();
   await expect(page.locator(OUT)).toHaveText(before);
   await expect(handle(page, "tipA")).toHaveCount(1);
+});
+
+test("grabbing a ruler end doesn't jump the angle", async ({ page }) => {
+  await tool(page, "ruler").click();
+  await page.locator("#chReadings").check();
+  await expect(page.locator(OUT)).toContainText("Regla: 060°");
+  await drag(page, handle(page, "rot1"), 0, 1);
+  await expect(page.locator(OUT)).toContainText(/Regla: 0(59|60|61)°/);
+});
+
+test("keyboard focus stays on a handle while it moves", async ({ page }) => {
+  await tool(page, "div").click();
+  await handle(page, "tipA").focus();
+  await page.keyboard.press("ArrowRight");
+  await page.keyboard.press("Shift+ArrowUp");
+  expect(await page.evaluate(() => document.activeElement?.getAttribute("data-h"))).toBe("tipA");
+});
+
+test("taps on the protractor's body still reach the chart; the toolbar fits the screen", async ({ page }) => {
+  await tool(page, "prot").click();
+  const box = await page.locator(`${BOX} .ch-prot`).boundingBox();
+  if (!box) throw new Error("no protractor");
+  // Inside the square, away from the centre knob.
+  await page.mouse.click(box.x + box.width * 0.2, box.y + box.height * 0.5);
+  await expect(page.locator("#chPanel")).toContainText("l 3");
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  );
+  expect(overflow).toBeLessThanOrEqual(0);
 });

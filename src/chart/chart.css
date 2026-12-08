@@ -250,6 +250,20 @@
 }
 .ch-h {
   cursor: grab;
+  touch-action: none;
+}
+/* Only the knobs, tips and centres are grabbable: taps on the ruler's or protractor's body reach the chart. */
+.ch-hit {
+  fill: transparent;
+}
+.ch-prot,
+.ch-ptick,
+.ch-ptext,
+.ch-rule,
+.ch-edge,
+.ch-leg,
+.ch-pencil {
+  pointer-events: none;
 }
 .ch-h:focus {
   outline: none;
@@ -293,6 +307,9 @@
   stroke: var(--sea);
   stroke-width: 1.5;
   vector-effect: non-scaling-stroke;
+}
+.ch-knob.centre {
+  fill-opacity: 0.15;
 }
 .ch-knob.move {
   fill: var(--sea);

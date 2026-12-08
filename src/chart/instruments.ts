@@ -3,7 +3,7 @@
 // direction across the chart; the square protractor stays pointed north and reads the direction of
 // the ruler where it crosses its graduated edge. A loupe magnifies whatever is being dragged.
 // Positions are kept as chart positions, so the instruments stay put when the chart is zoomed;
-// their handles keep the same size on screen.
+// their handles keep the same size on screen. One chart per page: the markup uses fixed ids.
 import { $, $$ } from "../core/dom.ts";
 import { course, n360, type Pos } from "./geo.ts";
 import { type Chart, toPos, toXY } from "./view.ts";
@@ -72,6 +72,8 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
   const layer: SVGGElement = g;
   const lens: HTMLElement = loupe;
   const outEl: HTMLElement = out;
+  const readOn: HTMLInputElement = readings;
+  const pencilBtn: HTMLButtonElement = pencil;
   const st: State = { div: null, ruler: null, prot: null, lines: [] };
 
   const xy = (p: Pos): XY => toXY(p);
@@ -82,6 +84,10 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
 
   /** Instrument sizes in pixels, capped to a share of the chart's width so they fit on a phone. */
   const px = (n: number, share: number) => Math.min(n, share * (chart.svg.clientWidth || 1000));
+
+  /** An invisible 44 px touch target around a handle. */
+  const hit = (at: XY, u: number) =>
+    `<circle cx="${f1(at[0])}" cy="${f1(at[1])}" r="${f1(22 * u)}" class="ch-hit"/>`;
 
   function draw() {
     const u = chart.unit();
@@ -102,8 +108,8 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
       const p = (k: number, w: number) => `${f1(x + dx * k + nx * w)},${f1(y + dy * k + ny * w)}`;
       const hp = (k: number): XY => [x + dx * k + nx * (W / 2), y + dy * k + ny * (W / 2)];
       const knob = (name: string, at: XY, label: string, cls: string) =>
-        `<g data-h="${name}" tabindex="0" role="button" aria-label="${label}" class="ch-h"><circle cx="${f1(at[0])}" cy="${f1(at[1])}" r="${f1(13 * u)}" class="${cls}"/></g>`;
-      s += `<g data-h="ruler" class="ch-h"><polygon points="${p(-L, 0)} ${p(L, 0)} ${p(L, W)} ${p(-L, W)}" class="ch-rule"/></g><line x1="${f1(x - dx * L)}" y1="${f1(y - dy * L)}" x2="${f1(x + dx * L)}" y2="${f1(y + dy * L)}" class="ch-edge"/>`;
+        `<g data-h="${name}" tabindex="0" role="button" aria-label="${label}" class="ch-h">${hit(at, u)}<circle cx="${f1(at[0])}" cy="${f1(at[1])}" r="${f1(13 * u)}" class="${cls}"/></g>`;
+      s += `<polygon points="${p(-L, 0)} ${p(L, 0)} ${p(L, W)} ${p(-L, W)}" class="ch-rule"/><line x1="${f1(x - dx * L)}" y1="${f1(y - dy * L)}" x2="${f1(x + dx * L)}" y2="${f1(y + dy * L)}" class="ch-edge"/>`;
       s += knob(
         "ruler",
         hp(0),
@@ -133,23 +139,24 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
         }
       }
       const c = 6 * u;
-      s += `<line x1="${f1(cx - c)}" y1="${f1(cy)}" x2="${f1(cx + c)}" y2="${f1(cy)}" class="ch-ptick"/><line x1="${f1(cx)}" y1="${f1(cy - c)}" x2="${f1(cx)}" y2="${f1(cy + c)}" class="ch-ptick"/></g>`;
+      s += `<line x1="${f1(cx - c)}" y1="${f1(cy)}" x2="${f1(cx + c)}" y2="${f1(cy)}" class="ch-ptick"/><line x1="${f1(cx)}" y1="${f1(cy - c)}" x2="${f1(cx)}" y2="${f1(cy + c)}" class="ch-ptick"/><circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(10 * u)}" class="ch-knob centre"/>${hit([cx, cy], u)}</g>`;
     }
     if (st.div) {
       const a = xy(st.div.a);
       const b = xy(st.div.b);
       const hinge = hingeOf(a, b, u);
-      s += `<g data-h="div" tabindex="0" role="button" aria-label="Compás: arrastra la cabeza para llevarlo sin cambiar la abertura" class="ch-h"><line x1="${f1(a[0])}" y1="${f1(a[1])}" x2="${f1(hinge[0])}" y2="${f1(hinge[1])}" class="ch-leg"/><line x1="${f1(b[0])}" y1="${f1(b[1])}" x2="${f1(hinge[0])}" y2="${f1(hinge[1])}" class="ch-leg"/><circle cx="${f1(hinge[0])}" cy="${f1(hinge[1])}" r="${f1(12 * u)}" class="ch-knob move"/></g>`;
+      s += `<g data-h="div" tabindex="0" role="button" aria-label="Compás: arrastra la cabeza para llevarlo sin cambiar la abertura" class="ch-h"><line x1="${f1(a[0])}" y1="${f1(a[1])}" x2="${f1(hinge[0])}" y2="${f1(hinge[1])}" class="ch-leg"/><line x1="${f1(b[0])}" y1="${f1(b[1])}" x2="${f1(hinge[0])}" y2="${f1(hinge[1])}" class="ch-leg"/><circle cx="${f1(hinge[0])}" cy="${f1(hinge[1])}" r="${f1(12 * u)}" class="ch-knob move"/>${hit(hinge, u)}</g>`;
       for (const [k, p] of [
         ["tipA", a],
         ["tipB", b],
       ] as const)
-        s += `<g data-h="${k}" tabindex="0" role="button" aria-label="Punta del compás: arrastra o usa las flechas" class="ch-h"><circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="${f1(14 * u)}" class="ch-tipring"/><circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="${f1(1.8 * u)}" class="ch-tip"/></g>`;
+        s += `<g data-h="${k}" tabindex="0" role="button" aria-label="Punta del compás: arrastra o usa las flechas" class="ch-h">${hit(p, u)}<circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="${f1(14 * u)}" class="ch-tipring"/><circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="${f1(1.8 * u)}" class="ch-tip"/></g>`;
     }
     const focused = (document.activeElement as Element | null)?.closest?.("[data-h]")?.getAttribute("data-h");
     layer.innerHTML = s;
-    if (focused) $<SVGGElement>(`[data-h="${focused}"][tabindex]`, layer)?.focus();
-    report();
+    if (focused) $<SVGGElement>(`[data-h="${focused}"][tabindex]`, layer)?.focus({ preventScroll: true });
+    // The readout is a live region: don't rewrite it on every pointer move, only when a drag ends.
+    if (!drag) report();
   }
 
   /** The dividers' head: above the middle of the tips, far enough out to make two clear legs. */
@@ -165,7 +172,7 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
   }
 
   function report() {
-    const on = readings?.checked;
+    const on = readOn.checked;
     const parts: string[] = [];
     if (st.div) {
       const d = dividerMiles(st.div.a, st.div.b);
@@ -186,7 +193,8 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
       else parts.push("Centro sobre la regla: lee el rumbo donde el canto corta el borde graduado.");
     } else if (st.prot)
       parts.push("Transportador: siempre orientado al norte. Coloca su centro sobre la línea a medir.");
-    outEl.innerHTML = parts.filter(Boolean).join(" ");
+    const html = parts.filter(Boolean).join(" ");
+    if (outEl.innerHTML !== html) outEl.innerHTML = html;
   }
 
   // ---- Dragging: the tools group holds the capture, since redraws replace the handles. ----
@@ -211,8 +219,11 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
     else if (h === "div" && st.div) st.div = { a: shift(st.div.a), b: shift(st.div.b) };
     else if (h === "prot" && st.prot) st.prot.at = shift(st.prot.at);
     else if (h === "ruler" && st.ruler) st.ruler.at = shift(st.ruler.at);
-    else if ((h === "rot1" || h === "rot2") && st.ruler)
-      st.ruler.angle = n360(lineAngle(xy(st.ruler.at), p) + (h === "rot2" ? 180 : 0));
+    else if ((h === "rot1" || h === "rot2") && st.ruler) {
+      // Turn by how much the pointer turned about the anchor, so grabbing a knob doesn't jump.
+      const at = xy(st.ruler.at);
+      st.ruler.angle = n360(st.ruler.angle + lineAngle(at, p) - lineAngle(at, last));
+    }
   }
   function showLoupe(at: XY, client: [number, number]) {
     const u = chart.unit();
@@ -221,13 +232,18 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
     // In the corner away from the finger.
     const left = stage ? client[0] - stage.left < stage.width / 2 : false;
     lens.classList.toggle("right", left);
-    lens.innerHTML = `<svg viewBox="${f1(at[0] - w / 2)} ${f1(at[1] - w / 2)} ${f1(w)} ${f1(w)}" style="--u:${(u / LOUPE_ZOOM).toFixed(3)}"><use href="#chContent"/><use href="#chTools"/></svg>`;
+    if (!lens.firstElementChild) lens.innerHTML = `<svg><use href="#chContent"/><use href="#chTools"/></svg>`;
+    const svg = lens.firstElementChild as SVGSVGElement;
+    svg.setAttribute("viewBox", `${f1(at[0] - w / 2)} ${f1(at[1] - w / 2)} ${f1(w)} ${f1(w)}`);
+    svg.style.setProperty("--u", (u / LOUPE_ZOOM).toFixed(3));
     lens.hidden = false;
   }
   layer.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
     const h = (e.target as Element).closest("[data-h]")?.getAttribute("data-h");
     if (!h) return;
     e.stopPropagation();
+    if (drag) return;
     e.preventDefault();
     layer.setPointerCapture(e.pointerId);
     const p = point(e);
@@ -246,7 +262,16 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
     if (!drag || e.pointerId !== drag.id) return;
     drag = null;
     lens.hidden = true;
+    report();
   };
+  // While an instrument is held, a second finger on the chart must not pan it under the instrument.
+  chart.svg.addEventListener(
+    "pointerdown",
+    (e) => {
+      if (drag) e.stopImmediatePropagation();
+    },
+    true,
+  );
   for (const ev of ["pointerup", "pointercancel", "lostpointercapture"] as const)
     layer.addEventListener(ev, end);
   // At full view the chart lets a vertical drag scroll the page: not when it starts on an instrument.
@@ -261,6 +286,8 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
   layer.addEventListener("keydown", (e) => {
     const h = (e.target as Element).closest("[data-h]")?.getAttribute("data-h");
     const k = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+    // Enter on a handle would otherwise mark the chart's centre.
+    if (h && e.key === "Enter") e.stopPropagation();
     if (!h || !k) return;
     e.preventDefault();
     e.stopPropagation();
@@ -281,7 +308,7 @@ export function initInstruments(box: HTMLElement, chart: Chart): { redraw: () =>
       st.div = on ? { a: toPos(c[0] - 40 * u, c[1] + 30 * u), b: toPos(c[0] + 40 * u, c[1] + 30 * u) } : null;
     if (t === "ruler") st.ruler = on ? { at: toPos(c[0], c[1] - 50 * u), angle: 60 } : null;
     if (t === "prot") st.prot = on ? { at: toPos(c[0] + 50 * u, c[1] - 10 * u) } : null;
-    if (pencil) pencil.disabled = !st.ruler;
+    pencilBtn.disabled = !st.ruler;
     draw();
   }
   for (const b of $$<HTMLButtonElement>(".ch-instr [data-t]", box))
