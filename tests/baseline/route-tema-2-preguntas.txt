@@ -31,7 +31,7 @@ Las amarras de un barco atracado
 Anclas y fondeo
 Borneo, garreo y vigilancia
 Dos anclas y levar
-Preguntas de examen (131)
+Preguntas de examen (128)
 2.1
 Cabos: partes, materiales y maniobras
 chicote (extremo)
@@ -58,7 +58,7 @@ Vuelta de cornamusa
 Cómo hacer firme en una cornamusa: entra el cabo por el lado más alejado de la carga, da una vuelta completa a la base, después uno o dos «ochos» por encima de los cuernos, y termina con una vuelta mordida (el cabo pasa por debajo de sí mismo). Así se puede soltar aunque esté en tensión.
 
 NUDO	PARA QUÉ SIRVE	LO QUE PREGUNTA EL EXAMEN
-Margarita	Acortar un cabo sin cortarlo, o dejar fuera de trabajo un tramo dañado. En el examen nunca es la respuesta para gazas, uniones ni defensas	Acortar
+Margarita	Acortar un cabo sin cortarlo, o dejar fuera de trabajo un tramo dañado. En el examen nunca es la respuesta para gazas, uniones ni defensas	Sale como distractor
 As de guía	Gaza fija, no corrediza, para encapillar un cabo (en un noray, alrededor de una persona). El más usado a bordo, sobre todo en vela	«El rey de los nudos»; no se corre
 Ballestrinque	Hacer firme el chicote: a una bita (amarras) o a un pasamanos o candelero (cabos de las defensas). Se remata con un cote de seguridad	Defensas; termina con cote
 Nudo llano	Unir por los chicotes dos cabos de igual mena	Igual mena
@@ -251,33 +251,34 @@ El barco vuelve a tomar arrancada. Hay que estibar el ancla enseguida para que n
 PARA FIJAR CONOCIMIENTOS
 Preguntas de examen del tema
 
-131 preguntas en el banco de este tema. Elige cuántas hacer; las que no has visto y las que fallaste se pueden repasar aparte.
+128 preguntas en el banco de este tema. Elige cuántas hacer; las que no has visto y las que fallaste se pueden repasar aparte.
 
-Tu progreso en este tema: 0/131 vistas · 0 dominadas.
+Tu progreso en este tema: 0/128 vistas · 0 dominadas.
 
 Preguntas:
-Todas (2078)
+Todas (2075)
 Exámenes reales (956)
-Banco de la guía (1122)
+Banco de la guía (1119)
 10 preguntas
 25 preguntas
-Todas (131)
-No vistas (131)
+Todas (128)
+No vistas (128)
 Mis fallos (0)
 Repetidas en exámenes (6)
 PREGUNTA 1 DE 10 · NUEVA
 0 aciertos
+Examen real · Octubre 2026
 
-La pieza de proa por la que corren la cadena y la caña del ancla es la…
+Los bloques de piedra, hierro u hormigón que se colocan en el fondo marino y sirven para asegurar el amarre de una embarcación en un puerto o fondeadero, se denominan:
 
 A
-Bita
+Orinques.
 B
-Roda
+Potalas.
 C
-Puntera
+Candeleros.
 D
-Gatera
+Noráis.
 Terminar aquí
 ← 1. Nomenclatura náutica
 3. Seguridad en la mar →

@@ -80,7 +80,7 @@ sections:[
 <div><p><b>Cómo hacer firme en una cornamusa</b>: entra el cabo por el lado más alejado de la carga, da una vuelta completa a la base, después uno o dos «ochos» por encima de los cuernos, y termina con una vuelta mordida (el cabo pasa por debajo de sí mismo). Así se puede soltar aunque esté en tensión.</p></div></div>
 <div class="tablewrap"><table>
 <tr><th>Nudo</th><th>Para qué sirve</th><th>Lo que pregunta el examen</th></tr>
-<tr><td class="es">Margarita</td><td>Acortar un cabo sin cortarlo, o dejar fuera de trabajo un tramo dañado. En el examen nunca es la respuesta para gazas, uniones ni defensas</td><td>Acortar</td></tr>
+<tr><td class="es">Margarita</td><td>Acortar un cabo sin cortarlo, o dejar fuera de trabajo un tramo dañado. En el examen nunca es la respuesta para gazas, uniones ni defensas</td><td>Sale como distractor</td></tr>
 <tr><td class="es">As de guía</td><td>Gaza fija, no corrediza, para encapillar un cabo (en un noray, alrededor de una persona). El más usado a bordo, sobre todo en vela</td><td>«El rey de los nudos»; no se corre</td></tr>
 <tr><td class="es">Ballestrinque</td><td>Hacer firme el chicote: a una bita (amarras) o a un pasamanos o candelero (cabos de las defensas). Se remata con un <b>cote de seguridad</b></td><td>Defensas; termina con cote</td></tr>
 <tr><td class="es">Nudo llano</td><td>Unir por los chicotes dos cabos de <b>igual</b> mena</td><td>Igual mena</td></tr>
