@@ -1,6 +1,7 @@
 // Tema 11.2: the interactive practice chart (read coordinates, course and distance, fix by two
 // compass bearings) on the Strait chart. Mounted by the tema 11 chapter.
 import { $, $$ } from "../core/dom.ts";
+import { type CartaExam, cartaExam } from "./carta-exam.ts";
 import {
   dirName,
   type PassOff,
@@ -47,14 +48,14 @@ function repeatOnHold(b: HTMLElement, step: () => void) {
 
 export function practiceHTML(): string {
   return `<div class="widget" id="chPractice"><div class="eyebrow">Interactivo · trabaja sobre la carta del Estrecho</div>
-<div class="seg" id="chModes"><button class="btn sm" data-m="pos" aria-pressed="true">Leer coordenadas</button><button class="btn sm ghost" data-m="rd" aria-pressed="false">Rumbo y distancia</button><button class="btn sm ghost" data-m="dem" aria-pressed="false">Situación por 2 demoras</button><button class="btn sm ghost" data-m="pas" aria-pressed="false">Pasar a X millas</button><button class="btn sm ghost" data-m="enf" aria-pressed="false">Ct por enfilación</button></div>
+<div class="seg" id="chModes"><button class="btn sm" data-m="pos" aria-pressed="true">Leer coordenadas</button><button class="btn sm ghost" data-m="rd" aria-pressed="false">Rumbo y distancia</button><button class="btn sm ghost" data-m="dem" aria-pressed="false">Situación por 2 demoras</button><button class="btn sm ghost" data-m="pas" aria-pressed="false">Pasar a X millas</button><button class="btn sm ghost" data-m="enf" aria-pressed="false">Ct por enfilación</button><button class="btn sm ghost" data-m="exa" aria-pressed="false">Examen de carta (4)</button></div>
 ${chartMarkup()}
 ${instrumentsHTML()}
 <div id="chPanel" class="info" aria-live="polite"></div></div>
 <p class="small muted">Carta dibujada para la app con datos abiertos de la misma zona que la carta 25-C del examen: los faros están donde los sitúan las respuestas de los exámenes reales. Como en cualquier carta Mercator, un minuto de latitud (escala lateral) mide más que uno de longitud (escala de arriba y abajo), y por eso las distancias se miden siempre en la escala lateral. Amplía con + o pellizcando para leer las décimas; las escalas te siguen por los bordes. Con teclado: flechas para moverte, + y − para ampliar, Intro para marcar el centro.<br>Línea de costa © colaboradores de OpenStreetMap (ODbL). Carta de práctica, no apta para navegar.</p>`;
 }
 
-type Mode = "pos" | "rd" | "dem" | "pas" | "enf";
+type Mode = "pos" | "rd" | "dem" | "pas" | "enf" | "exa";
 
 export function initPractice(root: ParentNode, rand: () => number = Math.random): void {
   const found = $("#chPractice", root);
@@ -137,6 +138,19 @@ export function initPractice(root: ParentNode, rand: () => number = Math.random)
       const rr = cy - toXY(destination(t, 0, pas.r))[1];
       s += `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(rr)}" class="ch-aux" clip-path="url(#chClip)"/>`;
       s += `${seg(MARKS[pas.from].pos, pas.start, "ch-aux")}${seg(pas.start, pas.abeam, "ch-sol")}${seg(pas.abeam, t, "ch-aux")}${dot(pas.start, "ok")}`;
+    }
+    if (mode === "exa" && exam && examDone) {
+      const e = exam;
+      const t = MARKS[e.target].pos;
+      for (const k of [0, 1] as const) {
+        const m = MARKS[e.marks[k]].pos;
+        s += seg(m, e.ship, "ch-aux");
+      }
+      const [cx, cy] = toXY(t);
+      const rr = cy - toXY(destination(t, 0, e.r))[1];
+      s += `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(rr)}" class="ch-aux" clip-path="url(#chClip)"/>`;
+      s += `${seg(e.ship, e.abeamAt, "ch-sol")}${seg(e.abeamAt, t, "ch-aux")}${dot(e.ship, "ok")}${dot(e.abeamAt)}`;
+      s += `${seg(e.transit.ship, MARKS[e.transit.far].pos, "ch-sol")}${dot(e.transit.ship, "ok")}`;
     }
     if (mode === "enf" && enf && shown) {
       const far = MARKS[enf.far].pos;
@@ -249,6 +263,91 @@ Ct = Dv − Da = ${d3(e.dv)} − ${d3(e.da)} = ${signed(Math.round(exact))}
     );
   }
 
+  // ---- 11.5: the four carta questions of the exam, timed ----
+  const EXAM_MIN = 28; // about 7 minutes a question, the pace the 90-minute exam allows for carta
+  let exam: CartaExam | null = null;
+  let examDone = false;
+  let picks: (number | null)[] = [];
+  let timer = 0;
+  const stopTimer = () => window.clearInterval(timer);
+
+  function examIntro() {
+    examDone = false;
+    exam = null;
+    panel.innerHTML = `<p style="margin-top:0">Cuatro preguntas encadenadas sobre esta carta, como las del examen: situación por dos demoras, rumbo para pasar a una distancia de un faro, hora al tenerlo por el través y desvío por una enfilación. Hacen falta <b>2 bien</b>. Tiempo orientativo: ${EXAM_MIN} minutos. Usa los instrumentos de debajo de la carta.</p><div class="row"><button class="btn sm" id="chExStart">Empezar</button></div>`;
+    $("#chExStart", panel)?.addEventListener("click", startExam);
+  }
+
+  function startExam() {
+    exam = cartaExam(rand);
+    examDone = false;
+    picks = exam.questions.map(() => null);
+    const end = Date.now() + EXAM_MIN * 60_000;
+    const q = (k: number) => {
+      const it = exam?.questions[k];
+      if (!it) return "";
+      return `<div class="q ch-exq"><div class="qt">${k + 1}. ${it.stem}</div><div class="opts">${it.options
+        .map(
+          (o, i) =>
+            `<button type="button" class="opt" data-q="${k}" data-i="${i}" aria-pressed="false"><span class="k">${"abcd"[i]}</span><span class="mono">${o}</span></button>`,
+        )
+        .join("")}</div></div>`;
+    };
+    panel.innerHTML = `<div class="row" style="justify-content:space-between;align-items:center"><b>Examen de carta</b><span class="timer" id="chExT" aria-live="off"></span></div>${exam.questions.map((_, k) => q(k)).join("")}<div class="row"><button class="btn sm" id="chExEnd">Entregar (0/4)</button></div>`;
+    for (const b of $$<HTMLButtonElement>(".opt", panel))
+      b.addEventListener("click", () => {
+        const k = Number(b.dataset.q);
+        picks[k] = Number(b.dataset.i);
+        for (const o of $$<HTMLButtonElement>(`.opt[data-q="${k}"]`, panel)) {
+          const on = o === b;
+          o.classList.toggle("sel", on);
+          o.setAttribute("aria-pressed", String(on));
+        }
+        const done = picks.filter((x) => x !== null).length;
+        const endBtn = $("#chExEnd", panel);
+        if (endBtn) endBtn.textContent = `Entregar (${done}/4)`;
+      });
+    $("#chExEnd", panel)?.addEventListener("click", finishExam);
+    const tick = () => {
+      const left = Math.max(0, end - Date.now());
+      const el = $("#chExT", panel);
+      if (el)
+        el.textContent = `${String(Math.floor(left / 60_000)).padStart(2, "0")}:${String(Math.floor((left % 60_000) / 1000)).padStart(2, "0")}`;
+      if (left <= 0) finishExam();
+    };
+    stopTimer();
+    timer = window.setInterval(tick, 1000);
+    tick();
+    draw();
+  }
+
+  function finishExam() {
+    stopTimer();
+    if (!exam || examDone) return;
+    examDone = true;
+    const right = exam.questions.filter((it, k) => picks[k] === it.answer).length;
+    const pass = right >= 2;
+    panel.innerHTML = `<p style="margin-top:0;font-size:20px"><b>${right} / 4 · <span class="${pass ? "pass" : "fail"}">${pass ? "APTO" : "NO APTO"}</span></b> <span class="small muted">en carta hacen falta 2 bien</span></p>${exam.questions
+      .map((it, k) => {
+        const p = picks[k];
+        const ok = p === it.answer;
+        const yours =
+          p === null || p === undefined
+            ? "Sin responder."
+            : `Tu respuesta: <span class="mono">${it.options[p]}</span>.`;
+        const why =
+          !ok && p !== null && p !== undefined && it.mistakes[p]
+            ? `<br><span class="ch-why">${it.mistakes[p]}</span>`
+            : "";
+        return `<div class="q ch-exq"><div class="qt">${k + 1}. ${it.stem}</div><p class="${ok ? "pass" : "fail"}">${ok ? "✓" : "✗"} ${yours}${why}</p><p>Correcta: <b class="mono">${it.options[it.answer]}</b></p><div class="steps">${it.solution}</div></div>`;
+      })
+      .join(
+        "",
+      )}<div class="row"><button class="btn sm" id="chExAgain">Otro examen</button></div><p class="small muted">En la carta: las demoras, la situación, el rumbo en verde con el círculo de distancia y la enfilación.</p>`;
+    $("#chExAgain", panel)?.addEventListener("click", startExam);
+    draw();
+  }
+
   function newExercise() {
     ex = twoBearings(rand);
     solved = false;
@@ -305,6 +404,9 @@ Situación verdadera: l ${fmtLat(ex.ship.lat)} · L ${fmtLon(ex.ship.lon)}
     pas = null;
     enf = null;
     shown = false;
+    stopTimer();
+    exam = null;
+    examDone = false;
     for (const b of $$<HTMLButtonElement>("#chModes button", box)) {
       b.classList.toggle("ghost", b.dataset.m !== m);
       b.setAttribute("aria-pressed", String(b.dataset.m === m));
@@ -315,6 +417,7 @@ Situación verdadera: l ${fmtLat(ex.ship.lat)} · L ${fmtLon(ex.ship.lon)}
     if (m === "dem") newExercise();
     if (m === "pas") newPassOff();
     if (m === "enf") newTransit();
+    if (m === "exa") examIntro();
     draw();
   };
   for (const b of $$<HTMLButtonElement>("#chModes button", box))

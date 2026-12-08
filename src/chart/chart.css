@@ -384,3 +384,15 @@
   background: var(--paper);
   color: var(--ink);
 }
+/* 11.5 carta exam (practice.ts). */
+.ch-exq {
+  margin: 8px 0;
+}
+.ch-exq .opt {
+  min-height: 44px;
+  width: 100%;
+}
+.ch-why {
+  color: var(--ink);
+  font-weight: 400;
+}
