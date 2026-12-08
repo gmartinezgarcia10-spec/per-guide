@@ -38,6 +38,6 @@ test("progress survives a reload", async ({ page, open }) => {
   await open("tema/2/preguntas");
   await page.locator(`${VIEW} .q button.opt`).first().click();
   await open("progreso");
-  await expect(page.locator(VIEW)).not.toContainText("Preguntas que no he visto (2066)");
-  await expect(page.locator(VIEW)).toContainText("Preguntas que no he visto (2065)");
+  await expect(page.locator(VIEW)).not.toContainText("Preguntas que no he visto (2072)");
+  await expect(page.locator(VIEW)).toContainText("Preguntas que no he visto (2071)");
 });
