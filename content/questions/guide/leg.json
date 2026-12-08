@@ -19,7 +19,7 @@
     "id": "g-0029",
     "topic": "leg",
     "q": "Dentro de los puertos se pueden arrojar al mar…",
-    "options": ["Restos de comida", "Residuos que se hundan", "Ningún residuo", "Solo papel"],
+    "options": ["Restos de comida", "Residuos que se hundan", "Ningún residuo", "Aguas grises"],
     "answer": 2,
     "explanation": "Nada. Todo va a la instalación de recepción del puerto."
   },
@@ -58,7 +58,7 @@
       "Notificar la salida a Capitanía"
     ],
     "answer": 1,
-    "explanation": "Siempre que no ponga en grave peligro el buque propio."
+    "explanation": "Acudir a toda máquina e informar, sea cual sea la nacionalidad o condición de las personas en peligro. La Ley de Navegación Marítima añade la condición de no poner en grave peligro el propio buque."
   },
   {
     "id": "g-0153",
@@ -74,7 +74,7 @@
     "q": "La zona de baño en una playa no balizada se extiende hasta…",
     "options": ["50 m", "100 m", "200 m", "500 m"],
     "answer": 2,
-    "explanation": "200 m."
+    "explanation": "Sin balizar, se presume zona de baño la franja de 200 m en las playas (50 m en el resto del litoral), y ahí como máximo 3 nudos."
   },
   {
     "id": "g-0155",
@@ -98,7 +98,7 @@
     "q": "En el Mediterráneo, los restos de comida solo pueden arrojarse a más de…",
     "options": ["3 mn", "12 mn", "25 mn", "Nunca"],
     "answer": 1,
-    "explanation": "Es zona especial MARPOL."
+    "explanation": "El Mediterráneo es zona especial MARPOL: solo restos de comida, desmenuzados, lo más lejos posible y nunca a menos de 12 mn. Ninguna otra basura."
   },
   {
     "id": "g-0158",
@@ -111,15 +111,15 @@
       "Un tipo de arena"
     ],
     "answer": 1,
-    "explanation": "Fanerógama, no alga. Prohibido fondear sobre ella en la Comunitat Valenciana."
+    "explanation": "Es una fanerógama (planta con flor), no un alga. Fondear sobre ella está prohibido en todo el Mediterráneo español (RD 191/2026; en la Comunitat Valenciana, también por el Decreto 64/2022)."
   },
   {
     "id": "g-0159",
     "topic": "leg",
     "q": "La bandera que indica buceadores en el agua es la…",
-    "options": ["A (Alfa) del Código Internacional", "B (Bravo)", "Roja", "Amarilla"],
+    "options": ["A (Alfa) del Código Internacional", "B (Bravo) sin modificar", "Q (Quebec)", "O (Oscar)"],
     "answer": 0,
-    "explanation": "Alfa, blanca y azul con farpa."
+    "explanation": "Alfa (blanca y azul, en corneta), la única que cita el RD 550/2020. El examen también acepta la Bravo modificada (roja con franja diagonal blanca); la Bravo sin modificar significa mercancías peligrosas."
   },
   {
     "id": "g-0160",
@@ -147,13 +147,13 @@
     "topic": "leg",
     "q": "Ante una mancha de hidrocarburos en el mar, el patrón debe…",
     "options": [
-      "Ignorarla",
+      "Seguir el rumbo sin avisar si es pequeña",
       "Informar a Salvamento Marítimo o a Capitanía",
       "Dispersarla con detergente",
-      "Recogerla"
+      "Recogerla con un cubo"
     ],
     "answer": 1,
-    "explanation": "Obligación de informar."
+    "explanation": "Hay obligación de informar: en puerto, a la Autoridad Marítima; en la mar, a Salvamento."
   },
   {
     "id": "g-0163",
@@ -171,10 +171,15 @@
   {
     "id": "g-0316",
     "topic": "leg",
-    "q": "La velocidad máxima en las zonas de baño no balizadas y a menos de 50 m del resto de la costa es…",
-    "options": ["2 nudos", "3 nudos", "5 nudos", "10 nudos"],
+    "q": "En una zona de baño balizada, la pesca…",
+    "options": [
+      "Está permitida con caña",
+      "No está permitida",
+      "Se permite a 3 nudos",
+      "Lo autoriza el club náutico"
+    ],
     "answer": 1,
-    "explanation": "3 nudos."
+    "explanation": "En las zonas de baño no se pesca: lo pregunta el examen (ni el práctico ni Capitanía lo autorizan)."
   },
   {
     "id": "g-0317",
@@ -183,11 +188,11 @@
     "options": [
       "Se puede navegar a 3 nudos",
       "Está prohibido navegar dentro",
-      "Solo pueden entrar motos",
-      "Se puede fondear"
+      "Se puede navegar a vela",
+      "Se puede fondear de día"
     ],
     "answer": 1,
-    "explanation": "Se usan los canales de entrada y salida."
+    "explanation": "Dentro de la zona balizada no se entra con ninguna embarcación; se usan los canales de entrada y salida."
   },
   {
     "id": "g-0318",
@@ -235,17 +240,27 @@
     "id": "g-0322",
     "topic": "leg",
     "q": "La licencia de navegación permite gobernar embarcaciones de hasta…",
-    "options": ["6 m, de día y a 2 mn de un puerto", "8 m y 5 mn", "15 m y 12 mn", "24 m"],
+    "options": [
+      "6 m, de día y a 2 mn de un puerto",
+      "8 m, de día y a 5 mn de un abrigo",
+      "15 m, a 12 mn de la costa",
+      "6 m, a 5 mn de un abrigo"
+    ],
     "answer": 0,
-    "explanation": "Curso práctico corto, sin examen."
+    "explanation": "Hasta 6 m (y motos náuticas), solo de día y a 2 mn de un puerto, marina o abrigo. Se obtiene con formación teórica y práctica, sin examen."
   },
   {
     "id": "g-0323",
     "topic": "leg",
     "q": "El PNB permite gobernar embarcaciones de hasta…",
-    "options": ["6 m", "8 m, a 5 mn de un abrigo y de día", "15 m", "24 m"],
+    "options": [
+      "6 m, de día y a 2 mn de un abrigo",
+      "8 m, a no más de 5 mn de un abrigo",
+      "15 m, a 12 mn de la costa",
+      "8 m, de día y a 2 mn de un abrigo"
+    ],
     "answer": 1,
-    "explanation": "Patrón de Navegación Básica."
+    "explanation": "RD 875/2014: hasta 8 m y 5 mn de un puerto, marina o abrigo. A diferencia de la licencia de navegación, no se limita a navegación diurna."
   },
   {
     "id": "g-0324",
@@ -261,7 +276,7 @@
     "q": "La navegación sin límite de distancia en recreo la permite el título de…",
     "options": ["PER", "Patrón de Yate", "Capitán de Yate", "PNB"],
     "answer": 2,
-    "explanation": "Capitán de Yate."
+    "explanation": "Capitán de Yate: sin límite. Patrón de Yate, 150 mn; PER, 12 mn (y entre islas); PNB, 5 mn."
   },
   {
     "id": "g-0326",
@@ -327,7 +342,7 @@
     "q": "El práctico es obligatorio para entrar en puerto a los buques de más de…",
     "options": ["100 TRB", "500 TRB", "1.000 TRB", "24 m"],
     "answer": 1,
-    "explanation": "Toneladas de Registro Bruto."
+    "explanation": "El práctico es obligatorio a partir de un tamaño de buque (en la norma, 500 de arqueo); las embarcaciones de recreo normalmente están exentas."
   },
   {
     "id": "g-0633",
@@ -364,7 +379,7 @@
     "q": "La pesca deportiva a barlomar de almadrabas o viveros…",
     "options": ["Está permitida", "Está prohibida", "Solo de noche", "Con licencia especial"],
     "answer": 1,
-    "explanation": "Norma de tráfico marítimo."
+    "explanation": "Las almadrabas y viveros se rodean de redes y fondeos: pescar a barlomar (por fuera) de ellos está prohibido para no enredarse ni dañarlos."
   },
   {
     "id": "g-0637",
@@ -377,10 +392,15 @@
   {
     "id": "g-0638",
     "topic": "leg",
-    "q": "En una playa no balizada, se considera zona de baño la franja de…",
-    "options": ["50 m", "100 m", "200 m", "500 m"],
-    "answer": 2,
-    "explanation": "Dentro, como máximo 3 nudos."
+    "q": "El esquí náutico y los deportes náuticos a motor solo se permiten…",
+    "options": [
+      "A más de 200 m de las playas y de 50 m del resto del litoral",
+      "A más de 50 m de las playas y de 200 m del resto",
+      "A más de 100 m de cualquier costa",
+      "Dentro de la zona de baño a menos de 3 nudos"
+    ],
+    "answer": 0,
+    "explanation": "Reglamento General de Costas, art. 73. Es una pregunta frecuente del examen: las cifras van al revés en los distractores."
   },
   {
     "id": "g-0639",
@@ -398,10 +418,15 @@
   {
     "id": "g-0640",
     "topic": "leg",
-    "q": "El canal de acceso a una playa tiene una anchura de…",
-    "options": ["5–10 m", "25–50 m", "100 m", "200 m"],
-    "answer": 1,
-    "explanation": "Marcado con boyarines amarillos y una boya lateral a cada lado de la entrada."
+    "q": "¿Qué marca la entrada de un canal de acceso a la playa?",
+    "options": [
+      "Una marca lateral de babor y otra de estribor",
+      "Dos marcas cardinales",
+      "Una boya de aguas navegables",
+      "Dos marcas de peligro aislado"
+    ],
+    "answer": 0,
+    "explanation": "La entrada se marca con una lateral roja y otra verde; el resto del canal, con boyarines amarillos. Mide 25–50 m de ancho."
   },
   {
     "id": "g-0641",
@@ -419,7 +444,7 @@
   {
     "id": "g-0642",
     "topic": "leg",
-    "q": "En una reserva marina se puede…",
+    "q": "En una reserva marina como la de Columbretes, se puede…",
     "options": [
       "Fondear",
       "Amarrar a las boyas habilitadas",
@@ -427,12 +452,12 @@
       "Hacer esquí náutico"
     ],
     "answer": 1,
-    "explanation": "El fondeo está prohibido."
+    "explanation": "Allí el fondeo está prohibido y se amarra a las boyas; en otras reservas puede estarlo solo en algunas zonas."
   },
   {
     "id": "g-0643",
     "topic": "leg",
-    "q": "En una reserva marina, la navegación a motor solo se permite…",
+    "q": "En una reserva marina como la de Columbretes, la navegación a motor solo se permite…",
     "options": [
       "Libremente",
       "Para acercarse a las boyas a menos de 3 nudos",
@@ -440,7 +465,7 @@
       "A más de 10 nudos"
     ],
     "answer": 1,
-    "explanation": "Además, la pesca recreativa está prohibida en todas sus modalidades."
+    "explanation": "Para llegar a las boyas, a menos de 3 nudos. Cada reserva tiene sus normas: consúltalas antes de ir."
   },
   {
     "id": "g-0644",
@@ -448,7 +473,7 @@
     "q": "Salvo la embarcación de apoyo, hay que mantenerse de una zona de buceo al menos a…",
     "options": ["25 m", "50 m", "100 m", "200 m"],
     "answer": 1,
-    "explanation": "Según el manual y los exámenes de la GVA."
+    "explanation": "RD 550/2020, art. 14.2: todos, salvo la embarcación de apoyo, a 50 m como mínimo."
   },
   {
     "id": "g-0645",
@@ -490,7 +515,7 @@
     "q": "Las embarcaciones de recreo deben cumplir los anexos del MARPOL…",
     "options": ["I, V y VI", "II y III", "IV solamente", "Todos"],
     "answer": 0,
-    "explanation": "Hidrocarburos, basuras y contaminación atmosférica."
+    "explanation": "Hidrocarburos (I), basuras (V) y atmosférica (VI). El anexo IV (aguas sucias) solo obliga a buques de 400 GT o más o con más de 15 personas; en recreo, las aguas sucias las regula el RD 339/2021."
   },
   {
     "id": "g-0649",
@@ -498,7 +523,7 @@
     "q": "El tanque de retención de aguas sucias debe indicar cuando su contenido supera…",
     "options": ["La mitad", "Los 3/4", "El 90 %", "El 100 %"],
     "answer": 1,
-    "explanation": "Para vaciarlo a tiempo."
+    "explanation": "Para vaciarlo a tiempo. Cifra de la Orden FOM/1144/2003, derogada por el RD 339/2021 (que solo exige capacidad suficiente); se mantiene porque el temario la cita."
   },
   {
     "id": "g-0650",
@@ -506,7 +531,7 @@
     "q": "Como referencia, un barco autorizado para 8 personas necesita un tanque de aguas sucias de unos…",
     "options": ["16 L", "32 L", "64 L", "120 L"],
     "answer": 2,
-    "explanation": "8 personas × 4 L × 2 días."
+    "explanation": "8 personas × 4 L × 2 días. Cifra de la Orden FOM/1144/2003, derogada por el RD 339/2021 (que solo exige capacidad suficiente); se mantiene porque el temario la cita."
   },
   {
     "id": "g-0651",
@@ -553,23 +578,33 @@
     "q": "Las sanciones por equipos de prevención de aguas sucias van de…",
     "options": ["100 a 500 €", "500 a 3.000 €", "3.000 a 30.000 €", "No hay sanción"],
     "answer": 1,
-    "explanation": "RD 339/2021."
+    "explanation": "RD 339/2021, art. 25: 500-600 € (hasta 7,5 m), 1.000-1.200 € (7,5-12 m), 2.500-3.000 € (desde 12 m)."
   },
   {
     "id": "g-0655",
     "topic": "leg",
-    "q": "En el Mediterráneo, los restos de comida pueden echarse al mar…",
-    "options": ["A más de 3 mn", "Nunca a menos de 12 mn", "En puerto", "A más de 25 mn"],
-    "answer": 1,
-    "explanation": "Todas las demás basuras están prohibidas."
+    "q": "En el Mediterráneo, los restos de comida que se descargan a más de 12 mn deben ir…",
+    "options": [
+      "Triturados para pasar por una criba de 25 mm",
+      "En bolsas de plástico cerradas",
+      "Mezclados con otras basuras",
+      "Tal cual, sin triturar"
+    ],
+    "answer": 0,
+    "explanation": "En zona especial MARPOL, además de la distancia, deben ir desmenuzados; si no, se guardan para el puerto."
   },
   {
     "id": "g-0656",
     "topic": "leg",
-    "q": "Los plásticos pueden echarse al mar…",
-    "options": ["A más de 12 mn", "A más de 25 mn", "Nunca", "Triturados a 3 mn"],
-    "answer": 2,
-    "explanation": "Incluidos cabos, redes sintéticas y bolsas de basura."
+    "q": "Las embarcaciones de recreo con inodoro que navegan fuera de la zona 7 deben llevar…",
+    "options": [
+      "Un tanque de retención, una planta de tratamiento o un sistema que desmenuza y desinfecta",
+      "Solo un cubo",
+      "Nada, si el barco mide menos de 12 m",
+      "Un filtro de hidrocarburos"
+    ],
+    "answer": 0,
+    "explanation": "RD 339/2021: uno de esos tres sistemas para no verter aguas sucias sin tratar."
   },
   {
     "id": "g-0657",
@@ -585,7 +620,7 @@
     "q": "Un barco de recreo con base en un puerto español justifica la entrega de sus desechos ante Capitanía…",
     "options": ["Cada mes", "Cada año", "Cada 5 años", "Nunca"],
     "answer": 1,
-    "explanation": "Con el recibo anual de la instalación receptora."
+    "explanation": "Era la regla del RD 1381/2002, que el temario aún cita. Con el RD 128/2022 ya no hay justificación anual: se entrega antes de salir y se guarda el recibo dos años."
   },
   {
     "id": "g-0659",
@@ -608,10 +643,10 @@
       "La Guardia Civil",
       "Salvamento Marítimo (Centro de Coordinación o 900 202 202)",
       "El club náutico",
-      "Nadie"
+      "La Capitanía, solo al llegar a puerto"
     ],
     "answer": 1,
-    "explanation": "En puerto, a la Autoridad Marítima."
+    "explanation": "En la mar, a Salvamento enseguida, con todos los datos; en puerto, a la Autoridad Marítima."
   },
   {
     "id": "g-0661",
@@ -638,9 +673,14 @@
     "id": "g-0663",
     "topic": "leg",
     "q": "El tamaño de cualquier otra bandera izada junto al pabellón nacional no puede superar…",
-    "options": ["La mitad", "Un tercio", "Dos tercios", "El mismo tamaño"],
+    "options": [
+      "La mitad de la superficie del pabellón nacional",
+      "Un tercio de la superficie del pabellón nacional",
+      "Dos tercios de la superficie del pabellón nacional",
+      "El mismo tamaño que el pabellón nacional"
+    ],
     "answer": 1,
-    "explanation": "Y ninguna puede ir izada sin el pabellón nacional."
+    "explanation": "RD 2335/1980: un tercio de la superficie del pabellón nacional, y ninguna puede ir izada sin él."
   },
   {
     "id": "g-0664",
@@ -653,10 +693,15 @@
   {
     "id": "g-0665",
     "topic": "leg",
-    "q": "La obligación de prestar auxilio a personas en peligro en la mar la establece…",
-    "options": ["El MARPOL", "El SOLAS, capítulo V, regla 33", "El RIPA", "El RD 339/2021"],
+    "q": "Según la Ley de Navegación Marítima, el capitán está obligado a auxiliar a quien esté en peligro…",
+    "options": [
+      "Siempre, aunque ponga en grave peligro su buque",
+      "Siempre que pueda hacerlo sin grave peligro para su buque, dotación o pasajeros",
+      "Solo si es de su misma nacionalidad",
+      "Solo si se lo ordena Salvamento"
+    ],
     "answer": 1,
-    "explanation": "Acudiendo a toda máquina."
+    "explanation": "Ley 14/2014, art. 183.2. Además debe anotarlo en el Diario de Navegación."
   },
   {
     "id": "g-0666",
@@ -666,10 +711,10 @@
       "No hacer nada",
       "Anotar el motivo en el diario de navegación e informar a salvamento",
       "Llamar a la Guardia Civil",
-      "Izar la bandera Alfa"
+      "Esperar a que otro buque acuda"
     ],
     "answer": 1,
-    "explanation": "Según las recomendaciones de la OMI."
+    "explanation": "Lo exige la propia regla 33.1 del capítulo V del SOLAS."
   },
   {
     "id": "g-0667",
@@ -682,18 +727,18 @@
   {
     "id": "g-0668",
     "topic": "leg",
-    "q": "¿Cuántas ZEPIM tiene España?",
-    "options": ["3", "5", "9", "15"],
+    "q": "Con el Corredor de migración de cetáceos (2019), ¿cuántas ZEPIM tiene España?",
+    "options": ["5", "9", "10", "15"],
     "answer": 2,
-    "explanation": "Es el país mediterráneo con más."
+    "explanation": "Las nueve de 2001-2003 más el Corredor de migración de cetáceos del Mediterráneo (2019)."
   },
   {
     "id": "g-0669",
     "topic": "leg",
-    "q": "La única ZEPIM de la Comunitat Valenciana es…",
+    "q": "¿Qué ZEPIM está frente a la costa de Castellón?",
     "options": ["Tabarca", "Islas Columbretes", "Cabo de San Antonio", "Serra Gelada"],
     "answer": 1,
-    "explanation": "Tabarca es reserva marina, pero no ZEPIM."
+    "explanation": "Las islas Columbretes. Tabarca es reserva marina, pero no ZEPIM; Cabo de San Antonio y Serra Gelada tampoco lo son."
   },
   {
     "id": "g-0670",
@@ -701,7 +746,7 @@
     "q": "¿Cuál de estas NO es una ZEPIM española?",
     "options": ["Cabo de Gata-Níjar", "Archipiélago de Cabrera", "Isla de Tabarca", "Illes Medes"],
     "answer": 2,
-    "explanation": "Pregunta real en los exámenes de la GVA."
+    "explanation": "Tabarca es reserva marina, pero no ZEPIM; las otras tres sí lo son."
   },
   {
     "id": "g-0671",
