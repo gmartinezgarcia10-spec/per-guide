@@ -5,12 +5,12 @@
     "q": "Con hélice dextrógira y máquina atrás, la popa tiende a caer a…",
     "options": ["Estribor", "Babor", "No cae", "Depende del timón"],
     "answer": 1,
-    "explanation": "Por eso es más fácil atracar por babor."
+    "explanation": "Atrás, la dextrógira gira a izquierdas y la presión lateral de las palas lleva la popa a babor; por eso la palada final acerca la popa al muelle si atracas por babor."
   },
   {
     "id": "g-0076",
     "topic": "man",
-    "q": "Atracados por estribor y anunciado viento de proa, reforzaremos…",
+    "q": "Atracados por estribor, si se anuncia un viento fuerte que entrará por la proa, ¿qué amarras conviene reforzar?",
     "options": [
       "Largo de proa y esprín de popa",
       "Largo de popa y través de proa",
@@ -18,23 +18,23 @@
       "Solo los traveses"
     ],
     "answer": 0,
-    "explanation": "Ambos impiden que el barco se vaya hacia atrás."
+    "explanation": "El viento de proa empuja el barco hacia popa: lo impiden el largo de proa y el esprín de popa."
   },
   {
     "id": "g-0077",
     "topic": "man",
     "q": "Los agentes que más influyen en la maniobra son…",
-    "options": ["Las bajas presiones", "El viento y la corriente", "La eslora", "La temperatura"],
+    "options": ["El calado y la manga", "El viento y la corriente", "La eslora", "El oleaje solamente"],
     "answer": 1,
     "explanation": "El viento empuja la obra muerta y la corriente arrastra la obra viva; juntos deciden cómo responde el barco en cualquier maniobra, sobre todo a poca velocidad. La eslora influye, pero es una característica fija del barco, no un agente externo."
   },
   {
     "id": "g-0078",
     "topic": "man",
-    "q": "Gobernando con caña, para caer a estribor la caña se lleva a…",
+    "q": "En un barco con caña, ¿hacia dónde se lleva la caña para que la proa caiga a estribor?",
     "options": ["Estribor", "Babor", "Al centro", "Depende de la hélice"],
     "answer": 1,
-    "explanation": "La caña va al lado contrario del giro."
+    "explanation": "Con caña, al contrario del giro: la pala va a estribor, empuja la popa a babor y la proa cae a estribor."
   },
   {
     "id": "g-0079",
@@ -43,8 +43,8 @@
     "options": [
       "Con viento y corriente por la popa",
       "Proa al viento o a la corriente",
-      "A toda máquina",
-      "De costado"
+      "Con la corriente por la aleta",
+      "De través al viento"
     ],
     "answer": 1,
     "explanation": "Así el viento y la corriente frenan el barco."
@@ -52,10 +52,10 @@
   {
     "id": "g-0206",
     "topic": "man",
-    "q": "Con hélice dextrógira y marcha avante, la popa tiende a caer a…",
+    "q": "Con hélice dextrógira, partiendo del reposo y timón a la vía, al dar avante la popa tiende a caer a…",
     "options": ["Babor", "Estribor", "No cae", "Depende del viento"],
-    "answer": 1,
-    "explanation": "Avante: popa a estribor. Atrás: a babor (más marcado)."
+    "answer": 0,
+    "explanation": "Así lo puntúa el examen: la corriente de expulsión sobre la pala lleva la popa a babor y la proa a estribor. Atrás también cae a babor, y más marcado."
   },
   {
     "id": "g-0207",
@@ -100,7 +100,7 @@
     "q": "Girar sobre sí mismo en poco espacio, con paladas avante y atrás, es…",
     "options": ["Capear", "Ciaboga", "Abarloar", "Bornear"],
     "answer": 1,
-    "explanation": "Ciaboga."
+    "explanation": "Ciabogar es girar casi sobre sí mismo alternando paladas avante y atrás; capear es aguantar el temporal con la mar por la amura."
   },
   {
     "id": "g-0212",
@@ -125,8 +125,8 @@
     "options": [
       "Que el barco se atraviese",
       "Que se clave la proa en la ola de frente",
-      "Que se pare el motor",
-      "Que se sobrecaliente"
+      "Que se pare el motor por falta de refrigeración",
+      "Que el balance sea máximo"
     ],
     "answer": 0,
     "explanation": "La ola levanta la popa y la cruza."
@@ -158,10 +158,10 @@
   {
     "id": "g-0367",
     "topic": "man",
-    "q": "Con hélice levógira y marcha avante, la popa tiende a caer a…",
+    "q": "Con hélice levógira, partiendo del reposo, al dar avante la popa tiende a caer a…",
     "options": ["Estribor", "Babor", "No cae", "Al centro"],
-    "answer": 1,
-    "explanation": "Al revés que la dextrógira."
+    "answer": 0,
+    "explanation": "Al revés que la dextrógira: popa a estribor, proa a babor."
   },
   {
     "id": "g-0368",
@@ -169,7 +169,7 @@
     "q": "En el atraque de costado, la aproximación se hace con un ángulo de unos…",
     "options": ["5°", "20–30°", "60°", "90°"],
     "answer": 1,
-    "explanation": "Muy despacio."
+    "explanation": "Un ángulo pequeño y poca arrancada: así se da el esprín sin golpear el muelle."
   },
   {
     "id": "g-0369",
@@ -177,7 +177,7 @@
     "q": "Para frenar un barco que avanza hay que…",
     "options": ["Poner punto muerto y esperar", "Dar atrás", "Meter todo el timón", "Fondear"],
     "answer": 1,
-    "explanation": "No tiene frenos."
+    "explanation": "Un barco no tiene frenos: se para dando máquina atrás."
   },
   {
     "id": "g-0370",
@@ -187,7 +187,7 @@
       "Largo de proa y esprín de popa",
       "Largo de popa y esprín de proa",
       "Solo traveses",
-      "Ninguno"
+      "Largo de proa y través de popa"
     ],
     "answer": 1,
     "explanation": "Impiden que el barco avance."
@@ -200,10 +200,10 @@
       "El barco se pega solo",
       "El viento separa el barco; hay que dar rápido la primera amarra",
       "No influye",
-      "Hay que ir más rápido"
+      "Conviene llegar con mucha arrancada"
     ],
     "answer": 1,
-    "explanation": "Llegar más cerrado y rápido con la amarra."
+    "explanation": "El viento del muelle separa el barco: llega con un ángulo algo más abierto y poca arrancada, y da enseguida el esprín de proa."
   },
   {
     "id": "g-0372",
@@ -211,7 +211,7 @@
     "q": "Para desatracar abriendo la proa se trabaja sobre el…",
     "options": ["Esprín de proa avante", "Esprín de popa dando atrás", "Largo de proa", "Través"],
     "answer": 1,
-    "explanation": "La proa se abre."
+    "explanation": "Dando atrás contra el esprín de popa, la popa se pega al muelle y la proa se abre."
   },
   {
     "id": "g-0373",
@@ -227,7 +227,7 @@
     "q": "La distancia que avanza el barco desde que mete el timón hasta caer 90° es el…",
     "options": ["Diámetro táctico", "Avance", "Abatimiento", "Retroceso"],
     "answer": 1,
-    "explanation": "Avance."
+    "explanation": "El avance se mide hasta caer 90°; el diámetro táctico, a los 180°."
   },
   {
     "id": "g-0375",
@@ -235,15 +235,20 @@
     "q": "Las paladas cortas avante y atrás con el timón a una banda sirven para…",
     "options": ["Fondear", "Ciabogar (girar en poco espacio)", "Planear", "Correr el temporal"],
     "answer": 1,
-    "explanation": "Ciaboga."
+    "explanation": "Ciaboga: girar en poco espacio con paladas cortas avante y atrás, aprovechando el efecto de la hélice."
   },
   {
     "id": "g-0376",
     "topic": "man",
     "q": "En una lancha rápida, los flaps o el trim de la cola sirven para…",
-    "options": ["Frenar", "Ajustar el asiento (proa arriba o abajo) al navegar", "Achicar", "Fondear"],
+    "options": [
+      "Frenar",
+      "Ajustar el asiento (proa arriba o abajo) al navegar",
+      "Cambiar el paso de la hélice",
+      "Compensar el efecto evolutivo"
+    ],
     "answer": 1,
-    "explanation": "Trimado."
+    "explanation": "Flaps y trim cambian el asiento: proa abajo con ola corta, algo arriba para planear en aguas tranquilas."
   },
   {
     "id": "g-0377",
@@ -266,7 +271,7 @@
       "Mantener el rumbo de través",
       "Navegar en zigzag cogiéndola por la amura o la aleta",
       "Parar",
-      "Ir a toda velocidad"
+      "Ponerla justo por la popa a toda máquina"
     ],
     "answer": 1,
     "explanation": "De través el balance es máximo."
@@ -279,7 +284,7 @@
       "Con viento de popa",
       "Proa al viento o a la corriente, muy despacio",
       "De costado",
-      "Rápido"
+      "Con mucha arrancada para no perder gobierno"
     ],
     "answer": 1,
     "explanation": "Cogerla con el bichero por la amura."
@@ -296,9 +301,9 @@
     "id": "g-0381",
     "topic": "man",
     "q": "Un barco parado con viento de través tiende a…",
-    "options": ["Quedarse quieto", "Derivar a sotavento", "Ir a barlovento", "Avanzar"],
+    "options": ["Quedarse quieto", "Abatir (desplazarse) a sotavento", "Ir a barlovento", "Avanzar"],
     "answer": 1,
-    "explanation": "Abatimiento."
+    "explanation": "El viento sobre la obra muerta produce abatimiento; la deriva es cosa de la corriente."
   },
   {
     "id": "g-0804",
@@ -340,7 +345,7 @@
     "q": "«Amollar» es…",
     "options": ["Soltar un poco de cabo", "Cobrar", "Hacer firme", "Adujar"],
     "answer": 0,
-    "explanation": "Lascar es aflojar un poco un cabo que estaba tenso."
+    "explanation": "Amollar (como lascar) es aflojar o dar cabo poco a poco; no confundir con cobrar (recoger a mano) ni virar (con molinete)."
   },
   {
     "id": "g-0808",
@@ -433,8 +438,8 @@
     "options": [
       "El timón cambiando",
       "Revoluciones y ángulo de timón constantes",
-      "El motor parado",
-      "Viento de través"
+      "Revoluciones crecientes",
+      "El timón a la vía"
     ],
     "answer": 1,
     "explanation": "Trayectoria del centro de gravedad."
@@ -484,7 +489,7 @@
   {
     "id": "g-0821",
     "topic": "man",
-    "q": "Al girar, un barco escora…",
+    "q": "Una vez establecido el giro, un barco de desplazamiento escora…",
     "options": [
       "A la banda de la metida",
       "A la banda contraria a la metida",
@@ -492,7 +497,7 @@
       "No escora"
     ],
     "answer": 1,
-    "explanation": "Por la fuerza centrífuga, más cuanto mayor sea la velocidad."
+    "explanation": "Por la fuerza centrífuga, más cuanto mayor sea la velocidad. Las lanchas de planeo, en cambio, se inclinan hacia dentro."
   },
   {
     "id": "g-0822",
@@ -510,7 +515,7 @@
   {
     "id": "g-0823",
     "topic": "man",
-    "q": "Sin arrancada, al dar máquina la popa cae…",
+    "q": "Sin arrancada y con el timón a la vía, al dar atrás la popa cae…",
     "options": [
       "A la banda contraria al giro de la hélice",
       "A la banda hacia la que gira la hélice",
@@ -518,15 +523,15 @@
       "No cae"
     ],
     "answer": 1,
-    "explanation": "Efecto de rodadura; la proa cae a la contraria."
+    "explanation": "Presión lateral de las palas: la dextrógira, que atrás gira a izquierdas, lleva la popa a babor; la levógira, a estribor."
   },
   {
     "id": "g-0824",
     "topic": "man",
     "q": "Con una hélice levógira, al dar atrás la popa cae inicialmente a…",
-    "options": ["Babor", "Estribor", "Ninguna banda", "Proa"],
+    "options": ["Babor", "Estribor", "Ninguna banda", "Primero a babor y luego a estribor"],
     "answer": 1,
-    "explanation": "Con dextrógira, a babor."
+    "explanation": "Atrás, la levógira gira a derechas y la presión lateral de las palas lleva la popa a estribor (la dextrógira, a babor)."
   },
   {
     "id": "g-0825",
@@ -650,7 +655,7 @@
     "id": "g-0836",
     "topic": "man",
     "q": "En el atraque de puntas, la crujía queda…",
-    "options": ["Paralela al muelle", "Perpendicular al muelle", "A 45°", "Indiferente"],
+    "options": ["Paralela al muelle", "Perpendicular al muelle", "A 45°", "Cruzada a la línea de muertos"],
     "answer": 1,
     "explanation": "Dando al muelle la popa o la proa."
   },
@@ -678,7 +683,7 @@
       "Solo el ancla"
     ],
     "answer": 1,
-    "explanation": "Atraque mediterráneo."
+    "explanation": "Popa (o proa) al muelle con dos largos, y la otra punta sujeta al muerto o a la cadena (o al ancla): atraque mediterráneo."
   },
   {
     "id": "g-0839",
@@ -686,22 +691,22 @@
     "q": "Con hélice dextrógira, si el puesto de amarre está a babor, para entrar de popa…",
     "options": [
       "Se entra de proa",
-      "Se pasa un poco el hueco y se da atrás con timón a babor, aprovechando la caída de la popa",
+      "Se pasa un poco el hueco y se da atrás con el timón a la vía, aprovechando la caída de la popa",
       "Se gira con dos hélices",
       "Se usa el ancla"
     ],
     "answer": 1,
-    "explanation": "Supuesto 1 del manual."
+    "explanation": "Dando atrás, la dextrógira lleva la popa a babor: se pasa un poco el hueco y esa caída mete la popa en el puesto."
   },
   {
     "id": "g-0840",
     "topic": "man",
     "q": "Con viento fuerte perpendicular al amarre o poca experiencia, en el atraque de puntas conviene…",
     "options": [
-      "Entrar de popa a toda máquina",
+      "Entrar de popa con mucha arrancada para vencer el viento",
       "Entrar de proa, avante con poca arrancada",
       "Fondear fuera",
-      "Esperar"
+      "Entrar de costado y luego girar"
     ],
     "answer": 1,
     "explanation": "Gobernar atrás siempre es más difícil."
@@ -718,7 +723,7 @@
     "id": "g-0842",
     "topic": "man",
     "q": "Al desamarrar, las amarras de barlovento se largan…",
-    "options": ["Las primeras", "Las últimas", "A la vez que las otras", "Nunca"],
+    "options": ["Las primeras", "Las últimas", "A la vez que las otras", "Antes que los esprines"],
     "answer": 1,
     "explanation": "Para sujetar el barco hasta el último segundo."
   },
@@ -746,7 +751,7 @@
       "Con el viento de popa",
       "Proa al viento o a la corriente, al más fuerte de los dos",
       "De través",
-      "A toda máquina"
+      "Con la corriente por la aleta"
     ],
     "answer": 1,
     "explanation": "Así se frena y se controla mejor."
@@ -824,5 +829,68 @@
     "options": ["A sotavento", "A barlovento", "Por la popa", "De través"],
     "answer": 1,
     "explanation": "Y amarrar mejor por seno a las cornamusas de proa."
+  },
+  {
+    "id": "g-1111",
+    "topic": "man",
+    "q": "Gobernando con rueda, para que la proa caiga a estribor la rueda se gira a…",
+    "options": ["Estribor", "Babor", "Al centro", "Depende de la hélice"],
+    "answer": 0,
+    "explanation": "Con rueda el barco cae hacia donde giras; con caña, al revés."
+  },
+  {
+    "id": "g-1112",
+    "topic": "man",
+    "q": "Con una hélice dextrógira, ¿hacia qué banda es más fácil ciabogar?",
+    "options": ["Estribor", "Babor", "Igual a las dos", "Depende del viento"],
+    "answer": 0,
+    "explanation": "Las paladas atrás llevan la popa a babor, es decir, la proa sigue cayendo a estribor."
+  },
+  {
+    "id": "g-1113",
+    "topic": "man",
+    "q": "En el atraque de puntas, ¿qué cabo se coge con el bichero para recuperar el largo de proa?",
+    "options": ["La guía", "La codera", "El esprín", "El ancla"],
+    "answer": 0,
+    "explanation": "La guía es el cabo fino que une el largo, fondeado, con el muelle: se coge con el bichero y se cobra hasta recuperar el largo."
+  },
+  {
+    "id": "g-1114",
+    "topic": "man",
+    "q": "Atracados con solo el largo de popa dado, al dar máquina avante el barco…",
+    "options": [
+      "Se pega al muelle por la popa y no avanza",
+      "Se separa del muelle y avanza",
+      "Avanza paralelo al muelle",
+      "Gira alejando la popa"
+    ],
+    "answer": 0,
+    "explanation": "Gira alrededor del cabo: la popa se pega al muelle y el largo le impide avanzar."
+  },
+  {
+    "id": "g-1115",
+    "topic": "man",
+    "q": "Virar por avante es cambiar de amura pasando…",
+    "options": [
+      "La proa por el viento",
+      "La popa por el viento",
+      "El través por el viento",
+      "Cambiar de bordo parando el motor"
+    ],
+    "answer": 0,
+    "explanation": "Por avante, la proa cruza el viento; en redondo, la popa."
+  },
+  {
+    "id": "g-1116",
+    "topic": "man",
+    "q": "En un barco con dos hélices gemelas de giro al exterior, al dar avante con las dos, sus efectos laterales…",
+    "options": [
+      "Se compensan",
+      "Se suman hacia estribor",
+      "Se suman hacia babor",
+      "Hacen caer la proa a babor"
+    ],
+    "answer": 0,
+    "explanation": "La de estribor es dextrógira y la de babor levógira: sus efectos laterales son opuestos y se anulan."
   }
 ]

@@ -33,16 +33,16 @@ Ciaboga y agentes externos
 Atraque de puntas y de costado, paso a paso
 Atracar y desatracar
 Navegar con mar
-Preguntas de examen (127)
+Preguntas de examen (133)
 7.1
 Qué mueve el barco en una maniobra
 TIMÓN
 
-Solo gobierna si pasa agua por él: necesita arrancada o el chorro de la hélice. Avante, la popa cae al lado contrario de la caña… o hacia donde giras la rueda con la proa.
+Solo gobierna si pasa agua por él: necesita arrancada o el chorro de la hélice. Avante, la proa cae al lado contrario de la caña (la popa, hacia el lado de la caña). Con rueda, la proa cae hacia donde giras la rueda.
 
 HÉLICE
 
-Empuja, y además «camina» lateralmente (efecto evolutivo): avante, una hélice dextrógira lleva la popa a estribor; atrás, a babor, y mucho más marcado.
+Empuja, y además «camina» lateralmente (efecto evolutivo). Partiendo del reposo, una dextrógira lleva la popa a babor tanto avante (poco, por la corriente de expulsión sobre la pala) como atrás (mucho más). Una levógira, a estribor.
 
 VIENTO
 
@@ -75,12 +75,13 @@ Codera	Cabo que se da a una boya, muerto o barco para aguantar el barco con vien
 Qué hace cada amarra al cobrar de ella
 Largo de proa: atraca la proa y mueve el barco avante. Largo de popa: atraca la popa y lo mueve atrás.
 Esprín de proa: atraca la proa y lo mueve hacia popa. Esprín de popa: atraca la popa y lo mueve hacia proa. El esprín trabaja al revés que su largo y es muy útil para abrir la proa o la popa del muelle.
+El esprín, en el examen, también se llama spring. Con un solo cabo dado y máquina avante, el barco gira alrededor de ese cabo: solo con el largo de popa, la popa se pega al muelle y no avanza; solo con el esprín de proa, la proa se pega y la popa se abre.
 Traveses: atracan de través y evitan que el barco se separe.
 Coderas: amarran a boyas y separan el costado del muelle.
 Idea clave. Lo que atraca la proa desatraca la popa, y al revés. Para desatracar: con viento o corriente de proa, deja el esprín de popa y la proa se abre; de popa, deja el esprín de proa y se abre la popa; con viento fuerte de fuera, da una o dos coderas a una boya, muelle o barco y vira de ellas.
 Gobierno, velocidad de gobierno y arrancada
 Caña: la pala va a la banda contraria. Para caer a estribor, caña a babor. Rueda (con guardines): el barco cae hacia donde giras la rueda.
-Velocidad de gobierno: la mínima con la que el barco sigue maniobrable desde el timón. Arrancada: la velocidad que lleva. Sin arrancada, no hay velocidad de gobierno.
+Velocidad (mínima) de gobierno: la mínima con la que el barco sigue maniobrable desde el timón. Arrancada: la velocidad que lleva. Sin arrancada, no hay velocidad de gobierno.
 7.3
 Efecto de la hélice
 INTERACTIVO · HACIA DÓNDE VA LA POPA
@@ -93,15 +94,16 @@ Levógira
 Avante
 Atrás
 
-Dextrógira avante: la popa cae a estribor, la proa a babor.
+Dextrógira avante, sin arrancada: la popa cae a babor, la proa a estribor.
 
-La hélice dextrógira gira en sentido horario vista desde popa en marcha avante. Sus palas inferiores trabajan en agua más densa y «empujan» la popa hacia ese lado.
+La hélice dextrógira gira en sentido horario vista desde popa en marcha avante. Atrás gira al revés (a izquierdas). Lo que pregunta el examen: partiendo del reposo, dextrógira → popa a babor, avante y atrás; levógira → popa a estribor.
 
-Sin arrancada, la popa cae a la banda hacia la que gira la hélice (efecto de «rodadura»: presión lateral del agua impulsada por las palas sobre la obra viva), y la proa a la contraria. Atrás, una dextrógira gira a izquierdas: la popa cae a babor hasta que el barco coge arrancada; una levógira, a estribor.
+Avante, partiendo del reposo y timón a la vía: dextrógira → popa a babor y proa a estribor; levógira → al revés. Manda la corriente de expulsión, que incide en la pala del timón.
+Atrás, partiendo del reposo: dextrógira (que atrás gira a izquierdas) → popa a babor y proa a estribor; levógira → popa a estribor y proa a babor. Manda la presión lateral de las palas, y el efecto es mucho más marcado, hasta que el barco coge arrancada.
 Avante sin arrancada: se gobierna desde el primer momento, porque el chorro de la hélice va directo a la pala del timón.
 Atrás, parado y timón a la vía: el chorro va hacia proa y no toca la pala; los primeros segundos el timón no hace nada y manda la presión lateral de las palas. Cuando el barco coge arrancada atrás, ya se gobierna con el timón.
 Con arrancada avante y máquina atrás: el barco frena y a la vez la popa cae a la banda de giro de la hélice (babor si dextrógira). Con arrancada atrás, se gobierna sujetando firme la caña o la rueda.
-Dos hélices: giran en sentidos contrarios para compensar sus efectos, avante y atrás.
+Dos hélices gemelas de giro al exterior: la de estribor dextrógira y la de babor levógira; sus efectos laterales se anulan. Con una avante y otra atrás se ciaboga casi sin avanzar; a iguales revoluciones, además de girar, el barco coge arrancada avante.
 Consecuencia práctica. Con una hélice dextrógira es más fácil atracar por babor: la palada final atrás para frenar acerca la popa al muelle. Atracando por estribor, esa palada la separa.
 7.4
 Curva de evolución
@@ -119,7 +121,7 @@ Fase de maniobra: desde que empiezas a meter timón hasta que la pala llega al �
 Fase variable: ángulo constante, pero aún sin equilibrio dinámico entre las fuerzas: el movimiento varía.
 Fase uniforme: desde que se alcanza ese equilibrio y mientras no cambien máquina ni timón.
 
-En la fase de maniobra el barco: pierde velocidad (la pala frena); cae hacia la banda de la metida; desplaza la popa hacia la banda contraria (rabeo, ojo con la aleta al girar cerca de barcos, muelles o boyas); y escora a la banda contraria a la metida (fuerza centrífuga), más cuanto más rápido vaya.
+En la fase de maniobra el barco: pierde velocidad (la pala frena); cae hacia la banda de la metida; desplaza la popa hacia la banda contraria (rabeo, ojo con la aleta al girar cerca de barcos, muelles o boyas); y, ya en el giro, un barco de desplazamiento escora a la banda contraria a la metida (fuerza centrífuga), más cuanto más rápido vaya; las lanchas de planeo, en cambio, se inclinan hacia dentro.
 
 Depende del barco, la velocidad, el viento y la ola, y del diseño de la obra viva: un velero pivota casi sobre su quilla (curva limpia, poco abatimiento y poco rabeo); una lancha de obra viva plana hace una curva muy abierta y con rabeo acusado.
 
@@ -130,7 +132,7 @@ Ciabogar: girar el barco en el mínimo espacio, casi sobre sí mismo, para orien
 
 Con una hélice dextrógira, ciaboga a estribor
 Avante poco, timón a estribor, antes de que el barco coja arrancada: empieza el giro.
-Atrás: frena y la popa cae a babor, es decir, la proa sigue cayendo a estribor. El timón se deja a estribor (atrás su efecto es nulo).
+Atrás: frena y la popa cae a babor, es decir, la proa sigue cayendo a estribor. El timón se deja a estribor (mientras no haya arrancada atrás, su efecto es casi nulo).
 Se repite avante-atrás hasta tener la proa donde se quiere; después, avante con el timón a la vía.
 
 Por eso con una dextrógira es más fácil ciabogar a estribor.
@@ -180,7 +182,7 @@ De fuera (del mar al muelle)	Ángulo abierto, muy poco avante o punto muerto. Co
 Abarloarse y amarrar a una boya
 Abarloarse: amarrarse de costado a otro barco. Si ese barco está atracado, la maniobra es como atracar a un muelle, pero los largos van al muelle y traveses y esprines al otro barco.
 Para desabarloarse, salir a favor del viento o la corriente, para que los barcos exteriores sigan firmes con sus estachas de barlovento. Ejemplo: el barco exterior larga las de sotavento (su largo de popa), el nuestro larga todo y sale avante hacia sotavento, y luego el exterior cobra y se abarloa al de muelle.
-A un barco fondeado se llega proa al viento, que es como está todo barco fondeado.
+A un barco fondeado se llega proa al viento, que es como está todo barco fondeado. A una embarcación a la deriva más pequeña, por su barlovento, dándole abrigo: al ser más ligera, abate más y no se te echa encima.
 Boya: proa al viento y a la boya, velocidad de gobierno y muy poca arrancada, hasta quedar parado muy cerca y a barlovento de ella. Coger cabo o boya con el bichero y amarrar mejor por seno, con los dos chicotes a las cornamusas de proa.
 7.7
 Atracar y desatracar
@@ -192,15 +194,14 @@ Atraque de costado por babor con hélice dextrógira.
 Prepara defensas y amarras en la banda del muelle antes de llegar. Reparte la tripulación: una persona a proa y otra a popa.
 Aproxímate a 20–30° del muelle, muy despacio, contra el viento o la corriente si es posible.
 A una eslora, punto muerto; gira para ponerte paralelo y da una palada atrás para parar.
-Da primero el largo de proa o el esprín (el cabo que impide el movimiento que llevas), después la popa.
+Da primero el esprín de proa (spring), que frena la arrancada avante y atraca la proa; después, el largo de popa y el resto.
 Desatraque
 Abrir la popa (lo más habitual): largas todo menos el esprín de proa, timón hacia el muelle y avante despacio. La proa se apoya en el muelle (con defensa) y la popa se abre. Cuando está abierta, largas el esprín y sales atrás.
 Abrir la proa: trabajas sobre el esprín de popa dando atrás; la proa se abre y sales avante.
 Con viento desde el muelle no hace falta: largas y el viento te separa.
-Otras maniobras
-Atraque en punta (de popa, amarre mediterráneo): coger el muerto (con su cabo guía) o largar el ancla bien separado, entrar atrás despacio y dar las amarras de popa. Lo difícil es gobernar marcha atrás.
-Coger una boya: llegar proa al viento o a la corriente, a muy poca velocidad, y cogerla con el bichero por la amura.
-Abarloarse: amarrarse al costado de otro barco, con defensas y con amarras propias a tierra.
+
+Virar por avante: cambiar de amura pasando la proa por el viento; virar en redondo: pasando la popa.
+
 7.8
 Navegar con mar
 Mar de proa: reducir velocidad para no golpear y cortar las olas ligeramente por la amura.
@@ -211,34 +212,33 @@ Con poco fondo o en un canal estrecho, el barco gobierna peor y se «sienta»: v
 PARA FIJAR CONOCIMIENTOS
 Preguntas de examen del tema
 
-127 preguntas en el banco de este tema. Elige cuántas hacer; las que no has visto y las que fallaste se pueden repasar aparte.
+133 preguntas en el banco de este tema. Elige cuántas hacer; las que no has visto y las que fallaste se pueden repasar aparte.
 
-Tu progreso en este tema: 0/127 vistas · 0 dominadas.
+Tu progreso en este tema: 0/133 vistas · 0 dominadas.
 
 Preguntas:
-Todas (2066)
+Todas (2072)
 Exámenes reales (956)
-Banco de la guía (1110)
+Banco de la guía (1116)
 10 preguntas
 25 preguntas
-Todas (127)
-No vistas (127)
+Todas (133)
+No vistas (133)
 Mis fallos (0)
 Repetidas en exámenes (2)
 PREGUNTA 1 DE 10 · NUEVA
 0 aciertos
-Examen real · Febrero 2022
 
-¿Cómo se llama a la acción de recoger un cabo de manera manual, tirando de él?:
+Al encapillar una gaza en un noray donde ya hay otras, se pasa…
 
 A
-Amollar.
+Por fuera
 B
-Lascar.
+De abajo arriba por dentro de las otras gazas
 C
-Virar.
+Por encima de todas
 D
-Cobrar.
+Anudada a otra
 Terminar aquí
 ← 6. Reglamento (RIPA)
 8. Emergencias en la mar →

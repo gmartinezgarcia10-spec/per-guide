@@ -121,7 +121,7 @@ export const KEYWORDS: Record<number, string[]> = {
     "codera",
     "fase variable",
     "rabeo",
-    "rodadura",
+    "corriente de expulsión",
     "ciar",
     "dobles revoluciones",
     "abatimiento",

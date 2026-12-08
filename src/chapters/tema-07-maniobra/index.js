@@ -24,8 +24,8 @@ intro:"Dos preguntas, casi siempre sobre el efecto de la hélice y del timón, o
 sections:[
 ["fuerzas","Qué mueve el barco en una maniobra",`
 <div class="grid3">
-<div class="panel"><h4>Timón</h4><p>Solo gobierna si pasa agua por él: necesita <b>arrancada</b> o el chorro de la hélice. Avante, la popa cae al lado contrario de la caña… o hacia donde giras la rueda con la proa.</p></div>
-<div class="panel"><h4>Hélice</h4><p>Empuja, y además «camina» lateralmente (<b>efecto evolutivo</b>): avante, una hélice dextrógira lleva la popa a estribor; atrás, a babor, y mucho más marcado.</p></div>
+<div class="panel"><h4>Timón</h4><p>Solo gobierna si pasa agua por él: necesita <b>arrancada</b> o el chorro de la hélice. Avante, la <b>proa</b> cae al lado contrario de la caña (la popa, hacia el lado de la caña). Con rueda, la proa cae hacia donde giras la rueda.</p></div>
+<div class="panel"><h4>Hélice</h4><p>Empuja, y además «camina» lateralmente (<b>efecto evolutivo</b>). Partiendo del reposo, una dextrógira lleva la popa a <b>babor</b> tanto avante (poco, por la corriente de expulsión sobre la pala) como atrás (mucho más). Una levógira, a estribor.</p></div>
 <div class="panel"><h4>Viento</h4><p>Lo que más influye en una lancha: la proa, alta y ligera, cae a sotavento. Maniobra <b>contra</b> el viento siempre que puedas: frena y controla.</p></div>
 <div class="panel"><h4>Corriente</h4><p>Mueve el barco entero. Igual que el viento, mejor recibirla por la proa al atracar.</p></div>
 <div class="panel"><h4>Arrancada</h4><p>La inercia. Un barco no tiene frenos: para pararlo hay que dar atrás. Calcula con tiempo.</p></div>
@@ -48,6 +48,7 @@ sections:[
 <ul>
 <li><b>Largo de proa</b>: atraca la proa y mueve el barco <b>avante</b>. <b>Largo de popa</b>: atraca la popa y lo mueve <b>atrás</b>.</li>
 <li><b>Esprín de proa</b>: atraca la proa y lo mueve <b>hacia popa</b>. <b>Esprín de popa</b>: atraca la popa y lo mueve <b>hacia proa</b>. El esprín trabaja al revés que su largo y es muy útil para <b>abrir</b> la proa o la popa del muelle.</li>
+<li>El esprín, en el examen, también se llama <i>spring</i>. Con un solo cabo dado y máquina avante, el barco gira alrededor de ese cabo: solo con el largo de popa, la popa se pega al muelle y no avanza; solo con el esprín de proa, la proa se pega y la popa se abre.</li>
 <li><b>Traveses</b>: atracan de través y evitan que el barco se separe.</li>
 <li><b>Coderas</b>: amarran a boyas y separan el costado del muelle.</li>
 </ul>
@@ -55,7 +56,7 @@ sections:[
 <h3>Gobierno, velocidad de gobierno y arrancada</h3>
 <ul>
 <li><b>Caña</b>: la pala va a la banda contraria. Para caer a estribor, caña a <b>babor</b>. <b>Rueda</b> (con guardines): el barco cae hacia donde giras la rueda.</li>
-<li><span class="es">Velocidad de gobierno</span>: la mínima con la que el barco sigue maniobrable desde el timón. <span class="es">Arrancada</span>: la velocidad que lleva. Sin arrancada, no hay velocidad de gobierno.</li>
+<li><span class="es">Velocidad (mínima) de gobierno</span>: la mínima con la que el barco sigue maniobrable desde el timón. <span class="es">Arrancada</span>: la velocidad que lleva. Sin arrancada, no hay velocidad de gobierno.</li>
 </ul>`],
 ["helice","Efecto de la hélice",`
 <div class="widget"><div class="eyebrow">Interactivo · hacia dónde va la popa</div>
@@ -63,13 +64,14 @@ sections:[
 <div><div class="seg" style="margin-bottom:6px"><button class="btn sm pwD" data-v="dex" aria-pressed="true">Dextrógira</button><button class="btn sm ghost pwD" data-v="lev" aria-pressed="false">Levógira</button></div>
 <div class="seg"><button class="btn sm pwM" data-v="av" aria-pressed="true">Avante</button><button class="btn sm ghost pwM" data-v="at" aria-pressed="false">Atrás</button></div>
 <p id="pwTxt" style="font-weight:600;margin-top:10px"></p>
-<p class="small muted">La hélice dextrógira gira en sentido horario vista desde popa en marcha avante. Sus palas inferiores trabajan en agua más densa y «empujan» la popa hacia ese lado.</p></div></div></div>
+<p class="small muted">La hélice dextrógira gira en sentido horario vista desde popa en marcha avante. Atrás gira al revés (a izquierdas). Lo que pregunta el examen: partiendo del reposo, dextrógira → popa a babor, avante y atrás; levógira → popa a estribor.</p></div></div></div>
 <ul>
-<li><b>Sin arrancada, la popa cae a la banda hacia la que gira la hélice</b> (efecto de «rodadura»: presión lateral del agua impulsada por las palas sobre la obra viva), y la proa a la contraria. Atrás, una dextrógira gira a izquierdas: la popa cae a <b>babor</b> hasta que el barco coge arrancada; una levógira, a estribor.</li>
+<li><b>Avante, partiendo del reposo y timón a la vía</b>: dextrógira → popa a <b>babor</b> y proa a estribor; levógira → al revés. Manda la <span class="es">corriente de expulsión</span>, que incide en la pala del timón.</li>
+<li><b>Atrás, partiendo del reposo</b>: dextrógira (que atrás gira a izquierdas) → popa a <b>babor</b> y proa a estribor; levógira → popa a estribor y proa a babor. Manda la <span class="es">presión lateral de las palas</span>, y el efecto es mucho más marcado, hasta que el barco coge arrancada.</li>
 <li><b>Avante sin arrancada</b>: se gobierna desde el primer momento, porque el chorro de la hélice va directo a la pala del timón.</li>
 <li><b>Atrás, parado y timón a la vía</b>: el chorro va hacia proa y no toca la pala; los primeros segundos el timón <b>no hace nada</b> y manda la presión lateral de las palas. Cuando el barco coge arrancada atrás, ya se gobierna con el timón.</li>
 <li><b>Con arrancada avante y máquina atrás</b>: el barco frena y a la vez la popa cae a la banda de giro de la hélice (babor si dextrógira). Con arrancada atrás, se gobierna sujetando firme la caña o la rueda.</li>
-<li><b>Dos hélices</b>: giran en sentidos contrarios para compensar sus efectos, avante y atrás.</li>
+<li><b>Dos hélices gemelas de giro al exterior</b>: la de estribor dextrógira y la de babor levógira; sus efectos laterales se anulan. Con una avante y otra atrás se ciaboga casi sin avanzar; a iguales revoluciones, además de girar, el barco coge arrancada avante.</li>
 </ul>
 <div class="key"><b>Consecuencia práctica.</b> Con una hélice dextrógira es más fácil <b>atracar por babor</b>: la palada final atrás para frenar acerca la popa al muelle. Atracando por estribor, esa palada la separa.</div>`],
 ["evolucion","Curva de evolución",`
@@ -77,14 +79,14 @@ sections:[
 <ul><li><span class="es">Avance</span>: lo que avanza el barco desde que mete el timón hasta que ha caído 90°.</li><li><span class="es">Diámetro táctico</span>: separación lateral cuando ha caído 180°.</li><li>La curva es más cerrada a poca velocidad con mucha máquina momentánea (una palada), y más abierta a mucha velocidad.</li></ul>
 <p><span class="es">Curva de evolución</span>: trayectoria (de su centro de gravedad) que describe el barco al girar con revoluciones y ángulo de timón <b>constantes</b>. Tiene tres fases:</p>
 <ol><li><b>Fase de maniobra</b>: desde que empiezas a meter timón hasta que la pala llega al ángulo deseado.</li><li><b>Fase variable</b>: ángulo constante, pero aún sin equilibrio dinámico entre las fuerzas: el movimiento varía.</li><li><b>Fase uniforme</b>: desde que se alcanza ese equilibrio y mientras no cambien máquina ni timón.</li></ol>
-<p>En la <b>fase de maniobra</b> el barco: pierde velocidad (la pala frena); cae hacia la banda de la metida; desplaza la popa hacia la banda <b>contraria</b> (<span class="es">rabeo</span>, ojo con la aleta al girar cerca de barcos, muelles o boyas); y <b>escora a la banda contraria</b> a la metida (fuerza centrífuga), más cuanto más rápido vaya.</p>
+<p>En la <b>fase de maniobra</b> el barco: pierde velocidad (la pala frena); cae hacia la banda de la metida; desplaza la popa hacia la banda <b>contraria</b> (<span class="es">rabeo</span>, ojo con la aleta al girar cerca de barcos, muelles o boyas); y, ya en el giro, un barco de desplazamiento <b>escora a la banda contraria</b> a la metida (fuerza centrífuga), más cuanto más rápido vaya; las lanchas de planeo, en cambio, se inclinan hacia dentro.</p>
 <p>Depende del barco, la velocidad, el viento y la ola, y del diseño de la obra viva: un <b>velero</b> pivota casi sobre su quilla (curva limpia, poco abatimiento y poco rabeo); una <b>lancha de obra viva plana</b> hace una curva muy abierta y con <b>rabeo acusado</b>.</p>`],
 ["ciaboga","Ciaboga y agentes externos",`
 <p><span class="es">Ciabogar</span>: girar el barco en el mínimo espacio, casi sobre sí mismo, para orientar proa o popa. Viene de los botes de remos: <b>bogar</b> es remar para ir avante y <b>ciar</b>, para ir atrás; bogando con un remo y ciando con el otro, el bote pivota.</p>
 <h3>Con una hélice dextrógira, ciaboga a estribor</h3>
 <ol>
 <li>Avante poco, timón a <b>estribor</b>, antes de que el barco coja arrancada: empieza el giro.</li>
-<li>Atrás: frena y la popa cae a <b>babor</b>, es decir, la proa sigue cayendo a estribor. El timón se deja a estribor (atrás su efecto es nulo).</li>
+<li>Atrás: frena y la popa cae a <b>babor</b>, es decir, la proa sigue cayendo a estribor. El timón se deja a estribor (mientras no haya arrancada atrás, su efecto es casi nulo).</li>
 <li>Se repite avante-atrás hasta tener la proa donde se quiere; después, avante con el timón a la vía.</li>
 </ol>
 <p class="small">Por eso con una dextrógira es más fácil ciabogar a <b>estribor</b>.</p>
@@ -133,7 +135,7 @@ sections:[
 <ul>
 <li><span class="es">Abarloarse</span>: amarrarse de costado a otro barco. Si ese barco está atracado, la maniobra es como atracar a un muelle, pero los <b>largos van al muelle</b> y <b>traveses y esprines al otro barco</b>.</li>
 <li>Para <b>desabarloarse</b>, salir <b>a favor</b> del viento o la corriente, para que los barcos exteriores sigan firmes con sus estachas de barlovento. Ejemplo: el barco exterior larga las de sotavento (su largo de popa), el nuestro larga todo y sale avante hacia sotavento, y luego el exterior cobra y se abarloa al de muelle.</li>
-<li>A un barco <b>fondeado</b> se llega <b>proa al viento</b>, que es como está todo barco fondeado.</li>
+<li>A un barco <b>fondeado</b> se llega <b>proa al viento</b>, que es como está todo barco fondeado. A una embarcación <b>a la deriva</b> más pequeña, por su <b>barlovento</b>, dándole abrigo: al ser más ligera, abate más y no se te echa encima.</li>
 <li><b>Boya</b>: proa al viento y a la boya, velocidad de gobierno y muy poca arrancada, hasta quedar parado muy cerca y <b>a barlovento</b> de ella. Coger cabo o boya con el bichero y amarrar mejor <b>por seno</b>, con los dos chicotes a las cornamusas de proa.</li>
 </ul>`],
 ["atraque","Atracar y desatracar",`
@@ -147,7 +149,7 @@ ${boatTop(490,62,70,90)}<path d="M450 92 Q 440 80 450 64" fill="none" stroke="va
 <li><b>Prepara</b> defensas y amarras en la banda del muelle antes de llegar. Reparte la tripulación: una persona a proa y otra a popa.</li>
 <li><b>Aproxímate</b> a 20–30° del muelle, muy despacio, contra el viento o la corriente si es posible.</li>
 <li>A una eslora, punto muerto; gira para ponerte paralelo y da una <b>palada atrás</b> para parar.</li>
-<li>Da primero el <b>largo de proa</b> o el <b>esprín</b> (el cabo que impide el movimiento que llevas), después la popa.</li>
+<li>Da primero el <b>esprín de proa</b> (<i>spring</i>), que frena la arrancada avante y atraca la proa; después, el largo de popa y el resto.</li>
 </ol>
 <h3>Desatraque</h3>
 <ul>
@@ -155,12 +157,7 @@ ${boatTop(490,62,70,90)}<path d="M450 92 Q 440 80 450 64" fill="none" stroke="va
 <li><b>Abrir la proa</b>: trabajas sobre el <b>esprín de popa</b> dando atrás; la proa se abre y sales avante.</li>
 <li>Con viento desde el muelle no hace falta: largas y el viento te separa.</li>
 </ul>
-<h3>Otras maniobras</h3>
-<ul>
-<li><b>Atraque en punta</b> (de popa, amarre mediterráneo): coger el <b>muerto</b> (con su cabo guía) o largar el ancla bien separado, entrar atrás despacio y dar las amarras de popa. Lo difícil es gobernar marcha atrás.</li>
-<li><b>Coger una boya</b>: llegar proa al viento o a la corriente, a muy poca velocidad, y cogerla con el bichero por la amura.</li>
-<li><span class="es">Abarloarse</span>: amarrarse al costado de otro barco, con defensas y con amarras propias a tierra.</li>
-</ul>`],
+<p><span class="es">Virar por avante</span>: cambiar de amura pasando la <b>proa</b> por el viento; <span class="es">virar en redondo</span>: pasando la popa.</p>`],
 ["mar","Navegar con mar",`
 <ul>
 <li><b>Mar de proa</b>: reducir velocidad para no golpear y cortar las olas ligeramente por la amura.</li>
@@ -172,7 +169,7 @@ ${boatTop(490,62,70,90)}<path d="M450 92 Q 440 80 450 64" fill="none" stroke="va
 ],
 init(root){
   let d="dex",m="av";
-  const up=()=>{const right=(d==="dex")===(m==="av");$("#pwTxt",root).innerHTML=`${d==="dex"?"Dextrógira":"Levógira"} ${m==="av"?"avante":"atrás"}: la popa cae a <b>${right?"estribor":"babor"}</b>, la proa a ${right?"babor":"estribor"}.`;
+  const up=()=>{const right=d==="lev";$("#pwTxt",root).innerHTML=`${d==="dex"?"Dextrógira":"Levógira"} ${m==="av"?"avante":"atrás"}, sin arrancada: la popa cae a <b>${right?"estribor":"babor"}</b>, la proa a ${right?"babor":"estribor"}.`;
     const x2=right?230:70;$("#pwArr",root).innerHTML=`<path d="M150 205 Q ${(150+x2)/2} 230 ${x2} 200" fill="none" stroke="var(--accent)" stroke-width="4" marker-end="url(#pw)"/><text x="${right?240:60}" y="190" font-size="12" font-weight="700" fill="var(--accent)" text-anchor="${right?"start":"end"}">popa</text><path d="M150 ${m==="av"?"240 L150 225":"210 L150 238"}" stroke="var(--sea)" stroke-width="3"/><text x="150" y="254" text-anchor="middle" font-size="11" fill="var(--sea)">${m==="av"?"avante ↑":"atrás ↓"}</text>`};
   const bind=(cls,setv)=>$$(cls,root).forEach(b=>b.addEventListener("click",()=>{setv(b.dataset.v);$$(cls,root).forEach(x=>{x.classList.toggle("ghost",x!==b);x.setAttribute("aria-pressed",x===b)});up()}));
   bind(".pwD",v=>d=v);bind(".pwM",v=>m=v);up();
