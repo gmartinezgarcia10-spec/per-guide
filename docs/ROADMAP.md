@@ -53,4 +53,4 @@ Interactive chart work on our own Strait chart (the area of carta 25-C), with th
 The chart trainer moved up, above.
 
 ## Phase 4: Product
-PWA + offline (fonts are loaded from Google Fonts today: bundle them) · progress sync outside claude.ai (today it uses the claude.ai artifact runtime) · Capacitor iOS build · App Store listing and privacy labels · **rights cleared** (blocks release).
+PWA + offline (fonts bundled and inlined: no network request at all, `offline.spec.ts`; third-party notices in `docs/THIRD-PARTY.md`) · progress sync outside claude.ai (today it uses the claude.ai artifact runtime) · Capacitor iOS build · App Store listing and privacy labels · **rights cleared** (blocks release).
