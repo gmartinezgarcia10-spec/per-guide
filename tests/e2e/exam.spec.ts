@@ -39,6 +39,7 @@ test("a perfect real paper is APTO and is recorded", async ({ page, open }) => {
   const result = await sit(page, key.length, (k) => key[k]?.answer ?? 0);
   await expect(result).toContainText("45 / 45 · APTO");
   await expect(result).toContainText("Has superado los 32 aciertos y los tres mínimos.");
+  await expect(result.locator(".pnb")).toHaveCount(0);
 
   const s = await state(page);
   expect(s.hist.at(-1)).toMatchObject({ total: 45, pass: true, p: "2026-10" });
@@ -60,6 +61,8 @@ test("missing the carta minimum fails even with 42 correct", async ({ page, open
   });
   await expect(result).toContainText("42 / 45 · NO APTO");
   await expect(result).toContainText("No llegas al mínimo en: Carta de navegación.");
+  // Temas 1–6 all right: the same paper is graded apto PNB (RD 875/2014 annex II.3.4.d).
+  await expect(result.locator(".pnb")).toContainText("Apto PNB. Con 27 aciertos en los temas 1–6");
   // Per-topic table: correct/asked, failed minimum in red.
   await expect(result.locator(".blk span.fail", { hasText: "1/4" })).toBeVisible();
   await expect(result.locator(".blk span.pass", { hasText: "10/10" })).toBeVisible();

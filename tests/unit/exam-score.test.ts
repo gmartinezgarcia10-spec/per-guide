@@ -1,6 +1,15 @@
 import { describe, expect, it } from "vitest";
 import type { TopicId } from "../../src/exam/spec";
-import { daysToExam, EXAM, EXAM_DATE, scoreAnswers, scoreExam, TOPICS } from "../../src/exam/spec";
+import {
+  daysToExam,
+  EXAM,
+  EXAM_DATE,
+  PNB,
+  scoreAnswers,
+  scoreExam,
+  scorePnb,
+  TOPICS,
+} from "../../src/exam/spec";
 
 const blueprint = (wrong: Partial<Record<TopicId, number>> = {}) =>
   TOPICS.flatMap((t) =>
@@ -58,6 +67,45 @@ describe("scoreExam (by topic counts)", () => {
   it("accepts more correct answers in a topic than the blueprint has (real papers)", () => {
     const all = Object.fromEntries(TOPICS.map((t) => [t.id, t.q]));
     expect(scoreExam({ ...all, nom: 6 }).total).toBe(47);
+  });
+});
+
+describe("PNB from a PER paper (RD 875/2014 annex II.3.4.d, decision 0007)", () => {
+  const full = () => Object.fromEntries(TOPICS.map((t) => [t.id, t.q])) as Record<string, number>;
+
+  it("counts only temas 1–6: the PNB syllabus, 27 questions", () => {
+    expect(PNB.topics).toEqual(["nom", "amarre", "seg", "leg", "baliz", "ripa"]);
+    expect(TOPICS.filter((t) => PNB.topics.includes(t.id)).reduce((a, t) => a + t.q, 0)).toBe(PNB.questions);
+    // Temas 7–11 don't count, however they went.
+    expect(scorePnb({ ...full(), man: 0, emerg: 0, meteo: 0, teoria: 0, carta: 0 })).toEqual({
+      pass: true,
+      total: 27,
+      failedMinimums: [],
+    });
+  });
+
+  it("needs 17 correct", () => {
+    // 10 errors (27 − 10 = 17) pass; one more fails. Errors kept out of the minimum topics.
+    expect(scorePnb({ ...full(), nom: 0, amarre: 0, seg: 0 })).toMatchObject({ pass: true, total: 17 });
+    expect(scorePnb({ ...full(), nom: 0, amarre: 0, seg: 0, leg: 1 })).toMatchObject({
+      pass: false,
+      total: 16,
+    });
+  });
+
+  it("keeps the balizamiento (3) and RIPA (5) minimums", () => {
+    expect(scorePnb({ ...full(), baliz: 2 })).toMatchObject({ pass: false, failedMinimums: ["baliz"] });
+    expect(scorePnb({ ...full(), ripa: 4 })).toMatchObject({ pass: false, failedMinimums: ["ripa"] });
+    expect(scorePnb({ ...full(), baliz: 3, ripa: 5 }).pass).toBe(true);
+  });
+
+  it("is part of every scored exam: a PER failed on carta can still be apto PNB", () => {
+    const items = TOPICS.flatMap((t) =>
+      Array.from({ length: t.q }, (_, k) => ({ topic: t.id, ok: t.id !== "carta" || k === 0 })),
+    );
+    const r = scoreAnswers(items);
+    expect(r).toMatchObject({ pass: false, total: 42, failedMinimums: ["carta"] });
+    expect(r.pnb).toEqual({ pass: true, total: 27, failedMinimums: [] });
   });
 });
 
