@@ -79,7 +79,9 @@ function renderChapter(n){
 }
 
 /* ================= mock exam ================= */
-let timer=null;
+/* src/exam/runner.ts: the exam itself; here, how it is started */
+const ECTX={state:()=>S,save,record,key:qid,prepare:prep,meta:q=>qMeta(q),html:q=>qHTML(q),again:o=>o.paper?startPaper(o.paper):startMock(),onPaperDone:()=>renderPapers()};
+const runExam=(qs,o)=>PER.examRunner.runExam(ECTX,qs,o);
 function startMock(){
   const weak=$("#mockWeak").checked;
   const qs=PER.exam.assembleMock(QQ(),{weak,stats:S.stats,key:qid,topic:q=>q[0]}); /* src/exam/assemble.ts */
@@ -89,38 +91,6 @@ function startPaper(pid){
   const p=PAPERS.find(x=>x[0]===pid);if(!p)return;
   const qs=p[2].filter(i=>i!=null).map(i=>RQ[i]);
   runExam(qs,{title:"Examen real · "+p[1],paper:pid,timed:$("#mockTimer").checked,voided:45-qs.length});
-}
-function runExam(qs,o){const rb=$("#resumeBox");if(rb)rb.hidden=true;
-  const R0=o.resume;const items=R0?qs.map((q,k)=>{const ord=R0.ord[k];return {q,ord,opts:ord.map(x=>q[2][x]),ans:ord.indexOf(q[3])}}):qs.map(prep),N=items.length,ans=R0?R0.ans.slice():new Array(N).fill(null);let i=R0?R0.i:0,left=R0?R0.left:90*60;const area=$("#mockArea");const timed=o.timed;
-  const persist=()=>{S.cur={title:o.title,paper:o.paper||null,timed,voided:o.voided||0,ids:items.map(it=>qid(it.q)),ord:items.map(it=>it.ord),ans:ans.slice(),i,left,ts:Date.now()};save()};persist();
-  const fmt=s=>`${String(Math.floor(s/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
-  clearInterval(timer);if(timed)timer=setInterval(()=>{left--;if(left%15===0&&S.cur)persist();const e=$("#mkT");if(e)e.textContent=fmt(left);if(left<=0){clearInterval(timer);finish()}},1000);
-  const render=()=>{const it=items[i];const t=TBY[it.q[0]];
-    area.innerHTML=`<div class="panel stack" style="gap:10px"><div class="row" style="justify-content:space-between"><span class="eyebrow">${esc(o.title)} · Pregunta ${i+1} de ${N} · Tema ${t.n}, ${esc(t.name)}</span>${timed?`<span class="timer" id="mkT">${fmt(left)}</span>`:""}</div>
-      <div class="qnav">${items.map((_,k)=>`<button data-go="${k}" class="${ans[k]!=null?"ans":""} ${k===i?"cur":""}" aria-label="Pregunta ${k+1}">${k+1}</button>`).join("")}</div></div>
-      <div class="q">${qMeta(it.q)}<p class="qt">${qHTML(it.q)}</p><div class="opts">${it.opts.map((o2,k)=>`<button class="opt ${ans[i]===k?"sel":""}" data-k="${k}"><span class="k">${L[k]}</span><span>${esc(o2)}</span></button>`).join("")}</div>
-      <div class="row" style="margin-top:12px;justify-content:space-between"><div class="row"><button class="btn ghost" data-prev ${i?"":"disabled"}>← Anterior</button><button class="btn ghost" data-nx ${i<N-1?"":"disabled"}>Siguiente →</button></div><button class="btn" data-end>Entregar examen (${ans.filter(a=>a!=null).length}/${N})</button></div></div>`;
-    $$(".opt",area).forEach(b=>b.addEventListener("click",()=>{ans[i]=+b.dataset.k;if(i<N-1){i++;}persist();render()}));
-    $$("[data-go]",area).forEach(b=>b.addEventListener("click",()=>{i=+b.dataset.go;persist();render()}));
-    const p=$("[data-prev]",area),nx=$("[data-nx]",area);p&&p.addEventListener("click",()=>{i--;render()});nx&&nx.addEventListener("click",()=>{i++;render()});
-    $("[data-end]",area).addEventListener("click",()=>{const blank=ans.filter(a=>a==null).length;if(blank&&!area.querySelector("[data-confirm]")){const c=document.createElement("p");c.className="note";c.setAttribute("data-confirm","");c.innerHTML=`<b>Te quedan ${blank} sin responder.</b> No restan, pero tampoco suman. <button class="btn sm" id="reallyEnd">Entregar igualmente</button>`;area.appendChild(c);$("#reallyEnd").addEventListener("click",finish);return}finish()});
-  };
-  const finish=()=>{clearInterval(timer);S.cur=null;const PASS=PER.exam.EXAM.passCorrect;
-    items.forEach((it,k)=>{if(ans[k]!=null)record(it.q,ans[k]===it.ans)});
-    const sc=PER.exam.scoreAnswers(items.map((it,k)=>({topic:it.q[0],ok:ans[k]===it.ans}))); /* src/exam/spec.ts */
-    const total=sc.total,pass=sc.pass,fails=T.filter(t=>sc.failedMinimums.includes(t.id));const per=Object.fromEntries(T.map(t=>[t.id,[sc.perTopic[t.id].correct,sc.perTopic[t.id].asked]]));
-    S.hist.push({d:Date.now(),total,pass,p:o.paper||null,per:Object.fromEntries(T.map(t=>[t.id,per[t.id][0]]))});if(S.hist.length>60)S.hist.shift();
-    if(o.paper){S.papers=S.papers||{};const x=S.papers[o.paper];if(!x||total>x.best)S.papers[o.paper]={best:total,pass,d:Date.now()};else{x.d=Date.now()}}
-    save();if(o.paper)renderPapers();
-    area.innerHTML=`<div class="result stack" style="gap:10px"><div class="eyebrow">Resultado · ${esc(o.title)}</div><p style="font-size:30px;font-family:var(--display);font-weight:700;margin:0">${total} / ${N} · <span class="${pass?"pass":"fail"}">${pass?"APTO":"NO APTO"}</span></p>
-      <p>${pass?`Has superado los ${PASS} aciertos y los tres mínimos.`:total<PASS?`Necesitas ${PASS} aciertos; te faltan ${PASS-total}.`:""} ${fails.length?"No llegas al mínimo en: "+fails.map(t=>`<b>${t.name}</b>`).join(", ")+".":""}${o.voided?` <span class="small muted">(${o.voided} pregunta${o.voided>1?"s":""} sin respuesta en la plantilla, anulada${o.voided>1?"s":""}.)</span>`:""}</p>
-      ${!pass&&sc.pnb.pass?`<p class="pnb"><b class="pass">Habrías aprobado el PNB</b> (${sc.pnb.total} aciertos en los temas 1–6; el PNB pide ${PER.exam.PNB.passCorrect} y los mismos mínimos de balizamiento y RIPA). <span class="small muted">Según el RD 875/2014 (anexo II, 3.4), ese aprobado se reconoce para pedir el título de PNB o, durante un máximo de dos convocatorias consecutivas, para examinarte después solo de los temas 7–11. Confírmalo con tu Administración.</span></p>`:""}
-      <div class="blk">${T.map(t=>{const [a,b]=per[t.id];const bad=t.min&&a<t.min;return `<span>${t.n}. ${t.name}${t.min?` <span class="chip min">mín ${t.min}</span>`:""}</span><span class="${bad?"fail":a===b?"pass":""}">${a}/${b}</span><span class="bar" style="width:${b?Math.round(a/b*80):0}px;align-self:center;${bad?"background:var(--bad)":""}"></span>`}).join("")}</div>
-      <div class="row"><button class="btn" id="again">${o.paper?"Repetir este examen":"Otro simulacro"}</button><button class="btn ghost" id="rev">Revisar mis fallos</button><a class="btn ghost" href="#progreso">Ver mi progreso</a></div><div id="review" class="stack"></div></div>`;
-    $("#again").addEventListener("click",()=>o.paper?startPaper(o.paper):startMock());
-    $("#rev").addEventListener("click",()=>{$("#review").innerHTML=items.map((it,k)=>ans[k]===it.ans?"":`<div class="q"><div class="eyebrow">Pregunta ${k+1} · ${esc(TBY[it.q[0]].name)}</div>${qMeta(it.q)}<p class="qt">${qHTML(it.q)}</p><p class="small">${ans[k]==null?"Sin responder":`Tu respuesta: <span class="fail">${esc(it.opts[ans[k]])}</span>`}<br>Correcta: <span class="pass">${esc(it.opts[it.ans])}</span></p><p class="expl">${esc(it.q[4]||"")}</p><a class="small" href="#tema/${TBY[it.q[0]].n}">Repasar el tema ${TBY[it.q[0]].n} →</a></div>`).join("")||"<p class='pass'>Ningún fallo.</p>"});
-    area.scrollIntoView({block:"start",behavior:"smooth"})};
-  render();area.scrollIntoView({block:"start"});
 }
 function renderPapers(){
   const el=$("#papers");if(!el)return;const P=S.papers||{};
@@ -132,7 +102,7 @@ function renderPapers(){
 $("#startMock").addEventListener("click",startMock);
 $("#topicSel").innerHTML=T.map(t=>`<option value="${t.id}">${t.n}. ${t.name}</option>`).join("");
 srcBar($("#mockSrc"));renderPapers();
-$("#startTopic").addEventListener("click",()=>{clearInterval(timer);const id=$("#topicSel").value;instantQuiz($("#mockArea"),QQ().filter(q=>q[0]===id),`Práctica · ${TBY[id].name}`,(pc,c)=>{if(c>=10)S.best[id]=Math.max(S.best[id]||0,pc);save()})});
+$("#startTopic").addEventListener("click",()=>{PER.examRunner.stopExamClock();const id=$("#topicSel").value;instantQuiz($("#mockArea"),QQ().filter(q=>q[0]===id),`Práctica · ${TBY[id].name}`,(pc,c)=>{if(c>=10)S.best[id]=Math.max(S.best[id]||0,pc);save()})});
 
 
 function resumeExam(){const c=S.cur;if(!c)return;const qs=c.ids.map(k=>QMAP[k]);if(qs.some(q=>!q)){S.cur=null;save();renderResume();return}

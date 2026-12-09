@@ -4,6 +4,7 @@
 import { blankState, loadState, mergeStates, recordAnswer } from "../app/state.ts";
 import type { LegacyQuestion } from "../content/schema.ts";
 import { assembleMock } from "../exam/assemble.ts";
+import { recordExam, runExam, stopExamClock } from "../exam/runner.ts";
 import { daysToExam, EXAM, PNB, scoreAnswers, TOPICS, type Topic, type TopicId } from "../exam/spec.ts";
 import { answeredCount, forecast, topicAccuracy } from "../learn/forecast.ts";
 import { isDue, nextReviewLabel, review } from "../learn/srs.ts";
@@ -56,6 +57,7 @@ export const PER = {
   srs: { review, isDue, nextReviewLabel },
   forecast: { forecast, topicAccuracy, answeredCount },
   state: { blankState, loadState, mergeStates, recordAnswer },
+  examRunner: { runExam, stopExamClock, recordExam },
   quiz: { instantQuiz, quizLauncher, prepare, questionHTML, questionMeta },
 };
 
