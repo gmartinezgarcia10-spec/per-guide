@@ -6,3 +6,6 @@ import "./core/per.ts";
 import "./chapters/index.js";
 import "./legacy/bank.js";
 import "./legacy/app.js";
+import { setupPwa } from "./core/pwa.ts";
+
+setupPwa();

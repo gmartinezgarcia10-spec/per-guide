@@ -10,3 +10,4 @@ playwright-report/
 CLAUDE.local.md
 .env*
 .playwright-mcp/
+!public/*.png
