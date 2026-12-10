@@ -31,6 +31,7 @@ Trazado paso a paso
 Situarse y mareas paso a paso
 Los ejercicios del examen
 Generador de ejercicios de cálculo
+Chuleta de fórmulas
 Preguntas de examen (136)
 11.1
 Instrumentos y método
@@ -255,6 +256,38 @@ Ct	NE / E / «+»	NW / W / «−»
 M marcación	Estribor	Babor
 Abt	Viento por babor	Viento por estribor
 Trampa: si el enunciado da el desvío o la dm sin signo ni letra («desvío 2°», «dm 1°»), tómalo como positivo.
+11.7
+Chuleta de fórmulas
+
+Todas las fórmulas del examen en una página. Para imprimirla, usa la impresión del navegador.
+
+AGUJA Y RUMBOS (SIGNOS: NE/E +, NW/W −)
+Corrección total	Ct = dm + Δ
+Rumbo: aguja ↔ verdadero	Rv = Ra + Ct · Ra = Rv − Ct
+Demora: aguja ↔ verdadera	Dv = Da + Ct · Da = Dv − Ct
+Sin signo ni letra	«desvío 2°», «dm 1°»: tómalo como positivo
+Paso a paso	Rm = Ra + Δ · Rv = Rm + dm
+Ct y desvío por enfilación	Ct = Dv − Da (Dv medida en la carta) · Δ = Ct − dm
+dm al año del examen	dm de la carta + variación anual × años (variación E suma, W resta)
+MARCACIONES
+Marcación → demora	Dv = Rv + M (M por estribor +, por babor −)
+Por el través	M = 90° por estribor (Dv = Rv + 90°) o por babor (Dv = Rv − 90°): el punto del rumbo más cercano al faro
+VIENTO Y CORRIENTE
+Abatimiento	Rs = Rv + Abt · Rv = Rs − Abt (viento por babor: Abt +; por estribor: Abt −)
+Corriente a favor / en contra	Vef = Vm + Ihc · Vef = Vm − Ihc
+DISTANCIA, VELOCIDAD Y TIEMPO
+Unidades	1 milla = 1′ de latitud = 1852 m · 1 nudo = 1 milla por hora
+Medir distancias	Siempre en la escala de latitudes (lateral), a la altura del trayecto. Nunca en la de longitudes.
+Tiempo, distancia, velocidad	t = D / V (en horas; × 60 = minutos) · D = V · t · V = D / t
+Horas decimales	1,5 h = 1 h 30 min (no 1 h 50). Hora de llegada = hora de salida + t
+Corredera	K = Vv / Vc = Dv / Dc
+MAREAS Y SONDA
+Sonda en el momento	Sonda = Sc + altura de marea
+Agua bajo la quilla	Sc + marea − calado
+Corrección por presión	(1013 − P) cm: 1 hPa ≈ 1 cm. Presión baja, más agua. Solo si dan la presión
+EL EXAMEN
+PER	45 preguntas, 90 min, aprobado con 32. Mínimos: carta 2 de 4, RIPA 5 de 10, balizamiento 3 de 5. Los fallos no restan
+PNB con el mismo examen	Temas 1–6: 17 de 27, con los mismos mínimos de RIPA y balizamiento
 PARA FIJAR CONOCIMIENTOS
 Preguntas de examen del tema
 
