@@ -204,4 +204,5 @@ export const KEYWORDS: Record<number, string[]> = {
     "sonda de la carta",
     "francobordo",
   ],
+  11: ["chuleta de fórmulas", "ct = dm + δ", "sc + marea − calado", "escala de latitudes"],
 };

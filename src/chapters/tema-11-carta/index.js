@@ -94,7 +94,38 @@ sections:[
 <div id="drill" style="margin-top:14px"></div></div>
 <div class="tablewrap"><table><tr><th>Magnitud</th><th>Positivo (+)</th><th>Negativo (−)</th></tr>
 <tr><td><b>dm</b> (variación local)</td><td>Este (NE)</td><td>Oeste (NW)</td></tr><tr><td><b>Δ</b> desvío</td><td>NE / E / «+»</td><td>NW / W / «−» («4° negativos»)</td></tr><tr><td><b>Ct</b></td><td>NE / E / «+»</td><td>NW / W / «−»</td></tr><tr><td><b>M</b> marcación</td><td>Estribor</td><td>Babor</td></tr><tr><td><b>Abt</b></td><td>Viento por babor</td><td>Viento por estribor</td></tr></table></div>
-<div class="note"><b>Trampa:</b> si el enunciado da el desvío o la dm sin signo ni letra («desvío 2°», «dm 1°»), tómalo como <b>positivo</b>.</div>`]
+<div class="note"><b>Trampa:</b> si el enunciado da el desvío o la dm sin signo ni letra («desvío 2°», «dm 1°»), tómalo como <b>positivo</b>.</div>`],
+["chuleta","Chuleta de fórmulas",`
+<p>Todas las fórmulas del examen en una página. Para imprimirla, usa la impresión del navegador.</p>
+<div class="tablewrap"><table>
+<tr><th colspan="2">Aguja y rumbos (signos: NE/E +, NW/W −)</th></tr>
+<tr><td>Corrección total</td><td><span class="formula">Ct = dm + Δ</span></td></tr>
+<tr><td>Rumbo: aguja ↔ verdadero</td><td><span class="formula">Rv = Ra + Ct</span> · <span class="formula">Ra = Rv − Ct</span></td></tr>
+<tr><td>Demora: aguja ↔ verdadera</td><td><span class="formula">Dv = Da + Ct</span> · <span class="formula">Da = Dv − Ct</span></td></tr>
+<tr><td>Sin signo ni letra</td><td>«desvío 2°», «dm 1°»: tómalo como <b>positivo</b></td></tr>
+<tr><td>Paso a paso</td><td><span class="formula">Rm = Ra + Δ</span> · <span class="formula">Rv = Rm + dm</span></td></tr>
+<tr><td>Ct y desvío por enfilación</td><td><span class="formula">Ct = Dv − Da</span> (Dv medida en la carta) · <span class="formula">Δ = Ct − dm</span></td></tr>
+<tr><td>dm al año del examen</td><td>dm de la carta + variación anual × años (variación E suma, W resta)</td></tr>
+<tr><th colspan="2">Marcaciones</th></tr>
+<tr><td>Marcación → demora</td><td><span class="formula">Dv = Rv + M</span> (M por estribor +, por babor −)</td></tr>
+<tr><td>Por el través</td><td>M = 90° por estribor (Dv = Rv + 90°) o por babor (Dv = Rv − 90°): el punto del rumbo más cercano al faro</td></tr>
+<tr><th colspan="2">Viento y corriente</th></tr>
+<tr><td>Abatimiento</td><td><span class="formula">Rs = Rv + Abt</span> · <span class="formula">Rv = Rs − Abt</span> (viento por babor: Abt +; por estribor: Abt −)</td></tr>
+<tr><td>Corriente a favor / en contra</td><td><span class="formula">Vef = Vm + Ihc</span> · <span class="formula">Vef = Vm − Ihc</span></td></tr>
+<tr><th colspan="2">Distancia, velocidad y tiempo</th></tr>
+<tr><td>Unidades</td><td>1 milla = 1′ de latitud = 1852 m · 1 nudo = 1 milla por hora</td></tr>
+<tr><td>Medir distancias</td><td>Siempre en la <b>escala de latitudes</b> (lateral), a la altura del trayecto. Nunca en la de longitudes.</td></tr>
+<tr><td>Tiempo, distancia, velocidad</td><td><span class="formula">t = D / V</span> (en horas; × 60 = minutos) · <span class="formula">D = V · t</span> · <span class="formula">V = D / t</span></td></tr>
+<tr><td>Horas decimales</td><td>1,5 h = 1 h 30 min (no 1 h 50). Hora de llegada = hora de salida + t</td></tr>
+<tr><td>Corredera</td><td><span class="formula">K = Vv / Vc = Dv / Dc</span></td></tr>
+<tr><th colspan="2">Mareas y sonda</th></tr>
+<tr><td>Sonda en el momento</td><td><span class="formula">Sonda = Sc + altura de marea</span></td></tr>
+<tr><td>Agua bajo la quilla</td><td><span class="formula">Sc + marea − calado</span></td></tr>
+<tr><td>Corrección por presión</td><td>(1013 − P) cm: 1 hPa ≈ 1 cm. Presión baja, más agua. Solo si dan la presión</td></tr>
+<tr><th colspan="2">El examen</th></tr>
+<tr><td>PER</td><td>45 preguntas, 90 min, aprobado con <b>32</b>. Mínimos: carta 2 de 4, RIPA 5 de 10, balizamiento 3 de 5. Los fallos no restan</td></tr>
+<tr><td>PNB con el mismo examen</td><td>Temas 1–6: 17 de 27, con los mismos mínimos de RIPA y balizamiento</td></tr>
+</table></div>`]
 ],
 init(root){
   initPractice(root);
